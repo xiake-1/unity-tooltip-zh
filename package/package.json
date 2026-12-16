@@ -1,6 +1,6 @@
 {
   "name": "com.xiake-1.unity-tooltip-zh",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "displayName": "Unity Tooltip Zh",
   "description": "Chinese-ize Inspector hover tooltips while keeping field labels in English. Route B (ADR 0001): Harmony patch of managed tooltip source methods + UIElements TooltipEvent interceptor + IMGUI GUIContent patch.",
   "unity": "2022.3",
