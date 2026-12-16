@@ -53,7 +53,22 @@ namespace TooltipDictTest
             else Console.WriteLine("unbalanced invalid OK");
             if (ok4) { Console.WriteLine("FAIL: scalar should be invalid"); failures++; }
             else Console.WriteLine("scalar invalid OK");
+            foreach (var bad in new[] {
+                "{\"A\":\"B\" \"C\":\"D\"}", "[{\"en\":\"A\",\"zh\":\"B\"}]garbage",
+                "{\"A\":1}", "{\"A\":\"\\q\"}", "{\"A\":\"\\uZZZZ\"}", "{\"A\":\"B\",}",
+                "[{\"en\":\"A\",\"zh\":\"B\"},{\"en\":\"C\"}]", "{\"A\":\"a\nb\"}", "[}", ""
+            })
+            {
+                if (TooltipDictionary.TryParseOverrides(bad, out var invalid) || invalid.Count != 0)
+                {
+                    Console.WriteLine("FAIL: accepted invalid input " + bad);
+                    failures++;
+                }
+            }
+            TooltipDictionary.ApplyOverrides(new[] { "{\"new\":\"\\u4e2d\\n\\t\\\"\"}" });
+            if (TooltipDictionary.Lookup("new") != "中\n\t\"" || TooltipDictionary.Count != before + 1) failures++;
             TooltipDictionary.ResetToBase();
+            if (TooltipDictionary.Lookup("new") != null || TooltipDictionary.Count != before) failures++;
             if (TooltipDictionary.Lookup(hitKey) != "此游戏对象相对于父级的局部位置。") { Console.WriteLine("FAIL: ResetToBase"); failures++; }
             else Console.WriteLine("ResetToBase OK");
 

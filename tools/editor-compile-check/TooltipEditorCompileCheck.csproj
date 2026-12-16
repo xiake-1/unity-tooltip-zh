@@ -12,6 +12,7 @@
     <Compile Include="..\..\package\Editor\TooltipDictionary.cs" />
     <Compile Include="..\..\package\Editor\Generated\TooltipDictionarySeed.cs" />
     <Compile Include="..\..\package\Editor\TooltipPatch.cs" />
+    <Compile Include="..\..\package\Editor\PropertyTooltipPatch.cs" />
     <Compile Include="..\..\package\Editor\TooltipZhMenu.cs" />
     <Compile Include="..\..\package\Editor\TooltipZhSettings.cs" />
     <Compile Include="..\..\package\Editor\TooltipZhOverrides.cs" />

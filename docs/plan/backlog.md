@@ -2,8 +2,6 @@
 status: active
 updated: 2026-12-16
 ---
-# Backlog（未完成任务唯一权威）
+# Backlog
 
-格式与规则见 [../reference/conventions.md](../reference/conventions.md) §6。
-
-> 注：M1（T-003–T-008）、M2（T-009–T-013）与 T-016 机翻补齐已全部完成归档；T-015 经证据证伪取消（见 progress/log.md 12:55）。backlog 当前为空——项目收尾态。
+- [ ] T-017 手动复核 AudioSource 与 Physics Gravity 的实际鼠标悬停（依据: spec:feature-tooltip-zh；验收: 菜单总开关及 other 分类切换后提示恢复正确，标签保持英文，Console 无异常）

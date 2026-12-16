@@ -13,33 +13,38 @@ namespace TooltipZh
         internal const string CatAddComponentKey = "TooltipZh.Cat.AddComponent";
         internal const string CatOtherKey = "TooltipZh.Cat.Other";
 
+        // DockArea 反序列化也会触发补丁。回调只能读内存，首次加载前默认关闭。
+        static bool _master, _inspector, _addComponent, _other;
+        internal static void Load()
+        {
+            _inspector = EditorPrefs.GetBool(CatInspectorKey, true);
+            _addComponent = EditorPrefs.GetBool(CatAddComponentKey, true);
+            _other = EditorPrefs.GetBool(CatOtherKey, true);
+            _master = EditorPrefs.GetBool(MasterKey, true);
+        }
+
         internal static bool Master
         {
-            get { return EditorPrefs.GetBool(MasterKey, true); }
-            set { EditorPrefs.SetBool(MasterKey, value); }
+            get { return _master; }
+            set { Save(MasterKey, value); }
+        }
+
+        internal static void Save(string key, bool value)
+        {
+            EditorPrefs.SetBool(key, value);
+            Load();
         }
 
         internal static bool CatEnabled(string cat)
         {
             switch (cat)
             {
-                case "inspector": return EditorPrefs.GetBool(CatInspectorKey, true);
-                case "addcomponent": return EditorPrefs.GetBool(CatAddComponentKey, true);
-                default: return EditorPrefs.GetBool(CatOtherKey, true);
+                case "inspector": return _inspector;
+                case "addcomponent": return _addComponent;
+                default: return _other;
             }
         }
-
-        internal static string SnapshotKey()
-        {
-            return Master + "|"
-                + EditorPrefs.GetBool(CatInspectorKey, true) + "|"
-                + EditorPrefs.GetBool(CatAddComponentKey, true) + "|"
-                + EditorPrefs.GetBool(CatOtherKey, true);
-        }
     }
-
-    // T-011：Preferences 设置页（总开关 + 三分类开关）；开关即时生效由
-    // TooltipSwitchSweep 对存活实例批量重求值承担。
     static class TooltipZhSettingsProvider
     {
         [SettingsProvider]
@@ -67,7 +72,7 @@ namespace TooltipZh
         static void DrawCat(string label, string key)
         {
             bool v = EditorGUILayout.ToggleLeft(label, EditorPrefs.GetBool(key, true));
-            if (v != EditorPrefs.GetBool(key, true)) EditorPrefs.SetBool(key, v);
+            if (v != EditorPrefs.GetBool(key, true)) TooltipZhPrefs.Save(key, v);
         }
     }
 }

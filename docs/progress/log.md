@@ -142,3 +142,20 @@
 - 结果: Console NRE 刷屏（PropertyEditor.RebuildContentsContainers/Update 原生空引用，数千次）根因＝Burst 入口扫描哈希 0Harmony.dll（net472 2.4.3 元数据缺陷 → BadImageFormatException "Read out of bounds"）→ 编译服务异常。修复＝HarmonyBridge 以 Assembly.LoadFrom 动态加载 0Harmony（不进程序集元数据引用表 → Burst 不再哈希）；包根经 PackageInfo.FindForAssembly + 回退搜索；Harmony 2.4.3 无 Patch(original,...) 直调 → CreateProcessor → AddPostfix(MethodInfo) → Patch()。验证 patched=9（TrTextContent 6 + GUIContent 3）、NRE 归零、悬停中文复核通过。
 - 验证证据: Editor.log「[TooltipZh] patches applied (reflection v3), patched=9」；近 150 行 0 NullReferenceException；用户复核「中文+不刷」；离线编译 0/0。隔离测试（无包停刷/有包刷）确认归属；②类 po 源实验证伪（msgid 改中文重启后弹层仍英文）且 po 已恢复备份。
 - 备注: tools/harmony-meta-test 保留；po 备份 zh-hans.po.exp-backup 保留待用户清理。
+
+## 2026-12-16 · 扩展属性提示拦截
+- Unity 2022.3.62f3c1 批处理验证通过。新增 SerializedProperty.tooltip 后置补丁与 TooltipView.Show 前置补丁，11 个补丁安装成功。AudioSource 的 Bypass、Loop、Mute、Min Distance 和 Physics Gravity 返回中文提示，标签仍为英文。实际悬停弹窗及开关切换待交互复核。
+- 此结果修正了先前关于原生文档提示无托管入口的判断。离线编译与字典测试通过。
+
+## 2026-12-16 · 修复布局恢复期间的 Inspector 空引用
+- DockArea 反序列化触发 TrTextContent 补丁读取 EditorPrefs，导致 AssetBundleNameGUI 初始化失败。安装补丁前读取开关，菜单与设置页保存后刷新缓存，补丁只读内存。
+- 临时工程 Unity 2022.3.62f3c1 加载默认布局，1 个 Inspector，100 次更新无 GetBool 或 PropertyEditor 异常。Bypass Effects 总开关与 other 内存状态切换均可恢复中英文。离线编译、字典测试通过。
+
+## 2026-12-16 · 提示读取、字典与构建隔离
+- 11 个补丁精简为 4 个独立安装点。取消窗口扫描、树改写和 GUIContent 追踪，关闭时跳过翻译和覆盖目录扫描。内置字典单次解析，严格校验覆盖文件并整体替换覆盖层。
+- Unity 2022.3.62f3c1 独立工程加载布局，4/4 安装成功。GUIContent、TrTextContent 和 TooltipEvent 同一对象通过新增、修改、删除覆盖与恢复英文验证。反射调用 TooltipView.Show，读取 Bypass Effects 弹窗，other 缓存开关依次显示中文、英文、中文。未手动遍历所有窗口。
+- Harmony 限定 Editor 且禁用自动引用。Windows x64 空场景构建成功，输出未发现 Harmony 或插件 DLL。离线编译无警告错误，字典回归测试通过。
+
+## 2026-12-16 17:05 · v0.5 发布准备
+- 包版本由 0.4.0 升至 0.5.0，UPM 安装标签为 v0.5。用户确认将 feature/native-doc-tooltips 合回 main，取代此前暂不合并的决定。
+- 新增 ADR 0003，更新功能规格、开发入口、验证说明及当前状态。手动悬停复核单列 T-017。
