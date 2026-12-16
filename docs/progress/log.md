@@ -137,3 +137,8 @@
 ## 2026-12-16 14:42 · 其他：②类分支尝试收尾——托管范围不可行
 - 结果: 分支 feature/native-doc-tooltips 尝试收尾。证据链：① rescan 版探针记录 EVENT ProjectSettingsWindow | (null) ×N（事件触发但载荷空）；② 定时深树 dump：ProjectSettingsWindow walked≈6 / InspectorWindow walked≈8、tooltipElements=0（行内容不在托管树，原生控件宿主）；③ gravity 串不在托管字面量集；④ 无托管文档 getter。结论：②类弹层由原生文档服务绘制、托管无切点；唯一彻底解法（原生二进制 patch）仍否决。②类维持已知限制；ADR 0002 补结论段；规格限制段同步证据。
 - 验证证据: TooltipNativeProbe.log 14:38:23–14:40:21（EVENT null 行 + AUTODUMP 0/5-8/0 行）；探针已删。分支是否合入 main 由用户定。
+
+## 2026-12-16 15:35 · 重要变更：PropertyEditor NRE 刷屏根因与修复（Harmony 动态加载）
+- 结果: Console NRE 刷屏（PropertyEditor.RebuildContentsContainers/Update 原生空引用，数千次）根因＝Burst 入口扫描哈希 0Harmony.dll（net472 2.4.3 元数据缺陷 → BadImageFormatException "Read out of bounds"）→ 编译服务异常。修复＝HarmonyBridge 以 Assembly.LoadFrom 动态加载 0Harmony（不进程序集元数据引用表 → Burst 不再哈希）；包根经 PackageInfo.FindForAssembly + 回退搜索；Harmony 2.4.3 无 Patch(original,...) 直调 → CreateProcessor → AddPostfix(MethodInfo) → Patch()。验证 patched=9（TrTextContent 6 + GUIContent 3）、NRE 归零、悬停中文复核通过。
+- 验证证据: Editor.log「[TooltipZh] patches applied (reflection v3), patched=9」；近 150 行 0 NullReferenceException；用户复核「中文+不刷」；离线编译 0/0。隔离测试（无包停刷/有包刷）确认归属；②类 po 源实验证伪（msgid 改中文重启后弹层仍英文）且 po 已恢复备份。
+- 备注: tools/harmony-meta-test 保留；po 备份 zh-hans.po.exp-backup 保留待用户清理。

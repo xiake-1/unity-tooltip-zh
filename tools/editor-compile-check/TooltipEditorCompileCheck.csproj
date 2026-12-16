@@ -33,8 +33,6 @@
     <Reference Include="UnityEngine.UIElementsModule">
       <HintPath>D:\Soft\Work\Unity\UnityEditor\2022.3.62f3c1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath>
     </Reference>
-    <Reference Include="0Harmony">
-      <HintPath>D:\Work\Deepseek\Plugins\Unity\Unity-Tooltip-ZH\package\Libs\0Harmony.dll</HintPath>
-    </Reference>
+
   </ItemGroup>
 </Project>

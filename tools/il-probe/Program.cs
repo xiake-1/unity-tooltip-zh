@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using Mono.Cecil;
 using Mono.Cecil.Cil;
 
@@ -171,6 +172,76 @@ namespace TooltipIlProbe
                     }
                 }
                 foreach (var s in set) Console.WriteLine(s);
+                return 0;
+            }
+
+            if (args.Length >= 2 && args[0] == "--find-literal")
+            {
+                // 全方法扫描含指定子串的 ldstr（不限 TrTextContent 调用者），并标注同方法内
+                // 是否调用本地化入口（L10n::Tr / LocalizationDatabase::GetLocalizedString 等）
+                var needle = args[1];
+                var scanPaths = new List<string>();
+                scanPaths.Add(@"D:\Soft\Work\Unity\UnityEditor\2022.3.62f3c1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll");
+                scanPaths.Add(@"D:\Soft\Work\Unity\UnityEditor\2022.3.62f3c1\Editor\Data\Managed\UnityEditor.dll");
+                var scriptAsm = @"D:\Work\Unity\Test\Library\ScriptAssemblies";
+                if (Directory.Exists(scriptAsm))
+                {
+                    foreach (var d in Directory.GetFiles(scriptAsm, "*.dll")) scanPaths.Add(d);
+                }
+                foreach (var scanPath in scanPaths)
+                {
+                    AssemblyDefinition asm;
+                    try { asm = AssemblyDefinition.ReadAssembly(scanPath); }
+                    catch (Exception ex) { Console.Error.WriteLine("READ ERROR " + scanPath + ": " + ex.Message); continue; }
+                    foreach (var module in asm.Modules)
+                    {
+                        foreach (var type in module.GetTypes())
+                        {
+                            foreach (var method in type.Methods)
+                            {
+                                if (!method.HasBody) continue;
+                                bool hasLiteral = false;
+                                var locCalls = new List<string>();
+                                foreach (var ins in method.Body.Instructions)
+                                {
+                                    if (ins.OpCode == OpCodes.Ldstr && ins.Operand is string s0 && s0.Contains(needle)) hasLiteral = true;
+                                    var mr = ins.Operand as MethodReference;
+                                    if (mr != null && (mr.Name == "Tr" || mr.Name == "GetLocalizedString" || mr.Name == "Translate"))
+                                    {
+                                        locCalls.Add(mr.DeclaringType.FullName + "::" + mr.Name);
+                                    }
+                                }
+                                if (hasLiteral)
+                                {
+                                    Console.WriteLine(Path.GetFileName(scanPath) + " :: " + type.FullName + "::" + method.Name);
+                                    Console.WriteLine("    literal-contains-needle: yes; localization-calls: " + (locCalls.Count == 0 ? "(none)" : string.Join(", ", locCalls.Distinct())));
+                                }
+                            }
+                        }
+                    }
+                }
+                return 0;
+            }
+
+            if (args.Length >= 3 && args[0] == "--method-sigs")
+            {
+                // 枚举指定程序集里指定类型的方法签名（核对 Harmony API）
+                var dll = args[1];
+                var typeName = args[2];
+                var asm = AssemblyDefinition.ReadAssembly(dll);
+                foreach (var module in asm.Modules)
+                {
+                    foreach (var type in module.GetTypes())
+                    {
+                        if (type.FullName != typeName) continue;
+                        foreach (var m in type.Methods)
+                        {
+                            var ps = new List<string>();
+                            foreach (var p in m.Parameters) ps.Add(p.ParameterType.FullName + " " + p.Name);
+                            Console.WriteLine((m.IsStatic ? "static " : "") + m.ReturnType.FullName + " " + type.FullName + "::" + m.Name + "(" + string.Join(", ", ps) + ")");
+                        }
+                    }
+                }
                 return 0;
             }
 

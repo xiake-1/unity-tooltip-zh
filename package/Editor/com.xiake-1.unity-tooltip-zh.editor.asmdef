@@ -1,9 +1,7 @@
 {
     "name": "com.xiake-1.unity-tooltip-zh.editor",
     "rootNamespace": "TooltipZh",
-    "references": [
-        "0Harmony"
-    ],
+    "references": [],
     "includePlatforms": [
         "Editor"
     ],

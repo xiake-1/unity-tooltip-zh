@@ -30,7 +30,7 @@ updated: 2026-12-16
 
 ## 约束
 - 目标编辑器：官方 Unity 2022.3.62f3c1（已实证 UnityEngine.UIElementsModule.dll 含 `TooltipEvent`）；
-- 仅 editor assembly（asmdef `includePlatforms: ["Editor"]`），无运行时依赖；路线 B 引入 Harmony（仅 editor 依赖）；
+- 仅 editor assembly（asmdef `includePlatforms: ["Editor"]`），无运行时依赖；路线 B 引入 Harmony（仅 editor 依赖），经 `Assembly.LoadFrom` 运行时动态加载（不进程序集元数据引用表，规避 Burst 入口扫描对 0Harmony 元数据的哈希缺陷）；
 - 版本风险：路线 B 补丁按托管方法签名匹配，编辑器小版本签名漂移即失效（插件降级为全英文 + Console 警告），升级需回归；
 - 仅使用官方公开 API（`TooltipEvent`、`RegisterCallback`、`EditorPrefs`、`EditorApplication` 等）；
 - 回调内零 IO/零重计算：字典预加载为内存字典，每次 tooltip 显示仅一次查找；
