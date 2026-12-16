@@ -1,5 +1,5 @@
 {
-    "name": "com.xiake-1.inspector-tooltip-zh.editor",
+    "name": "com.xiake-1.unity-tooltip-zh.editor",
     "rootNamespace": "TooltipZh",
     "references": [
         "0Harmony"

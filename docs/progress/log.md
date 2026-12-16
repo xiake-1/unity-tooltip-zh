@@ -112,3 +112,7 @@
 ## 2026-12-16 14:10 · 其他：Project Settings 悬浮提示判定为②类（原生文档路径）
 - 结果: 用户报 Project Settings → Physics → Gravity 悬停仍英文（该串在 po 带中文、字典在列，源 AutoDocumentation.cpp）。log-only 探针实测：Settings 窗悬停**无任何 UIElements TooltipEvent**（探针零记录、无编译错误）→ 弹层由原生文档服务直接绘制，与 Inspector 原生属性表行（AudioSource Loop、Min Distance）同族；无托管切点，现方案翻译不了。规格限制条款扩展明确含 Project Settings。
 - 验证证据: TooltipSettingsProbe（仅记录不改写）用户悬停期间零记录；Editor.log 无探针编译错误；diagnose_settings.py 证实串在 po 带中文且在 full.json。探针已删。
+
+## 2026-12-16 14:25 · 重要变更：收尾三件套完成（定名改名、README 使用说明、GitHub v0.1 发布）
+- 结果: 包定名 com.xiake-1.inspector-tooltip-zh（package.json + asmdef 文件同步改名、meta 保留防 guid 漂移；Test 项目 manifest 同步）；根 README 增「使用说明」节（安装/开关/自定义字典/已知限制/目标环境）；GitHub 公开仓库 xiake-1/unity-tooltip-zh 建立并发布 v0.1（main 推送 + tag v0.1 + Release 含安装说明）。
+- 验证证据: Editor.log「com.xiake-1.inspector-tooltip-zh@file:D:\Work\Deepseek\Plugins\Unity\Unity-Tooltip-ZH\package」解析成功、patched=9、0 error CS；git commit 98 files、gh repo create/push/tag/release 成功（https://github.com/xiake-1/unity-tooltip-zh 与 releases/tag/v0.1）。
