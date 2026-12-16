@@ -26,7 +26,7 @@ updated: 2026-12-16
 - 修改编辑器二进制文件、修改编辑器语言包（.po/.mo）、DLL 内字符串直接替换；
 - 团结引擎 2022.3.62t8（未验证，不承诺）；
 - 非 UIElements 窗口（如原生弹窗）的 tooltip——不在拦截范围，保持原样。
-- **原生文档库 tooltip（已知限制）**：经原生文档库（AutoDocumentation）绘制悬浮弹层的行保持英文——含 Inspector 原生属性表行（AudioSource Loop/Mute/Bypass、Min Distance）与 **Project Settings 窗格行**（如 Physics→Gravity；探针实测悬停无 UIElements TooltipEvent，弹层由原生文档服务直接绘制）；无托管切点；翻译需改原生/二进制，简报 §3 已否决。日志见 progress/log.md 2026-12-16 12:47 与 14:1x 事件。
+- **原生文档库 tooltip（已知限制）**：经原生文档库（AutoDocumentation）绘制悬浮弹层的行保持英文——含 Inspector 原生属性表行（AudioSource Loop/Mute/Bypass、Min Distance）与 **Project Settings 窗格行**（如 Physics→Gravity）；无托管切点（TooltipEvent 触发但载荷空；深树 dump walked≈6/8、tooltipElements=0——行不在托管树；gravity 串不在托管字面量集；无托管文档 getter）；翻译需改原生/二进制，简报 §3 已否决。分支 feature/native-doc-tooltips 尝试结论见 ADR 0002。
 
 ## 约束
 - 目标编辑器：官方 Unity 2022.3.62f3c1（已实证 UnityEngine.UIElementsModule.dll 含 `TooltipEvent`）；

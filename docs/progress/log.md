@@ -129,3 +129,11 @@
 - 结果: 699 片段候选全量处理：639 条语言性分 4 批机翻入表，60 条非语言性（纯符号/尺寸/代码）与品牌/版本/标识符类（.NET、CoreCLR、IL2CPP、RT x、UV 语义码、[模板占位] 等）跳过；乱码 2 条以三键变体修复（弯引号 / 直引号 / po 原样 U+FFFD——po 源文件本身含 U+FFFD，运行时串引号形态不可静态确证，三变体全覆盖）；字典 12831 → 13417。
 - 验证证据: extract_full keptTotal=13417 / untranslatedTotal=1022；字典含 6 条 Prevent Updates 键（含 U+FFFD 变体）；离线编译 0 错误；Editor.log 域重载周期应用。
 - 备注: 片段多为标签字面量，钩子仅查询 tooltip 参数，实际命中率取决于运行时路径；自定义字典（Assets/TooltipZh/）仍为最终兜底。
+
+## 2026-12-16 15:05 · 其他：v0.4 tag + Release 发布
+- 结果: package.json 版本 0.4.0；tag v0.4 与 GitHub Release v0.4 发布（字典 13417 条更新承载版）；安装 URL #v0.4。
+- 验证证据: git commit f512bf0 + tag v0.4 + push；https://github.com/xiake-1/unity-tooltip-zh/releases/tag/v0.4。
+
+## 2026-12-16 14:42 · 其他：②类分支尝试收尾——托管范围不可行
+- 结果: 分支 feature/native-doc-tooltips 尝试收尾。证据链：① rescan 版探针记录 EVENT ProjectSettingsWindow | (null) ×N（事件触发但载荷空）；② 定时深树 dump：ProjectSettingsWindow walked≈6 / InspectorWindow walked≈8、tooltipElements=0（行内容不在托管树，原生控件宿主）；③ gravity 串不在托管字面量集；④ 无托管文档 getter。结论：②类弹层由原生文档服务绘制、托管无切点；唯一彻底解法（原生二进制 patch）仍否决。②类维持已知限制；ADR 0002 补结论段；规格限制段同步证据。
+- 验证证据: TooltipNativeProbe.log 14:38:23–14:40:21（EVENT null 行 + AUTODUMP 0/5-8/0 行）；探针已删。分支是否合入 main 由用户定。
