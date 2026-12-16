@@ -120,3 +120,12 @@
 ## 2026-12-16 14:35 · 重要变更：包身份改名 unity-tooltip-zh（v0.2 发布）
 - 结果: 用户指令「改成 unity-tooltip-zh，GitHub 安装同名」：package name=com.xiake-1.unity-tooltip-zh、displayName=unity-tooltip-zh、version 0.2.0；asmdef 同步改名（meta 随迁防 guid 漂移）；Test manifest 同步；GitHub 发布 v0.2（tag + Release，安装 URL `…git?path=/package#v0.2`）；v0.1 保持不动作历史版本。
 - 验证证据: Editor.log「com.xiake-1.unity-tooltip-zh@file:D:\Work\Deepseek\Plugins\Unity\Unity-Tooltip-ZH\package」解析成功、patched=9、0 error CS；git push main+tag v0.2（commit b066a90）；gh release v0.2（releases/tag/v0.2）。
+
+## 2026-12-16 14:45 · 重要变更：展示名改插件风格命名（v0.3 发布）
+- 结果: 用户指令「与其他插件命名一致：首字母大写、无连字符、用空格」：displayName=「Unity Tooltip Zh」（version 0.3.0）；内部 scoped 名 com.xiake-1.unity-tooltip-zh 不变（Unity 命名规则不允许空格）；GitHub 发布 v0.3（tag + Release，安装 URL #v0.3）。
+- 验证证据: Editor.log 包解析成功、patched=9、0 error CS；git commit 98dd6f6 + tag v0.3 + push；gh release v0.3（releases/tag/v0.3）。
+
+## 2026-12-16 14:55 · 重要变更：片段全量机翻完成 + 乱码边缘串修复（字典 13417）
+- 结果: 699 片段候选全量处理：639 条语言性分 4 批机翻入表，60 条非语言性（纯符号/尺寸/代码）与品牌/版本/标识符类（.NET、CoreCLR、IL2CPP、RT x、UV 语义码、[模板占位] 等）跳过；乱码 2 条以三键变体修复（弯引号 / 直引号 / po 原样 U+FFFD——po 源文件本身含 U+FFFD，运行时串引号形态不可静态确证，三变体全覆盖）；字典 12831 → 13417。
+- 验证证据: extract_full keptTotal=13417 / untranslatedTotal=1022；字典含 6 条 Prevent Updates 键（含 U+FFFD 变体）；离线编译 0 错误；Editor.log 域重载周期应用。
+- 备注: 片段多为标签字面量，钩子仅查询 tooltip 参数，实际命中率取决于运行时路径；自定义字典（Assets/TooltipZh/）仍为最终兜底。

@@ -86,7 +86,11 @@ namespace TooltipIlProbe
                                 bool callsTr = false;
                                 foreach (var ins in method.Body.Instructions)
                                 {
-                                    if (ins.Operand is MethodReference mr && mr.Name == "TrTextContent") { callsTr = true; break; }
+                                    var mr0 = ins.Operand as MethodReference;
+                                    if (mr0 == null) continue;
+                                    if (mr0.Name == "TrTextContent" || mr0.Name == "set_tooltip"
+                                        || (mr0.DeclaringType.FullName == "UnityEngine.GUIContent" && mr0.Name == ".ctor"))
+                                    { callsTr = true; break; }
                                 }
                                 if (!callsTr) continue;
                                 foreach (var ins in method.Body.Instructions)
@@ -167,6 +171,49 @@ namespace TooltipIlProbe
                     }
                 }
                 foreach (var s in set) Console.WriteLine(s);
+                return 0;
+            }
+
+            if (args.Length >= 2 && args[0] == "--dump-literals")
+            {
+                // 与 --tooltip-sources 同集合，但直接以 UTF-8 写文件（避开控制台代码页乱码）
+                var set = new SortedSet<string>(StringComparer.Ordinal);
+                var scanPaths = new List<string>();
+                scanPaths.Add(@"D:\Soft\Work\Unity\UnityEditor\2022.3.62f3c1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll");
+                scanPaths.Add(@"D:\Soft\Work\Unity\UnityEditor\2022.3.62f3c1\Editor\Data\Managed\UnityEditor.dll");
+                var scriptAsm = @"D:\Work\Unity\Test\Library\ScriptAssemblies";
+                if (Directory.Exists(scriptAsm))
+                {
+                    foreach (var d in Directory.GetFiles(scriptAsm, "*.dll")) scanPaths.Add(d);
+                }
+                foreach (var scanPath in scanPaths)
+                {
+                    AssemblyDefinition asm;
+                    try { asm = AssemblyDefinition.ReadAssembly(scanPath); }
+                    catch (Exception ex) { Console.Error.WriteLine("READ ERROR " + scanPath + ": " + ex.Message); continue; }
+                    foreach (var module in asm.Modules)
+                    {
+                        foreach (var type in module.GetTypes())
+                        {
+                            foreach (var method in type.Methods)
+                            {
+                                if (!method.HasBody) continue;
+                                bool callsTr = false;
+                                foreach (var ins in method.Body.Instructions)
+                                {
+                                    if (ins.Operand is MethodReference mr && mr.Name == "TrTextContent") { callsTr = true; break; }
+                                }
+                                if (!callsTr) continue;
+                                foreach (var ins in method.Body.Instructions)
+                                {
+                                    if (ins.OpCode == OpCodes.Ldstr && ins.Operand is string s0 && s0.Length > 0) set.Add(s0);
+                                }
+                            }
+                        }
+                    }
+                }
+                File.WriteAllLines(args[1], set, new System.Text.UTF8Encoding(false));
+                Console.WriteLine("dumped " + set.Count + " literals to " + args[1]);
                 return 0;
             }
 

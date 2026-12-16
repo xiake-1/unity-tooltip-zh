@@ -9,6 +9,15 @@
 （如需查看完整错误消息，请参阅位于 [%s] 的编辑器日志文件）
 
   src: Editor/Platform/OSX/EditorUtility.mm:320 Editor/Platform/OSX/EditorUtility.mm:413
+- EN: Cancel
+  ZH: 取消
+  src: Editor/Platform/OSX/EditorUtility.mm:353 Editor/Platform/Linux/EditorUtility.cpp:325 Editor/Platform/Windows/EditorUtili
+- EN: Edit
+  ZH: 编辑
+  src: Editor/Platform/Windows/MenuControllerWin.cpp:587 [MenuItem]Editor/Mono/PlayerPrefsSettings.cs:8
+- EN: Undo
+  ZH: 撤销
+  src: Editor/Platform/Windows/MenuControllerWin.cpp:905 Editor/Mono/Undo/UndoWindow.cs:26
 - EN: Saving Prefab during OnValidate, physics trigger/contact, animation event callbacks, rendering callbacks is not allowed.
   ZH: 不允许在 OnValidate、物理触发/接触、动画事件回调、渲染回调期间保存预制件。
   src: Editor/Mono/Prefabs/PrefabUtility.bindings.cpp:659
@@ -57,12 +66,3 @@
 - EN: The script is an editor script.
   ZH: 该脚本是一个编辑器脚本。
   src: Editor/Src/DragAndDropForwarding.cpp:970
-- EN: Can't add script component '%s' because the script class cannot be found. Make sure that there are no compile errors and that the file name and class name match.
-  ZH: 无法添加脚本组件 '%s'，因为无法找到脚本类。确保没有编译错误，并且文件名和类名匹配。
-  src: Editor/Src/DragAndDropForwarding.cpp:977 Editor/Src/DragAndDropForwarding.cpp:1002
-- EN: Drag MonoBehaviour
-  ZH: 拖拽 MonoBehaviour
-  src: Editor/Src/DragAndDropForwarding.cpp:982
-- EN: Can't add script '%s' to the GameObject '%s' 
-  ZH: 无法将脚本 '%s' 添加到游戏对象 '%s’
-  src: Editor/Src/DragAndDropForwarding.cpp:990
