@@ -18,7 +18,7 @@
 
 ## 使用说明
 
-- **安装**：UPM git 地址 `https://github.com/xiake-1/unity-tooltip-zh.git?path=/package#v0.2`（包名 `com.xiake-1.unity-tooltip-zh`，PM 显示 `unity-tooltip-zh`）；或将 `package/` 拷入项目 `Packages/` 作嵌入式包；或 manifest `file:` 引用。
+- **安装**：UPM git 地址 `https://github.com/xiake-1/unity-tooltip-zh.git?path=/package#v0.3`（包名 `com.xiake-1.unity-tooltip-zh`，PM 显示 `Unity Tooltip Zh`）；或将 `package/` 拷入项目 `Packages/` 作嵌入式包；或 manifest `file:` 引用。
 - **开关**：菜单 `Window → Inspector Tooltip ZH → Enabled`（勾选=开）；`Preferences → Tooltip ZH` 页含总开关与三分类开关（Inspector / Add Component / 其他窗口），即时生效、EditorPrefs 持久。
 - **自定义字典**：项目 `Assets/TooltipZh/` 下放 JSON（`[{"en":"English","zh":"中文"}]` 或 `{"English":"中文"}`），2s 热加载、同键覆盖内建；非法文件忽略并警告。
 - **已知限制**：原生文档库悬浮行（Project Settings 各窗格、Inspector 部分文档行如 AudioSource Loop/Min Distance）保持英文——无托管切点，详见规格「不在范围」。

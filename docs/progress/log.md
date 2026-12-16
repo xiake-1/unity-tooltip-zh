@@ -116,3 +116,7 @@
 ## 2026-12-16 14:25 · 重要变更：收尾三件套完成（定名改名、README 使用说明、GitHub v0.1 发布）
 - 结果: 包定名 com.xiake-1.inspector-tooltip-zh（package.json + asmdef 文件同步改名、meta 保留防 guid 漂移；Test 项目 manifest 同步）；根 README 增「使用说明」节（安装/开关/自定义字典/已知限制/目标环境）；GitHub 公开仓库 xiake-1/unity-tooltip-zh 建立并发布 v0.1（main 推送 + tag v0.1 + Release 含安装说明）。
 - 验证证据: Editor.log「com.xiake-1.inspector-tooltip-zh@file:D:\Work\Deepseek\Plugins\Unity\Unity-Tooltip-ZH\package」解析成功、patched=9、0 error CS；git commit 98 files、gh repo create/push/tag/release 成功（https://github.com/xiake-1/unity-tooltip-zh 与 releases/tag/v0.1）。
+
+## 2026-12-16 14:35 · 重要变更：包身份改名 unity-tooltip-zh（v0.2 发布）
+- 结果: 用户指令「改成 unity-tooltip-zh，GitHub 安装同名」：package name=com.xiake-1.unity-tooltip-zh、displayName=unity-tooltip-zh、version 0.2.0；asmdef 同步改名（meta 随迁防 guid 漂移）；Test manifest 同步；GitHub 发布 v0.2（tag + Release，安装 URL `…git?path=/package#v0.2`）；v0.1 保持不动作历史版本。
+- 验证证据: Editor.log「com.xiake-1.unity-tooltip-zh@file:D:\Work\Deepseek\Plugins\Unity\Unity-Tooltip-ZH\package」解析成功、patched=9、0 error CS；git push main+tag v0.2（commit b066a90）；gh release v0.2（releases/tag/v0.2）。
