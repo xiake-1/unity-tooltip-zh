@@ -1,0 +1,1209 @@
+{
+  "source": "D:\\Soft\\Work\\Unity\\UnityEditor\\2022.3.62f3c1\\Editor\\Data\\Localization\\zh-hans.po",
+  "filter": "managed inspector/editor sources (Editor/Mono/Inspector/ or *Inspector.cs or *Editor.cs) AND msgid sentence-like (ends with '.') AND msgstr non-empty",
+  "seedSelection": "common-component inspector sources first, then po order; cap 300",
+  "filteredTotal": 1391,
+  "seedCount": 300,
+  "entries": [
+    {
+      "en": "The local position of this GameObject relative to the parent.",
+      "zh": "此游戏对象相对于父级的局部位置。"
+    },
+    {
+      "en": "The local scaling of this GameObject relative to the parent.",
+      "zh": "此游戏对象相对于父级的局部缩放。"
+    },
+    {
+      "en": "Due to floating-point precision limitations, it is recommended to bring the world coordinates of the GameObject within a smaller range.",
+      "zh": "由于浮点精度限制，推荐将游戏对象的世界坐标放置在一个更小的范围内。"
+    },
+    {
+      "en": "The local rotation of this GameObject relative to the parent.",
+      "zh": "此游戏对象相对于父级的局部旋转。"
+    },
+    {
+      "en": "The normalized position in the parent rectangle that the lower left corner is anchored to.",
+      "zh": "在父级矩形中的归一化位置，锚定点在左下角。"
+    },
+    {
+      "en": "The normalized position in the parent rectangle that the upper right corner is anchored to.",
+      "zh": "在父级矩形中的归一化位置，锚定点在右下角。"
+    },
+    {
+      "en": "The pivot point specified in normalized values between 0 and 1. The pivot point is the origin of this rectangle. Rotation and scaling are around this point.",
+      "zh": "表示为归一化值 0 到 1 之间的轴心点。轴心点是此矩形的原点。旋转和缩放都围绕此点。"
+    },
+    {
+      "en": "The local scaling of this Game Object relative to the parent. This scales everything including image borders and text.",
+      "zh": "游戏对象相对于父级的局部缩放。此选项缩放所有，包括图像边框和和文本。"
+    },
+    {
+      "en": "Mass of this rigid body.",
+      "zh": "此刚体的质量。"
+    },
+    {
+      "en": "Controls whether gravity affects this rigid body.",
+      "zh": "控制重力是否影响此刚体。"
+    },
+    {
+      "en": "Damping factor that affects how this body resists linear motion.",
+      "zh": "影响此关节体抵抗线性运动的阻尼系数。"
+    },
+    {
+      "en": "Damping factor that affects how this body resists rotations.",
+      "zh": "影响此关节体抵抗旋转的阻尼系数。"
+    },
+    {
+      "en": "Controls whether physics affects the rigidbody.",
+      "zh": "控制物理是否影响刚体。"
+    },
+    {
+      "en": "Smooths out the effect of running physics at a fixed frame rate.",
+      "zh": "使固定帧率运行物理的效果更流畅。"
+    },
+    {
+      "en": "Use the calculated center of mass or set it directly.",
+      "zh": "使用计算的质心或直接设置。"
+    },
+    {
+      "en": "Use the calculated tensor or set it directly.",
+      "zh": "使用计算的张量或直接设置。"
+    },
+    {
+      "en": "The local space coordinates of the center of mass.",
+      "zh": "质心的本地空间坐标。"
+    },
+    {
+      "en": "The diagonal inertia tensor of mass relative to the center of mass.",
+      "zh": "质量相对于质心的对角惯性张量。"
+    },
+    {
+      "en": "The rotation of the inertia tensor.",
+      "zh": "惯性张量的旋转。"
+    },
+    {
+      "en": "The method to use to detect collisions for child colliders: discrete (default) or various modes of continuous collision detection that can help solving fast moving object issues.",
+      "zh": "用于检测子碰撞体碰撞的方法：离散（默认）或各种连续碰撞检测模式（可以帮助解决对象快速移动问题）。"
+    },
+    {
+      "en": "What to display in empty areas of this Camera's view.\n\nChoose Skybox to display a skybox in empty areas, defaulting to a background color if no skybox is found.\n\nChoose Solid Color to display a background color in empty areas.\n\nChoose Depth Only to display nothing in empty areas.\n\nChoose Don't Clear to display whatever was displayed in the previous frame in empty areas.",
+      "zh": "此摄像机视图的空白区域中显示什么。\n\n选择天空盒会在空白区域显示天空盒；如果未找到天空盒，则默认为背景色。\n\n选择纯色会在空白区域显示背景色。\n\n选择仅深度不会在空白区域显示任何内容。\n\n选择不清除会在空白区域显示前一帧中的内容。"
+    },
+    {
+      "en": "The Camera clears the screen to this color before rendering.",
+      "zh": "在渲染之前，相机会将屏幕清除为此颜色。"
+    },
+    {
+      "en": "How the Camera renders perspective.\n\nChoose Perspective to render objects with perspective.\n\nChoose Orthographic to render objects uniformly, with no sense of perspective.",
+      "zh": "相机如何渲染透视图。\n\n选择透视使用透视渲染对象。\n\n选择正交均匀渲染对象，没有透视感。"
+    },
+    {
+      "en": "The vertical size of the camera view.",
+      "zh": "摄像机视图的垂直尺寸。"
+    },
+    {
+      "en": "The camera's view angle measured in degrees along the selected axis.",
+      "zh": "摄像机沿着选定轴的视角，以度为单位测量。"
+    },
+    {
+      "en": "Four values that indicate where on the screen this camera view will be drawn. Measured in Viewport Coordinates (values 0-1).",
+      "zh": "表明在屏幕上绘制此摄像机视图位置的四个值。在视口坐标中测量（值为 0-1）。"
+    },
+    {
+      "en": "The size of the camera sensor in millimeters.",
+      "zh": "以毫米为单位的相机传感器的尺寸。"
+    },
+    {
+      "en": "Offset from the camera sensor. Use these properties to simulate a shift lens. Measured as a multiple of the sensor size.",
+      "zh": "与相机传感器的偏移。使用这些属性来模拟移位镜头。该值作为传感器尺寸的一个倍数衡量。"
+    },
+    {
+      "en": "The sensor sensitivity (ISO).",
+      "zh": "传感器灵敏度 (ISO)。"
+    },
+    {
+      "en": "The exposure time, in second.",
+      "zh": "曝光时间（以秒为单位）。"
+    },
+    {
+      "en": "The aperture number, in f-stop.",
+      "zh": "光圈数（用 f-stop 表示）。"
+    },
+    {
+      "en": "The focus distance of the lens. The Depth of Field Volume override uses this value if you set focusDistanceMode to FocusDistanceMode.Camera.",
+      "zh": "镜头的焦距。如果您将 focusDistanceMode 设置为 FocusDistanceMode.Camera，景深体积覆盖使用此值。"
+    },
+    {
+      "en": "The number of diaphragm blades.",
+      "zh": "光圈叶片数量。"
+    },
+    {
+      "en": "Maps an aperture range to blade curvature.",
+      "zh": "将光圈范围映射至叶片曲率。"
+    },
+    {
+      "en": "The strength of the \"cat eye\" effect on bokeh (optical vignetting).",
+      "zh": "散景上的\"猫眼\"效应强度（光晕）。"
+    },
+    {
+      "en": "Stretches the sensor to simulate an anamorphic look. Positive values distort the Camera vertically, negative will distort the Camera horizontally.",
+      "zh": "拉伸传感器以模拟变形外观。正值使摄像机垂直变形，负值将使摄像机水平变形。"
+    },
+    {
+      "en": "Common sensor sizes. Choose an item to set Sensor Size, or edit Sensor Size for your custom settings.",
+      "zh": "常见的传感器尺寸。选择一个项目来设置传感器尺寸，或者编辑您自定义设置的传感器尺寸。"
+    },
+    {
+      "en": "Choose a rendering method for this camera.\n\nUse Graphics Settings to use the rendering path specified in graphics settings.\n\nUse Forward to render all objects with one pass per light.\n\nUse Deferred to draw all objects once without lighting and then draw the lighting of all objects at the end of the render queue.\n\nUse Legacy Vertex Lit to render all lights in a single pass, calculated at vertices.",
+      "zh": "为该摄像机选择渲染方法。\n\n使用图形设置以使用图形设置中指定的渲染路径。\n\n使用前向以渲染所有对象，每个光源一个通道。\n\n使用延迟以在没有光照的情况下绘制一次所有对象，然后在渲染队列结束时绘制所有对象的光照。\n\n使用旧版顶点光照，以在一个通道中渲染所有光照，在顶点计算。"
+    },
+    {
+      "en": "The simulated distance between the lens and the sensor of the physical camera. Larger values give a narrower field of view.",
+      "zh": "物理摄像机的镜头与传感器之间的模拟距离。较大的值将提供更窄的视野。"
+    },
+    {
+      "en": "Occlusion Culling disables rendering of objects when they are not currently seen by the camera because they are obscured (occluded) by other objects.",
+      "zh": "当对象被其他对象阻挡（遮挡）而不能被摄像机所看到时，遮挡剔除功能会禁用对象的渲染。"
+    },
+    {
+      "en": "High Dynamic Range gives you a wider range of light intensities, so your lighting looks more realistic. With it, you can still see details and experience less saturation even with bright light.",
+      "zh": "高动态范围提供更广泛的光强度，使光照看起来更逼真。有了它，即使在亮光下，仍然可以看到细节并产生更低的饱和度。"
+    },
+    {
+      "en": "Use Multi Sample Anti-aliasing to reduce aliasing.",
+      "zh": "使用多重采样抗锯齿减少锯齿。"
+    },
+    {
+      "en": "Determines how the rendered area (resolution gate) fits into the sensor area (film gate).",
+      "zh": "确定渲染区域（分辨率门）如何适应传感器区域（胶片门）。"
+    },
+    {
+      "en": "Scales render textures to support dynamic resolution if the target platform/graphics API supports it.",
+      "zh": "如果目标平台/图形 API 支持动态分辨率，缩放渲染纹理以支持动态分辨率。"
+    },
+    {
+      "en": "Field of view axis.",
+      "zh": "视野轴。"
+    },
+    {
+      "en": "Show the tetrahedron wireframe visualizing the blending between probes.",
+      "zh": "显示可视化探测器之间混合的四面体线框。"
+    },
+    {
+      "en": "The local position of this probe relative to the parent group.",
+      "zh": "探测器相对于父级组的局部位置。"
+    },
+    {
+      "en": "Add a Light Probe to the Light Probe Group.",
+      "zh": "向光照探针组中添加光照探针。"
+    },
+    {
+      "en": "Delete the selected Light Probes from the Light Probe Group.",
+      "zh": "从光照探针组中删除选定的光照探针。"
+    },
+    {
+      "en": "Select all Light Probes in the Light Probe Group.",
+      "zh": "选择光照探针组中的所有光照探针。"
+    },
+    {
+      "en": "Duplicate the selected Light Probes.",
+      "zh": "复制选定的光照探针。"
+    },
+    {
+      "en": "When enabled, removes visible overshooting often observed as ringing on objects affected by intense lighting at the expense of reduced contrast.",
+      "zh": "启用后，可以消除可见的过冲（通常视为受到强烈光照影响但会降低对比度的对象上的振铃）。"
+    },
+    {
+      "en": "Change positions for Light Probes.",
+      "zh": "更改光照探测器的位置。"
+    },
+    {
+      "en": "Exit Light Probe Positions Editing.",
+      "zh": "退出光照探测器位置编辑。"
+    },
+    {
+      "en": "Progressive CPU Lightmapper is not avaliable on Apple silicon. Use Progressive GPU Lightmapper instead.",
+      "zh": "Apple silicon 不支持渐进 CPU 光照贴图烘焙器。请改用渐进 GPU 光照贴图烘焙器。"
+    },
+    {
+      "en": "Enlighten Baked Global Illumination is deprecated and no longer available in 2023.1 and later. Use the Progressive CPU or GPU Lightmapper instead.",
+      "zh": "Enlighten 烘焙全局光照已弃用，在 2023.1 及之后的版本中不再可用。请改用渐进式 CPU 或 GPU 光照贴图烘焙器。"
+    },
+    {
+      "en": "Enlighten Baked Global Illumination is deprecated and no longer available in 2023.1 and later. Use the Progressive GPU Lightmapper instead.",
+      "zh": "Enlighten 烘焙全局光照已弃用，在 2023.1 及之后的版本中不再可用。请改用渐进式 GPU 光照贴图烘焙器。"
+    },
+    {
+      "en": "Directional Mode is not supported. Fallback will be Non-Directional.",
+      "zh": "不支持定向模式。后退将是非定向的。"
+    },
+    {
+      "en": "The current hardware or system configuration does not support the selected denoiser. Select a different denoiser.",
+      "zh": "当前的硬件或系统配置不支持选定的降噪器。请选择其他降噪器。"
+    },
+    {
+      "en": "Automatically generates lighting data in the Scene when any changes are made to the lighting systems.",
+      "zh": "照明系统进行任何更改时，在场景中自动生成照明数据。"
+    },
+    {
+      "en": "Controls whether Mixed and Baked lights will use baked Global Illumination. If enabled, Mixed lights are baked using the specified Lighting Mode and Baked lights will be completely baked and not adjustable at runtime.",
+      "zh": "控制混合和烘焙光照是否使用烘焙全局照明。如果启用，混合光照将使用指定的照明模式进行烘焙，烘焙光照将完全烘焙，且在运行时无法调整。"
+    },
+    {
+      "en": "Multiplier for indirect lighting. Use with care.",
+      "zh": "反弹比例|间接光乘数。请谨慎使用。"
+    },
+    {
+      "en": "Threshold for updating realtime GI. A lower value causes more frequent updates (default 1.0).",
+      "zh": "更新实时 GI 的阈值。较低的值会导致更频繁的更新（默认值为 1.0）。"
+    },
+    {
+      "en": "Controls the amount of light bounced between surfaces by intensifying the albedo of materials in the scene. Increasing this draws the albedo value towards white for indirect light computation. The default value is physically accurate.",
+      "zh": "通过增强场景中材质的反照率来控制平面之间反射的光量。对于间接光计算，增加此值会使其反照率值接近白色。默认值在物理上是准确的。"
+    },
+    {
+      "en": "Controls the brightness of indirect light stored in realtime and baked lightmaps. A value above 1.0 will increase the intensity of indirect light while a value less than 1.0 will reduce indirect light intensity.",
+      "zh": "控制存储在实时和烘焙光照贴图中的间接光的亮度。大于 1.0 的值将增加间接光的强度，而小于 1.0 的值将减小间接光强度。"
+    },
+    {
+      "en": "Controls whether baked and realtime lightmaps will store directional lighting information from the lighting environment. Options are Directional and Non-Directional.",
+      "zh": "控制烘焙和实时光照贴图是否存储来自照明环境的定向光照信息。选项有定向和非定向。"
+    },
+    {
+      "en": "Allows the adjustment of advanced parameters that affect the process of generating a lightmap for an object using global illumination.",
+      "zh": "允许调整影响生成使用全局照明对象的光照贴图的过程的高级参数。"
+    },
+    {
+      "en": "Precompute Realtime indirect lighting for realtime lights and static objects. In this mode realtime lights, ambient lighting, materials of static objects (including emission) will generate indirect lighting at runtime. Only static objects are blocking and bouncing light, dynamic objects receive indirect lighting via light probes.",
+      "zh": "预计算实时灯光和静态物体的实时间接照明。在此模式下，实时灯光、环境光线和静态物体的材质（包括发射）将在运行时生成间接照明。只有静态物体会阻挡并反射光线，动态物体会通过光照探测器接收间接照明。"
+    },
+    {
+      "en": "Specifies the Global Illumination mode that should be used for handling ambient light in the Scene. This property is not editable unless both Realtime Global Illumination and Baked Global Illumination are enabled for the scene.",
+      "zh": "指定用于处理场景中环境光的全局照明模式。除非为场景同时启用了实时全局照明和烘焙全局照明，否则此属性不可编辑。"
+    },
+    {
+      "en": "Bake Global Illumination for mixed lights and static objects. May bake both direct and/or indirect lighting based on settings. Only static objects are blocking and bouncing light, dynamic objects receive baked lighting via light probes.",
+      "zh": "混合照明和静态物体的烘焙全局照明。可以根据设置烘焙直接和/或间接照明。只有静态物体才会阻挡并反射光照，动态物体会通过光照探测器接收烘焙照明。"
+    },
+    {
+      "en": "This renderer has more materials than the Mesh has submeshes. Multiple materials will be applied to the same submesh, which costs performance. Consider using multiple shader passes.",
+      "zh": "此渲染器的材质多于网格的子网格。多个材质将应用于同一子网格，这会降低性能。考虑使用多个着色器通道。"
+    },
+    {
+      "en": "This Renderer uses static batching and instanced Shaders. When the Player is active, instancing is disabled. If you want instanced Shaders at run time, disable static batching.",
+      "zh": "此渲染器使用静态批处理和实例化着色器。播放器处于活动状态时，实例化被禁用。如果在运行时需要实例化着色器，请禁用静态批处理。"
+    },
+    {
+      "en": "Note that BlendShape weight range is clamped. This can be disabled in Player Settings.",
+      "zh": "请注意，BlendShape 权重范围受到钳制。这可以在播放器设置中禁用。"
+    },
+    {
+      "en": "The assigned mesh is missing either bone weights with bind pose, or blend shapes. This might cause the mesh not to render in the Player. If your mesh does not have either bone weights with bind pose, or blend shapes, use a Mesh Renderer instead of Skinned Mesh Renderer.",
+      "zh": "分配的网格缺少基于绑定动作的骨骼权重或混合形状。这可能导致网格无法在播放器中渲染。如果您的网格没有基于绑定动作的骨骼权重或混合形状，请使用网格渲染器而不是蒙皮网格渲染器。"
+    },
+    {
+      "en": "The bounding box that encapsulates the mesh.",
+      "zh": "包裹网格的包围盒。"
+    },
+    {
+      "en": "Number of bones to use per vertex during skinning.",
+      "zh": "在蒙皮期间每个顶点使用的骨骼数量。"
+    },
+    {
+      "en": "The mesh used by this renderer.",
+      "zh": "此渲染器使用的网格。"
+    },
+    {
+      "en": "Transform with which the bounds move, and the space in which skinning is computed.",
+      "zh": "边界移动时使用的变换以及计算蒙皮时所在的空间。"
+    },
+    {
+      "en": "This value defines how much the center portion will stretch before it tiles.",
+      "zh": "此值定义了中心部分在平铺之前拉伸多少。"
+    },
+    {
+      "en": "Specifies whether the authored mesh UVs get optimized for Realtime Global Illumination or not. When enabled, the authored UVs can get merged, and are scaled and packed for optimization purposes. When disabled, the authored UVs are scaled and packed, but not merged.",
+      "zh": "指定创作的网格 UV 是否针对实时全局照明进行了优化。启用后，可以合并、缩放和打包创作的 UV，以便进行优化。禁用后，创作的 UV 将进行缩放和打包，但不会合并。"
+    },
+    {
+      "en": "When enabled, prevents the UV charts from being split during the precompute process for Realtime Global Illumination lighting.",
+      "zh": "启用后，可以防止在实时全局照明光照的预计算过程中拆分 UV 图表。"
+    },
+    {
+      "en": "Specifies the minimum texel size used for a UV chart. If stitching is required, a value of 4 will create a chart of 4x4 texels to store lighting and directionality. If stitching is not required, a value of 2 will reduce the texel density and provide better lighting build times and run time performance.",
+      "zh": "指定用于 UV 图表的最小纹素大小。如果需要拼合，值 4 将创建一个 4x4 纹素图表来存储照明和方向性。如果不需要拼合，则值 2 将降低纹素密度并提供更好的照明生成时间和运行时的性能。"
+    },
+    {
+      "en": "When enabled, the object will be marked as a priority object and always included in lighting calculations. Useful for objects that will be strongly emissive to make sure that other objects will be illuminated by this object.",
+      "zh": "启用后，对象将被标记为优先对象，并始终包含在照明计算中。该选项对于强烈发射的对象非常有用，可以确保其他对象被此对象照亮。"
+    },
+    {
+      "en": "When enabled, seams in baked lightmaps will get smoothed.",
+      "zh": "启用后，烘焙光照贴图中的接缝将变得平滑。"
+    },
+    {
+      "en": "Specifies the maximum worldspace distance to be used for UV chart simplification. If charts are within this distance, they will be simplified for optimization purposes.",
+      "zh": "指定用于简化 UV 图表的最大世界空间距离。如果图表在此距离内，则会简化图表以便进行优化。"
+    },
+    {
+      "en": "Specifies the maximum angle in degrees between faces sharing a UV edge. If the angle between the faces is below this value, the UV charts will be simplified.",
+      "zh": "指定共享 UV 边缘的面之间的最大角度（以度为单位）。如果面之间的角度低于此值，则将简化 UV 图表。"
+    },
+    {
+      "en": "Object's size in lightmap has reached the max atlas size.",
+      "zh": "光照贴图中对象的大小已达到最大图集大小。"
+    },
+    {
+      "en": "If you need higher resolution for this object, divide it into smaller meshes or set higher max atlas size via the LightingSettings class.",
+      "zh": "如果此对象需要更高分辨率，请将其划分为更小的网格或通过 LightingSettings 类设置更高的最大图集大小。"
+    },
+    {
+      "en": "Object's size in the realtime lightmap has reached the maximum size. If you need higher resolution for this object, divide it into smaller meshes.",
+      "zh": "实时光照贴图中对象的大小已达到最大。如果您需要此对象的更高分辨率，请将其划分为更小的网格。"
+    },
+    {
+      "en": "Mesh used by the renderer has zero UV or surface area. Non zero area is required for lightmapping.",
+      "zh": "渲染器使用的网格拥有零个 UV 或表面区域。光照贴图需要非零区域。"
+    },
+    {
+      "en": "Mesh used by the renderer doesn't have normals. Normals are needed for lightmapping.",
+      "zh": "渲染器所使用的网格没有法线。光照贴图需要法线。"
+    },
+    {
+      "en": "Mesh used by the renderer doesn't have vertices. Vertices are needed for lightmapping.",
+      "zh": "渲染器所使用的网格没有顶点。光照贴图需要顶点。"
+    },
+    {
+      "en": "Mesh with point, strip or line topology is not supported by lightmapping.",
+      "zh": "光照贴图不支持带有点、条或线拓扑的网格。"
+    },
+    {
+      "en": "This GameObject has overlapping UVs. Please adjust Mesh Importer settings or increase chart padding in your modeling package.",
+      "zh": "此游戏对象有重叠的 UV。请调整网格导入器设置或增加建模软件中的图表填充。"
+    },
+    {
+      "en": "Specifies the relative size of object's UVs within a lightmap. A value of 0 will result in the object not being lightmapped, but still contribute lighting to other objects in the Scene.",
+      "zh": "指定光照贴图中对象的 UVs 的相对大小。值为 0 将不会为对象进行光照贴图，但仍会为场景中的其他对象提供照明。"
+    },
+    {
+      "en": "Specifies the relative size of object's UVs within its albedo texture that is used when calculating the influence on surrounding objects.",
+      "zh": "指定在计算对周围对象的影响时使用的对象反照率纹理内部 UV 的相对大小。"
+    },
+    {
+      "en": "The hash of the baked GI instance.",
+      "zh": "烘焙 GI 实例的哈希。"
+    },
+    {
+      "en": "The hash of the atlas this baked GI instance is a part of.",
+      "zh": "该烘焙 GI 实例属于其中一部分的的图集哈希。"
+    },
+    {
+      "en": "The offset into the transform array instances of this atlas start at.",
+      "zh": "此图集开始的转换数组实例的偏移。"
+    },
+    {
+      "en": "The resolution in texels of the realtime lightmap that this renderer belongs to.",
+      "zh": "此渲染器所属的实时光照贴图的纹素的分辨率。"
+    },
+    {
+      "en": "The resolution in texels of the realtime lightmap packed instance.",
+      "zh": "实时光照贴图打包实例的纹素的分辨率。"
+    },
+    {
+      "en": "Is this collider a trigger? Triggers are only supported on convex colliders.",
+      "zh": "此碰撞器是一个触发器吗？仅凸面碰撞器支持触发器。"
+    },
+    {
+      "en": "Options affecting the result of the mesh processing by the physics engine.",
+      "zh": "影响物理引擎网格处理结果的选项。"
+    },
+    {
+      "en": "Reference to the Mesh to use for collisions.",
+      "zh": "引用需要用于碰撞的网格。"
+    },
+    {
+      "en": "The size of the Collider in the X, Y, Z directions.",
+      "zh": "X、Y、Z 方向上的碰撞器的尺寸。"
+    },
+    {
+      "en": "Maximum extension distance of wheel suspension, measured in local space. Suspension always extends downwards through the local Y-axis.",
+      "zh": "车轮悬架的最大延伸距离（在局部空间中测量）。悬架始终向下延伸穿过局部 Y 轴。"
+    },
+    {
+      "en": "The suspension attempts to reach a Target Position by adding spring and damping forces.",
+      "zh": "悬架尝试通过增加弹簧力和阻尼力来到达目标位置。"
+    },
+    {
+      "en": "Tire friction properties when the wheel is rolling forward.",
+      "zh": "车轮向前滚动时的轮胎摩擦特性。"
+    },
+    {
+      "en": "Tire friction properties when the wheel is rolling sideways.",
+      "zh": "车轮侧向滚动时的轮胎摩擦特性。"
+    },
+    {
+      "en": "The TerrainData asset that stores heightmaps, terrain textures, detail meshes and trees.",
+      "zh": "用于存储高度图、地形纹理，细节网格和树的 TerrainData 资产。"
+    },
+    {
+      "en": "When selected, Tree Colliders will be enabled.",
+      "zh": "选中后，将启用树木碰撞器。"
+    },
+    {
+      "en": "The axis of the capsuleâs lengthwise orientation in the GameObjectâs local space.",
+      "zh": "胶囊体在游戏对象局部空间中纵向方向的轴。"
+    },
+    {
+      "en": "The AudioClip asset played by the AudioSource. Can be undefined if the AudioSource is generating a live stream of audio via OnAudioFilterRead.",
+      "zh": "通过 AudioSource 播放的 AudioClip 资产。如果 AudioSource 正在通过 OnAudioFilterRead 生成实时音频流，可以不预定义。"
+    },
+    {
+      "en": "Only valid for Mono and Stereo AudioClips. Mono sounds will be panned at constant power left and right. Stereo sounds will have each left/right value faded up and down according to the specified pan value.",
+      "zh": "仅对单声道和立体声 AudioClips 有效。单声道声音会以恒定功率对左右进行声相处理。立体声声音会根据指定的声相值分别对左/右值进行渐强或渐弱处理。"
+    },
+    {
+      "en": "Sets how much this AudioSource is treated as a 3D source. 3D sources are affected by spatial position and spread. If 3D Pan Level is 0, all spatial attenuation is ignored.",
+      "zh": "设置此 AudioSource 被视为 3D 源的程度。 3D 源会受到空间位置和传播的影响。如果 3D Pan 级别为 0，则忽略所有空间衰减。"
+    },
+    {
+      "en": "Sets how much of the signal this AudioSource is mixing into the global reverb associated with the zones. [0, 1] is a linear range (like volume) while [1, 1.1] lets you boost the reverb mix by 10 dB.",
+      "zh": "设置此 AudioSource 混合到关联区域的全局混响中的信号量。 [0, 1]是线性范围（如音量），而[1, 1.1]可以将混响混音提高 10 dB。"
+    },
+    {
+      "en": "Specifies how much the pitch is changed based on the relative velocity between AudioListener and AudioSource.",
+      "zh": "根据 AudioListener 和 AudioSource 之间的相对速度，指定音调改变量。"
+    },
+    {
+      "en": "Sets the overall volume of the sound.",
+      "zh": "设置声音的整体音量。"
+    },
+    {
+      "en": "Sets the frequency of the sound. Use this to slow down or speed up the sound.",
+      "zh": "设置声音的频率。使用此选项可对声音减速或加速。"
+    },
+    {
+      "en": "Sets the priority of the source. Note that a sound with a larger priority value will more likely be stolen by sounds with smaller priority values.",
+      "zh": "设置源的优先级。请注意，优先级值较大的声音更有可能被具有优先级值较小的声音窃取。"
+    },
+    {
+      "en": "Enables or disables custom spatialization for the AudioSource.",
+      "zh": "启用或禁用 AudioSource 自定义空间化。"
+    },
+    {
+      "en": "Determines if the custom spatializer is applied before or after the effect filters attached to the AudioSource. This flag only has an effect if the spatialize flag is enabled on the AudioSource.",
+      "zh": "确定是在效果过滤器附加到 AudioSource 之前还是之后应用自定义 spatializer。只有 AudioSource 上启用了 spatialize 标志后，该标志才会起作用。"
+    },
+    {
+      "en": "The Camera which the events are triggered through. This is used to determine clicking and hover positions if the Canvas is in World Space render mode.",
+      "zh": "触发事件的摄像机。如果画布处于世界空间渲染模式，此设置用于确定单击或悬停位置。"
+    },
+    {
+      "en": "The Camera which will render the canvas. This is also the camera used to send events.",
+      "zh": "渲染画布的摄像机。也是用于发送事件的摄像机。"
+    },
+    {
+      "en": "For manual Camera.Render calls should the canvas resize to match the destination target.",
+      "zh": "对于手动 Camera.Render 调用，应调整画布大小以匹配目标大小。"
+    },
+    {
+      "en": "Cull if the vertex color alpha is close to zero for every vertex of the mesh.",
+      "zh": "如果网格每个顶点的顶点颜色 Alpha 接近零，则进行剔除。"
+    },
+    {
+      "en": "Use external materials if found in the project.",
+      "zh": "如果能在项目中找到，请使用外部材质。"
+    },
+    {
+      "en": "Embed the material inside the imported asset.",
+      "zh": "将材质嵌入已导入的资产中。"
+    },
+    {
+      "en": "Search and Remap...",
+      "zh": "搜索和重新映射..."
+    },
+    {
+      "en": "Click on this button to search and remap the materials from the project.",
+      "zh": "单击此按钮搜索并重映射项目中的材质。"
+    },
+    {
+      "en": "External materials to use for each embedded material.",
+      "zh": "用于每种嵌入材质的外部材质。"
+    },
+    {
+      "en": "Re-import the asset to see the list of used materials.",
+      "zh": "重新导入资产，查看已使用材质列表。"
+    },
+    {
+      "en": "Extract Materials...",
+      "zh": "提取材质..."
+    },
+    {
+      "en": "Click on this button to extract the embedded materials.",
+      "zh": "单击此按钮提取嵌入的材质。"
+    },
+    {
+      "en": "Materials are embedded inside the imported asset.",
+      "zh": "材质嵌入到已导入的资产中。"
+    },
+    {
+      "en": "Material assignments can be remapped below.",
+      "zh": "可以在下面重新映射材质分配。"
+    },
+    {
+      "en": "Remap the imported materials to materials from the Unity project.",
+      "zh": "将导入的材质重新映射到 Unity 项目中的材质。"
+    },
+    {
+      "en": "Controls if the emission is Baked or Realtime.\n\nBaked only has effect in scenes where Baked Global Illumination is enabled.\n\nRealtime uses Realtime Global Illumination if enabled in the scene. Otherwise the emission won't light up other objects.",
+      "zh": "控制发射是烘焙还是实时。\n\n烘焙仅在启用烘焙全局照明的场景中有效。\n\n实时使用的是实时全局照明（如果在场景中启用）。否则发射不会照亮其他对象。"
+    },
+    {
+      "en": "Controls if the emission is Baked or Realtime.\n\nBaked only has effect in scenes where Baked Global Illumination is enabled.\n\nRealtime won't light up other objects since Realtime Global Illumination is not supported.",
+      "zh": "控制发射是烘焙还是实时。\n\n烘焙仅在启用烘焙全局照明的场景中有效。\n\n实时不会照亮其他对象，因为不支持实时全局照明。"
+    },
+    {
+      "en": "When enabled, the lightmapper accounts for both sides of the geometry when calculating Global Illumination. Backfaces are not rendered or added to lightmaps, but get treated as valid when seen from other objects. When using the Progressive Lightmapper backfaces bounce light using the same emission and albedo as frontfaces.",
+      "zh": "启用后，光照贴图烘焙器会在计算全局照明时考虑几何体的两侧。背景不会渲染或添加到光照贴图中，但从其他对象看时会被视为有效。当使用渐进式光照贴图烘焙器时，背面时会使用与前面相同的发射和反照率反射光。"
+    },
+    {
+      "en": "Specify the parent of this material.",
+      "zh": "指定此材质的父级。"
+    },
+    {
+      "en": "Do not generate materials. Use Unity's default material instead.",
+      "zh": "不要生成材质。请改用 Unity 的默认材质。"
+    },
+    {
+      "en": "For each imported material, Unity first looks for an existing material named %MAT%.",
+      "zh": "对于每个导入的材质，Unity 将首先查找名为 %MAT% 的现有材质。"
+    },
+    {
+      "en": "Unity will look for it in the local Materials folder.",
+      "zh": "Unity 将在本地材质文件夹中查找它。"
+    },
+    {
+      "en": "Unity will do a recursive-up search for it in all Materials folders up to the Assets folder.",
+      "zh": "Unity 会在所有的材质文件夹中向上递归搜索，直至资产文件夹。"
+    },
+    {
+      "en": "Unity will search for it anywhere inside the Assets folder.",
+      "zh": "Unity 将在资产文件夹的每个角落搜索它。"
+    },
+    {
+      "en": "If it doesn't exist, a new one is created in the local Materials folder.",
+      "zh": "如果不存在，将在本地材质文件夹中创建一个新的。"
+    },
+    {
+      "en": "Extract Textures...",
+      "zh": "提取纹理..."
+    },
+    {
+      "en": "Click on this button to extract the embedded textures.",
+      "zh": "单击此按钮提取嵌入的纹理。"
+    },
+    {
+      "en": "Albedo colors in gamma space. Disable this for projects using linear color space.",
+      "zh": "伽马空间中的反照率颜色。对使用线性颜色空间的项目禁用此选项。"
+    },
+    {
+      "en": "Select the method used to generate materials during the import process.",
+      "zh": "选择在导入过程中生成材质所用的方法。"
+    },
+    {
+      "en": "The bounding shape that forces are applied inside.",
+      "zh": "在内部施力的边界形状。"
+    },
+    {
+      "en": "The inner extent of the bounding shape.",
+      "zh": "边界形状的内部范围。"
+    },
+    {
+      "en": "The outer extent of the bounding shape.",
+      "zh": "边界形状的外部范围。"
+    },
+    {
+      "en": "The length of the cylinder.",
+      "zh": "圆柱体的长度。"
+    },
+    {
+      "en": "The force to apply along the X axis.",
+      "zh": "沿 X 轴施加的力。"
+    },
+    {
+      "en": "The force to apply along the Y axis.",
+      "zh": "沿 Y 轴施加的力。"
+    },
+    {
+      "en": "The force to apply along the Z axis.",
+      "zh": "沿 Z 轴施加的力。"
+    },
+    {
+      "en": "The strength of the gravity effect.",
+      "zh": "重力效应的强度。"
+    },
+    {
+      "en": "Choose a band within the volume that particles will be attracted towards.",
+      "zh": "在体积内选择粒子将被吸引到的范围。"
+    },
+    {
+      "en": "The speed at which particles are propelled around the vortex.",
+      "zh": "粒子绕旋涡推进的速度。"
+    },
+    {
+      "en": "Controls how strongly particles are dragged into the vortex motion.",
+      "zh": "控制将粒子拖入旋涡运动中的强度。"
+    },
+    {
+      "en": "Propel particles around random axes of the shape.",
+      "zh": "推动粒子围绕形状的随机轴运动。"
+    },
+    {
+      "en": "The strength of the drag effect.",
+      "zh": "拖拽效应的强度。"
+    },
+    {
+      "en": "Adjust the drag based on the size of the particles.",
+      "zh": "根据粒子的大小调整阻力。"
+    },
+    {
+      "en": "Adjust the drag based on the velocity of the particles.",
+      "zh": "根据粒子的速度调整阻力。"
+    },
+    {
+      "en": "The texture used for the vector field.",
+      "zh": "用于矢量场的纹理。"
+    },
+    {
+      "en": "The speed multiplier applied to particles traveling through the vector field.",
+      "zh": "应用于穿过矢量场的粒子的速度乘数。"
+    },
+    {
+      "en": "Controls how strongly particles are dragged into the vector field motion.",
+      "zh": "控制将粒子拖入矢量场运动中的强度。"
+    },
+    {
+      "en": "Click to optimize curve. Optimized curves are defined by having at most 3 keys, with a key at both ends, and do not support loop or ping pong wrapping.",
+      "zh": "单击优化曲线。优化曲线的定义是最多有 3 个键，两端各有一个键，且不支持循环或乒乓包裹。"
+    },
+    {
+      "en": "Lines can rotate to face their transform component or the camera. When using Local mode, lines face the XY plane of the Transform.",
+      "zh": "线条可以旋转，面向其转换组件或相机。使用局部模式时，线条面向的是转换的 XY 平面。"
+    },
+    {
+      "en": "The gradient describing the color along the line.",
+      "zh": "描述沿线颜色的渐变。"
+    },
+    {
+      "en": "Editing is only available when editing a single LineRenderer in a scene.",
+      "zh": "只有在场景中编辑单个 LineRenderer 时才可使用编辑。"
+    },
+    {
+      "en": "Use mouse position or physics raycast to determine where to create points.",
+      "zh": "使用鼠标位置或物理光线投射来确定创建点的位置。"
+    },
+    {
+      "en": "The layer mask to use when performing raycasts.",
+      "zh": "光线投射时所用的图层蒙版。"
+    },
+    {
+      "en": "The offset applied to created points either from the scene camera or raycast normal, when using physics.",
+      "zh": "使用物理时，应用于场景摄像机或光线投射法线创建的点的偏移。"
+    },
+    {
+      "en": "How many vertices to add at each end.",
+      "zh": "每端要添加多少个顶点。"
+    },
+    {
+      "en": "How many vertices to add for each corner.",
+      "zh": "每个角要添加多少个顶点。"
+    },
+    {
+      "en": "When dragging the mouse, a new point will be created after the distance has been exceeded.",
+      "zh": "拖拽鼠标时，将在超出距离后创建一个新点。"
+    },
+    {
+      "en": "Show the wireframe visualizing the line.",
+      "zh": "显示可视化线条的线框。"
+    },
+    {
+      "en": "Generates a simplified version of the original line by removing points that fall within the specified tolerance.",
+      "zh": "通过删除落在特定公差内的点来生成简化版本的原始行。"
+    },
+    {
+      "en": "Show a preview of the simplified version of the line.",
+      "zh": "显示行简化版本预览。"
+    },
+    {
+      "en": "Inserts a new point in between selected adjacent points.",
+      "zh": "在选择的相邻点之间插入一个新点。"
+    },
+    {
+      "en": "Scale the texture along the UV coordinates using this multiplier.",
+      "zh": "使用此乘数沿 UV 坐标缩放纹理。"
+    },
+    {
+      "en": "Used to evaluate which points should be removed from the line. A higher value results in a simpler line (fewer points). A value of 0 results in the exact same line with little to no reduction.",
+      "zh": "用于评估应从线上删除哪些点。值越高，线越简单（点越少）。值为 0 会导致几乎没有删除点的完全相同的行。"
+    },
+    {
+      "en": "Apply a shadow bias to prevent self-shadowing artifacts. The specified value is the proportion of the line width at each segment.",
+      "zh": "应用阴影偏离以防止自阴影伪影。指定的值与每个段的线宽成比例。"
+    },
+    {
+      "en": "Toggle generation of normal and tangent data, for use in lit shaders.",
+      "zh": "切换切线和切线数据的生成，以便在点亮的着色器中使用。"
+    },
+    {
+      "en": "When using Linear Rendering, colors will be converted appropriately before being passed to the GPU.",
+      "zh": "使用线性渲染时，颜色将在传递到 GPU 之前进行适当转换。"
+    },
+    {
+      "en": "Edit LineRenderer Points in the Scene View.",
+      "zh": "在场景视图中编辑 LineRenderer 点。"
+    },
+    {
+      "en": "Create LineRenderer Points in the Scene View.",
+      "zh": "在场景视图中创建 LineRenderer 点。"
+    },
+    {
+      "en": "Moving an array element will copy the complete array to all other selected objects.",
+      "zh": "移动数组元素会将完整数组复制到所有其他选定对象。"
+    },
+    {
+      "en": "The multiplier applied to the curve, describing the width (in world space) along the line.",
+      "zh": "应用于描述沿线宽度（在世界空间中）的曲线的乘数。"
+    },
+    {
+      "en": "Albedo (RGB) and Transparency (A).",
+      "zh": "反射率（RGB）和透明度（B）"
+    },
+    {
+      "en": "Threshold for alpha cutoff.",
+      "zh": "alpha 分界阈值.[Threshold for alpha cutoff.]"
+    },
+    {
+      "en": "Metallic (R) and Smoothness (A).",
+      "zh": "金属度 （R） 和 光滑度 （A）。"
+    },
+    {
+      "en": "Smoothness value.",
+      "zh": "平滑度值。"
+    },
+    {
+      "en": "Smoothness scale factor.",
+      "zh": "平滑度缩放系数。"
+    },
+    {
+      "en": "Normal Map.",
+      "zh": "法线贴图。"
+    },
+    {
+      "en": "Emission (RGB).",
+      "zh": "发射 (RGB)。"
+    },
+    {
+      "en": "Texture is a normal image such as a diffuse texture or other.",
+      "zh": "纹理是一张法线贴图，例如漫反射纹理或其他。"
+    },
+    {
+      "en": "Texture is a bump or normal map.",
+      "zh": "纹理是一张凹凸或法线贴图。"
+    },
+    {
+      "en": "Texture is used for a GUI element.",
+      "zh": "纹理是用于 GUI 元素的。"
+    },
+    {
+      "en": "Texture is used for a sprite.",
+      "zh": "纹理是用于 sprite 的。"
+    },
+    {
+      "en": "Texture is used for a cursor.",
+      "zh": "纹理是用于光标的。"
+    },
+    {
+      "en": "Texture is a cookie you put on a light.",
+      "zh": "纹理是您放在灯光上的一个 cookie。"
+    },
+    {
+      "en": "Texture is a lightmap.",
+      "zh": "纹理是一张光照贴图。"
+    },
+    {
+      "en": "Texture is a directional lightmap.",
+      "zh": "纹理是定向光照贴图。"
+    },
+    {
+      "en": "Texture is a shadowmask texture.",
+      "zh": "纹理是阴影遮罩纹理。"
+    },
+    {
+      "en": "Texture is a one component texture.",
+      "zh": "纹理是单组件纹理。"
+    },
+    {
+      "en": "Texture is 2D.",
+      "zh": "纹理是 2D。"
+    },
+    {
+      "en": "Texture is a Cubemap.",
+      "zh": "纹理是一个立方体贴图。"
+    },
+    {
+      "en": "Texture is a 2D Array.",
+      "zh": "纹理是 2D 数组。"
+    },
+    {
+      "en": "Texture is 3D.",
+      "zh": "纹理是 3D。"
+    },
+    {
+      "en": "The grayscale of the image is used as a heightmap for generating the normal map.",
+      "zh": "生成法线贴图时用作高度图的图像的灰度。"
+    },
+    {
+      "en": "Texture contains 6 images arranged in one of the standard cubemap layouts - cross or sequence (+x, -x, +y, -y, +z, -z). Texture can be in vertical or horizontal orientation.",
+      "zh": "纹理包含按以下标准立方体贴图布局之一排列的 6 个图像：交叉或序列（+x、-x、+y、-y、+z、-z）。纹理可以是垂直方向或水平方向。"
+    },
+    {
+      "en": "Texture contains an image of a ball unwrapped such that latitude and longitude are mapped to horizontal and vertical dimensions (as on a globe).",
+      "zh": "纹理包含一个展开的球体的图像，纬度和经度映射到了水平和垂直维度（类似地球）。"
+    },
+    {
+      "en": "Texture contains an image of a mirrored ball.",
+      "zh": "纹理包含一张镜像球的图像。"
+    },
+    {
+      "en": "Convolve cubemap for specular reflections with varying smoothness (Glossy Reflections).",
+      "zh": "将立方体贴图卷积为具有不同平滑度的镜面反射（光泽反射）。"
+    },
+    {
+      "en": "Convolve cubemap for diffuse-only reflection (Irradiance Cubemap).",
+      "zh": "将立方体贴图卷积为仅漫反射（发光立方体贴图）。"
+    },
+    {
+      "en": "Enable if this texture is used for glossy reflections.",
+      "zh": "如果此纹理用于光泽反射，则予以启用。"
+    },
+    {
+      "en": "Enable to be able to access the raw pixel data from code.",
+      "zh": "启用从代码访问原始像素数据。"
+    },
+    {
+      "en": "Select a Mipmap Limit Group for this texture. If you do not add this texture to a Mipmap Limit Group, or Unity cannot find the group name you provide, Unity limits the number of mips it uploads to the maximum defined by the Global Texture Mipmap Limit (see Quality Settings). If Unity can find the Mipmap Limit Group you specify, it respects that group's limit.",
+      "zh": "为此纹理选择 Mipmap 限值组。如果您未将此纹理添加到 Mipmap 限值组，或者如果 Unity 找不到您提供的组名称，Unity 会将其上传的 mip 数量限制为全局纹理 Mipmap 限值定义的最大值（参见质量设置）。如果 Unity 可以找到您指定的 Mipmap 限值组，则会遵守该组的限值。"
+    },
+    {
+      "en": "This texture takes the default mipmap limit settings because Unity cannot find the mipmap limit group you have designated. Consult your project's Quality Settings for a list of mipmap limit groups.",
+      "zh": "此纹理使用默认 mipmap 限值设置，因为 Unity 找不到您指定的 mipmap 限值组。请参阅项目的质量设置，以获取 mipmap 限值组列表。"
+    },
+    {
+      "en": "Only load larger mipmaps as needed to render the current game cameras. Requires texture streaming to be enabled in quality settings.",
+      "zh": "仅根据需要加载较大的 mipmap 以渲染当前的游戏摄像机。需要在质量设置中启用纹理流式加载。"
+    },
+    {
+      "en": "Mipmap streaming priority when there's contention for resources. Positive numbers represent higher priority. Valid range is -128 to 127.",
+      "zh": "存在资源争夺时，mipmap 的流式处理优先级。正数代表更高的优先级。有效范围在 -128 到 127 之间。"
+    },
+    {
+      "en": "Texture is optimized for use as a virtual texture and can only be used as a virtual texture.",
+      "zh": "纹理经过优化以用作虚拟纹理，并且只能用作虚拟纹理。"
+    },
+    {
+      "en": "How is the alpha generated for the imported texture.",
+      "zh": "如何为导入的纹理生成 alpha。"
+    },
+    {
+      "en": "No Alpha will be used.",
+      "zh": "不会使用 Alpha。"
+    },
+    {
+      "en": "Use Alpha from the input texture if one is provided.",
+      "zh": "如果提供了输入纹理，则使用输入纹理中的 Alpha。"
+    },
+    {
+      "en": "Generate Alpha from image gray scale.",
+      "zh": "从图像灰度生成 Alpha。"
+    },
+    {
+      "en": "As which color/alpha component the single channel texture is treated.",
+      "zh": "作为单独通道纹理处理的颜色/alpha 组件。"
+    },
+    {
+      "en": "Use the alpha channel (compression not supported).",
+      "zh": "使用 alpha 通道（不支持压缩）。"
+    },
+    {
+      "en": "Use the red color component.",
+      "zh": "使用红色组件。"
+    },
+    {
+      "en": "Create progressively smaller versions of the texture, for reduced texture shimmering and better GPU performance when the texture is viewed at a distance.",
+      "zh": "创建逐渐缩小的纹理版本，以便在远处查看纹理时减少纹理闪烁并提高 GPU 性能。"
+    },
+    {
+      "en": "Texture content is stored in gamma space. Non-HDR color textures should enable this flag (except if used for IMGUI).",
+      "zh": "纹理内容存储在伽马空间中。非 HDR 颜色纹理应该启用此标志（用于 IMGUI 的除外）。"
+    },
+    {
+      "en": "Replicate pixel values from texture borders into smaller mipmap levels. Mostly used for Cookie texture types.",
+      "zh": "将像素值从纹理边框复制到更小的 mipmap 级别。主要用于剪影纹理类型。"
+    },
+    {
+      "en": "The alpha channel of generated mipmaps will preserve coverage for the alpha test. Useful for foliage textures.",
+      "zh": "生成的 mipmap 的 Alpha 通道将针对 Alpha 测试保留覆盖范围。对叶子纹理很有用。"
+    },
+    {
+      "en": "The reference value used during the alpha test. Controls mipmap coverage.",
+      "zh": "Alpha 测试期间使用的参考值。该值可以控制 mipmap 覆盖范围。"
+    },
+    {
+      "en": "How non-power-of-two textures are scaled on import.",
+      "zh": "无二次幂限制的纹理在导入时缩放程度如何。"
+    },
+    {
+      "en": "How many pixels in the sprite correspond to one unit in the world.",
+      "zh": "对应世界一个单位的 sprite 中有多少像素。"
+    },
+    {
+      "en": "How much empty area to leave around the sprite in the generated mesh.",
+      "zh": "生成的网格内的 sprite 四周留下多少空白区域。"
+    },
+    {
+      "en": "Type of sprite mesh to generate.",
+      "zh": "要生成的 sprite 网格类型。"
+    },
+    {
+      "en": "Sprite pivot point in its localspace. May be used for syncing animation frames of different sizes.",
+      "zh": "Sprite 枢轴点在其 localspace 中。可以用于同步不同大小的动画帧。"
+    },
+    {
+      "en": "Generates a default physics shape from the outline of the Sprite/s when a physics shape has not been set in the Sprite Editor.",
+      "zh": "当物理性状未在Sprite 编辑器中进行设定的时候，从 Sprite/s 的轮廓描边中生成默认的物理形状。"
+    },
+    {
+      "en": "If the alpha channel of your texture represents transparency, enable this property to dilate the color channels of visible texels into fully transparent areas. This effectively adds padding around transparent areas that prevents filtering artifacts from forming on their edges. Unity does not support this property for HDR textures. \n\nThis property makes the color data of invisible texels undefined. Disable this property to preserve invisible texels' original color data.",
+      "zh": "如果纹理的 alpha 通道代表透明度，请启用此属性，以将可见纹素的颜色通道扩张到全透明区域。此操作能够在透明区域周围有效增加填充，防止边缘上形成过滤瑕疵。对于 HDR 纹理，Unity 不支持此属性。\n\n此属性使得不可见纹素的颜色数据变为未定义。禁用此属性以保留不可见纹素的原始颜色数据。"
+    },
+    {
+      "en": "Show advanced settings.",
+      "zh": "显示高级设置。"
+    },
+    {
+      "en": "Enable special processing for PSD that has transparency, as color pixels will be tweaked (blended with white color).",
+      "zh": "允许对具有透明度的 PSD 进行特殊处理，因为颜色像素将被调整（与白色混合）。"
+    },
+    {
+      "en": "Ignore the Gamma attribute value in PNG files.",
+      "zh": "忽略 PNG 文件中的 Gamma 属性值。"
+    },
+    {
+      "en": "When you enable Read/Write, Unity stores an additional copy of your textures in CPU-addressable memory. One or more of the textures you have selected use a considerable amount of memory (more than 512MB).",
+      "zh": "当您启用读/写时，Unity 会在 CPU 可寻址内存中存储额外的纹理副本。您选择的一个或多个纹理使用相当大的内存（超过 512MB）。"
+    },
+    {
+      "en": "Source image is divided into this amount of columns.",
+      "zh": "源图像分为此数量的列。"
+    },
+    {
+      "en": "Source image is divided into this amount of rows.",
+      "zh": "源图像分为此数量的行。"
+    },
+    {
+      "en": "Graphics device doesn't support Repeat wrap mode on NPOT textures. Falling back to Clamp.",
+      "zh": "图形设备在 NPOT 纹理上不支持重复循环模式。回退到 Clamp。"
+    },
+    {
+      "en": "NPOT textures are not fully supported on WebGL1. On these devices, mipmapping will be disabled.",
+      "zh": "WebGL1 不完全支持 NPOT 纹理。在这些设备上，Mipmapping 将被禁用。"
+    },
+    {
+      "en": "Some Android devices running on OpenGLES2 may not support NPOT textures. If this is the case, mipmapping will be disabled.",
+      "zh": "某些在 OpenGLES2 上运行的 Android 设备可能不支持 NPOT 纹理。如果出现这种情况，Mipmapping 将被禁用。"
+    },
+    {
+      "en": "Some devices running on OpenGLES2 may not support NPOT textures. If this is the case, mipmapping will be disabled.",
+      "zh": "某些在 OpenGLES2 上运行的设备可能不支持 NPOT 纹理。如果出现这种情况，Mipmapping 将被禁用。"
+    },
+    {
+      "en": "Reset LOD to...",
+      "zh": "将 LOD 重置为..."
+    },
+    {
+      "en": "Unify the LOD settings for all selected assets.",
+      "zh": "统一所有选定资产的 LOD 设置。"
+    },
+    {
+      "en": "Toggles smooth LOD transitions.",
+      "zh": "切换平滑的 LOD 过渡。"
+    },
+    {
+      "en": "Cross-fading is animated instead of being calculated by distance.",
+      "zh": "交叉渐变是动画而不是按距离计算。"
+    },
+    {
+      "en": "Proportion of the last 3D mesh LOD region width which is used for cross-fading to billboard tree.",
+      "zh": "用于交叉淡化 billboard 树的最近 3D 网格 LOD 区域宽度比例。"
+    },
+    {
+      "en": "Proportion of the billboard LOD region width which is used for fading out the billboard.",
+      "zh": "用于淡出 billboard 的 billboard LOD 区域宽度比例。"
+    },
+    {
+      "en": "How much to scale the tree model compared to what is in the .spm file.",
+      "zh": "与 .spm 文件中相比，树木模型的缩放程度如何。"
+    },
+    {
+      "en": "The default value of Scale Factor is 0.3048, the conversion ratio from feet to meters, as these are the most conventional measurements used in SpeedTree and Unity, respectively.",
+      "zh": "缩放系数的默认值为 0.3048，即英尺到米的转换比率，因为这两者分别是 SpeedTree 和 Unity 中最常用的测量单位。"
+    },
+    {
+      "en": "The color modulating the diffuse lighting component.",
+      "zh": "调制漫射照明组件的颜色。"
+    },
+    {
+      "en": "Apply to LODs that have Hue Variation effect enabled.",
+      "zh": "应用于启用了色调变化效果的 LODs。"
+    },
+    {
+      "en": "The alpha-test reference value.",
+      "zh": "alpha 测试参考值。"
+    },
+    {
+      "en": "The tree casts shadow.",
+      "zh": "树投下阴影。"
+    },
+    {
+      "en": "The tree receives shadow.",
+      "zh": "树接收阴影。"
+    },
+    {
+      "en": "The tree uses light probe for lighting.",
+      "zh": "树使用光照探测器进行照明。"
+    },
+    {
+      "en": "The tree uses reflection probe for rendering.",
+      "zh": "树使用反射探测器进行渲染。"
+    },
+    {
+      "en": "Enable normal mapping (aka Bump mapping).",
+      "zh": "启用法线映射（即凹凸映射）。"
+    },
+    {
+      "en": "Enable Hue variation color (color is adjusted between Main Color and Hue Color).",
+      "zh": "启用色调色差（颜色在主色和色调之间调整）。"
+    },
+    {
+      "en": "Enable subsurface scattering effects.",
+      "zh": "启用次表面散射效果。"
+    },
+    {
+      "en": "Controls the wind quality.",
+      "zh": "控制风质量。"
+    },
+    {
+      "en": "Apply current importer settings and generate materials with new settings.",
+      "zh": "应用当前导入器设置并使用新设置生成材质。"
+    },
+    {
+      "en": "Regenerate materials from the current importer settings.",
+      "zh": "从当前导入器设置中重新生成材质。"
+    },
+    {
+      "en": "Regenerate the remapped materials from the current import settings.",
+      "zh": "从当前导入设置中重新生成重新映射的材质。"
+    },
+    {
+      "en": "Apply current importer settings and regenerate the remapped materials with new settings.",
+      "zh": "应用当前导入器设置并使用新设置重新生成重新映射的材质。"
+    },
+    {
+      "en": "Only load larger mipmaps as needed to render the current game cameras.",
+      "zh": "仅根据需要加载较大的 mipmap 以渲染当前的游戏摄像机。"
+    },
+    {
+      "en": "Mip map streaming priority when there's contention for resources. Positive numbers represent higher priority. Valid range is -128 to 127.",
+      "zh": "出现资源争夺时 Mip map 流式处理的优先级。正数代表更高的优先级。有效范围是 -128 到 127。"
+    },
+    {
+      "en": "This is the family name of this font. It will always be included to perform the references check, along with other names in the Font Name list.",
+      "zh": "这是此字体的系列名称。该名称将始终与字体名称列表中的其他名称包含在一起以执行引用检查。"
+    },
+    {
+      "en": "No references to other fonts in project.",
+      "zh": "在项目中没有引用其他字体。"
+    },
+    {
+      "en": "Format of selected font is not supported by Unity.",
+      "zh": "Unity 不支持所选字体的格式。"
+    },
+    {
+      "en": "These are automatically generated by the inspector if any of the font names you supplied match fonts present in your project, which will then be used as fallbacks for this font.",
+      "zh": "如果您提供的任何字体名称与项目中存在的字体相匹配，则检查器会自动生成这些字体，然后将用作该字体的备用字体。"
+    },
+    {
+      "en": "Set the target display for this camera.",
+      "zh": "为该摄像机设置目标显示。"
+    },
+    {
+      "en": "Allows XR rendering for target eye. This disables stereo rendering and only works for the selected eye.",
+      "zh": "允许对目标眼睛进行 XR 渲染。这将禁用立体渲染，并且仅适用于选定的眼睛。"
+    },
+    {
+      "en": "Orthographic projection is not supported when running in XR.",
+      "zh": "在 XR 中运行时不支持正交投影。"
+    },
+    {
+      "en": "Upload the modified screen percentages to the model importer.",
+      "zh": "将修改后的屏幕百分比上载到模型导入器。"
+    },
+    {
+      "en": "Number of LOD's in the scene instance differ from the number of LOD's in the imported model.",
+      "zh": "场景实例中 LOD 的数量不同于导入模型中 LOD 的数量。"
+    },
+    {
+      "en": "Recalculate bounds to encapsulate all child renderers.",
+      "zh": "重新计算边界以封装所有子渲染器。"
+    },
+    {
+      "en": "Bounds are already up-to-date.",
+      "zh": "边界已经是最新。"
+    },
+    {
+      "en": "Set the lightmap scale to match the LOD percentages.",
+      "zh": "设置光照贴图缩放以匹配 LOD 百分比。"
+    },
+    {
+      "en": "Animated cross-fading is currently disabled. Please enable \"Animate Between Next LOD\" on either the current or the previous LOD.",
+      "zh": "当前已禁用交叉淡化动画。请在当前或先前的 LOD 上启用 \"与下一个 LOD 间创建动画\"。"
+    },
+    {
+      "en": "Animated cross-fading is currently disabled. \"Animate Between Next LOD\" is enabled but the next LOD is not in Animated Cross Fade mode.",
+      "zh": "当前已禁用交叉淡化动画。\"与下一个 LOD 间创建动画\" 已启用，但是下一个 LOD 未处于交叉淡化动画模式中。"
+    },
+    {
+      "en": "Cross-fade animation plays when transits between this LOD and the previous (lower) LOD.",
+      "zh": "在此 LOD 和之前（较低的）LOD 之间切换时会播放交叉渐变动画。"
+    },
+    {
+      "en": "The Object size in local space. This is used to calculate the relative screen height for the object.",
+      "zh": "局部空间中的对象大小。用于计算对象的相对屏幕高度。"
+    },
+    {
+      "en": "Resets the Object Size in Local Space to 1 and preserves LOD distances.",
+      "zh": "将局部空间中的对象大小重置为 1 并保留 LOD 距离。"
+    },
+    {
+      "en": "This value marks where LOD level transitions into a lower LOD level.",
+      "zh": "此值标记 LOD 级别在何处过渡到一个较低 LOD 级别。"
+    },
+    {
+      "en": "The displayed distance depends on the current Scene View camera settings and might be different in Game View.",
+      "zh": "显示的距离取决于当前的场景视图摄像机设置，并且在游戏视图中可能有所不同。"
+    },
+    {
+      "en": "All scripts not in the custom order are executed at the default time.",
+      "zh": "非自定义顺序的所有脚本均会在默认时间执行。"
+    }
+  ]
+}

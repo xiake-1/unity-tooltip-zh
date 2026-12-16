@@ -1,0 +1,9 @@
+# 构建产物
+tools/**/obj/
+tools/**/bin/
+# 日志与临时文件
+*.log
+.tmp/
+# 编辑器杂项
+.vs/
+*.user
