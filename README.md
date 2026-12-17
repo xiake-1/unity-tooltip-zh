@@ -12,7 +12,7 @@ Unity-Tooltip-ZH 将 Unity 编辑器中组件与属性的悬停提示（tooltip�
 
 ## 安装方法
 
-- UPM git 地址：`https://github.com/xiake-1/unity-tooltip-zh.git?path=/package#v0.5`（包名 `com.xiake-1.unity-tooltip-zh`）。
+- UPM git 地址：`https://github.com/xiake-1/unity-tooltip-zh.git?path=/package#v0.6`（包名 `com.xiake-1.unity-tooltip-zh`）。
 - 或将 `package/` 目录拷入项目 `Packages/` 作为嵌入式包。
 - 或在 `manifest.json` 中用 `file:` 引用。
 

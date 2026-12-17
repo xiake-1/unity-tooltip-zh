@@ -159,3 +159,13 @@
 ## 2026-12-16 17:05 · v0.5 发布准备
 - 包版本由 0.4.0 升至 0.5.0，UPM 安装标签为 v0.5。用户确认将 feature/native-doc-tooltips 合回 main，取代此前暂不合并的决定。
 - 新增 ADR 0003，更新功能规格、开发入口、验证说明及当前状态。手动悬停复核单列 T-017。
+
+## 2026-12-17 17:20 · 重要变更：v0.6 包级 tooltip 补丁与词典补全
+- 新增 InputPackageTooltipPatch（Input System UI 输入模块：无提示字段注入中文 + 包文案翻译，独立 Harmony 实例，受总开关与 inspector 分类门控）与 ExtraPackageTooltipPatch（cinemachine、legacyinputhelpers、purchasing、splines、services.core、adaptiveperformance、codecoverage、2d.tilemap.extras、addressables、timeline、test-framework、burst 共 12 包翻译表，累计 374 条）。
+- 机翻通道补全部分缺译的官方包（HDRP、VFX Graph、URP、probuilder、psdimporter、ai.navigation、aseprite、2d.sprite 等，+858 条）；内嵌词典 13,417 → 14,471 条。
+- 验证证据: dotnet build tools/editor-compile-check 0 警告 0 错误；逐包缺译审计 13 包 missing=0（仅 probuilder 1 条拼接残句与 8 条运行时拼接残句、1 条空提示刻意保留，运行时字符串不匹配）。
+
+## 2026-12-17 17:25 · 重要变更：v0.6 发布与 Test 项目安装
+- 包版本 0.5.0 → 0.6.0；提交 d7ac317、tag v0.6 推送 origin；GitHub Release v0.6 创建（https://github.com/xiake-1/unity-tooltip-zh/releases/tag/v0.6）。
+- Test 项目（D:\Work\Unity\Test）manifest 由 file: 本地引用切换为 git?path=/package#v0.6，编辑器下次启动按 tag 解析；Plugins 项目保持 v0.5。
+- 验证证据: git ls-remote --tags origin 存在 refs/tags/v0.6；gh release view v0.6 成功；Test manifest.json 该行指向 #v0.6。

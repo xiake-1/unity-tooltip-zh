@@ -21,3 +21,5 @@ ADR 清单：
 - [0001-select-route-b-harmony-patch.md](decisions/0001-select-route-b-harmony-patch.md) —— Tooltip 汉化机制选定路线 B（Harmony 补丁托管 tooltip 源），否决路线 A 及其余候选
 - [0002-reopen-native-doc-tooltips.md](decisions/0002-reopen-native-doc-tooltips.md) —— 重开②类原生文档行翻译：分支托管范围尽力尝试（原生 patch 仍否决）
 - [0003 读取和显示阶段翻译](decisions/0003-tooltip-read-display.md) —— v0.5 当前方案，取代 0002 的托管入口限制结论。
+- ADR 索引：[decisions/README.md](decisions/README.md)
+- 归档索引：[archive/README.md](archive/README.md)（过期文档移入，不删除）
