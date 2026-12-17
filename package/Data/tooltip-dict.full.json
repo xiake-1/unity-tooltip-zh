@@ -1,7 +1,7 @@
 {
  "source": "D:\\Soft\\Work\\Unity\\UnityEditor\\2022.3.62f3c1\\Editor\\Data\\Localization\\zh-hans.po",
  "filter": "coverage policy v3: all po entries with valid msgstr != msgid; bracket-suffix stripped; first-wins dedup",
- "keptTotal": 13417,
+ "keptTotal": 14471,
  "untranslatedTotal": 1022,
  "topSources": [
   {
@@ -63883,22 +63883,22 @@
   },
   {
    "en": "Adjusts the falloff curve to control the softness of this light’s edges. The higher the falloff strength, the softer the edges of this light.",
-   "zh": "调整衰减曲线以控制此灯光边缘的柔和度。衰减强度越高，灯光边缘越柔和。",
+   "zh": "调整衰减曲线以控制此光源边缘的柔和度。衰减值越高，光源边缘越柔和。",
    "cat": "other"
   },
   {
    "en": "Adjusts the inner / outer angles of this light to change the angle ranges of this Spot Light’s beam.",
-   "zh": "调整此灯光的内/外角以改变聚光灯光束的角度范围。",
+   "zh": "调整此光源的内/外角度以改变聚光灯光束的角度范围。",
    "cat": "other"
   },
   {
    "en": "Adjusts this light’s color intensity by using multiply to brighten the Sprite beyond its original color.",
-   "zh": "通过乘算调整此灯光颜色强度，使 Sprite 亮于其原始颜色。",
+   "zh": "通过相乘调整此光源的颜色强度，使 Sprite 亮于其原始颜色。",
    "cat": "other"
   },
   {
    "en": "Adjusts this light’s color.",
-   "zh": "调整此灯光的颜色。",
+   "zh": "调整此光源的颜色。",
    "cat": "other"
   },
   {
@@ -64308,7 +64308,7 @@
   },
   {
    "en": "Controls how visible the distortion effect is. At 0, there’s no visible distortion. At 1, only the distortion effect is visible, not the background.",
-   "zh": "控制扭曲效果的可见度。0 时无可见扭曲；1 时仅可见扭曲效果而不可见背景。",
+   "zh": "控制失真效果的可见程度。为 0 时没有可见失真；为 1 时只可见失真效果而不可见背景。",
    "cat": "other"
   },
   {
@@ -64523,7 +64523,7 @@
   },
   {
    "en": "Defines if a camera renders directly to a target or overlays on top of another camera’s output. Overlay option is not available when Deferred Render Data is in use.",
-   "zh": "定义相机是直接渲染到目标，还是叠加在另一相机输出之上。使用 Deferred Render Data 时 Overlay 选项不可用。",
+   "zh": "定义相机是直接渲染到目标，还是叠加在另一相机输出之上。使用 Deferred Render Data 时不可用叠加选项。",
    "cat": "other"
   },
   {
@@ -64978,7 +64978,7 @@
   },
   {
    "en": "If enabled reflections appear based on the object’s position within the probe’s box, while still using a single probe as the source of the reflection.",
-   "zh": "若启用，反射将基于对象在 probe 盒内的位置呈现，同时仍使用单个 probe 作为反射源。",
+   "zh": "启用后反射将依据对象在探针盒内的位置呈现，同时仍使用单个探针作为反射源。",
    "cat": "other"
   },
   {
@@ -65993,7 +65993,7 @@
   },
   {
    "en": "Specifies the base Material and/or Color of the surface. If you’ve selected Transparent or Alpha Clipping under Surface Options, your Material uses the Texture’s alpha channel or color.",
-   "zh": "指定表面的基础 Material 和/或 Color。若在 Surface Options 下选择了 Transparent 或 Alpha Clipping，Material 使用纹理的 alpha 通道或颜色。",
+   "zh": "指定表面的基础材质和/或颜色。若在 Surface Options 下选择了 Transparent 或 Alpha Clipping，材质将使用纹理的 alpha 通道或颜色。",
    "cat": "other"
   },
   {
@@ -67189,6 +67189,5276 @@
   {
    "en": "This group contains assets with the setting �Prevent Updates� that have been modified. To resolve, change the group setting, or move the assets to a different group.",
    "zh": "该组包含设置了“Prevent Updates”且已被修改的资产。要解决，请更改组设置，或将资产移动到其他组。",
+   "cat": "other"
+  },
+  {
+   "en": "A 2D Lookup Texture (LUT) to use for color grading.",
+   "zh": "用于色彩分级的 2D 查找纹理（LUT）。",
+   "cat": "other"
+  },
+  {
+   "en": "A tileable texture to use for the grain. The neutral value is 0.5 where no grain is applied.",
+   "zh": "用于颗粒的可平铺纹理。中性值为 0.5，此时不应用颗粒。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjusts saturation (y-axis) according to the input hue (x-axis).",
+   "zh": "根据输入色相（x 轴）调整饱和度（y 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjusts saturation (y-axis) according to the input luminance (x-axis).",
+   "zh": "根据输入亮度（x 轴）调整饱和度（y 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjusts saturation (y-axis) according to the input saturation (x-axis).",
+   "zh": "根据输入饱和度（x 轴）调整饱和度（y 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjusts the overall exposure of the scene in EV100. This is applied after HDR effect and right before tonemapping so it won't affect previous effects in the chain.",
+   "zh": "以 EV100 调整场景整体曝光。该调整在 HDR 效果之后、色调映射之前应用，因此不会影响链路中先前的效果。",
+   "cat": "other"
+  },
+  {
+   "en": "Affects the blue channel intensity across the whole image.",
+   "zh": "影响整幅图像的蓝色通道强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Affects the green channel intensity across the whole image.",
+   "zh": "影响整幅图像的绿色通道强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Affects the luminance across the whole image.",
+   "zh": "影响整幅图像的亮度。",
+   "cat": "other"
+  },
+  {
+   "en": "Affects the red channel intensity across the whole image.",
+   "zh": "影响整幅图像的红色通道强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Amount of dirtiness.",
+   "zh": "脏污程度。",
+   "cat": "other"
+  },
+  {
+   "en": "Amount of vignetting on screen.",
+   "zh": "屏幕上暗角的程度。",
+   "cat": "other"
+  },
+  {
+   "en": "Automatically selects technique based on build platform.",
+   "zh": "根据构建平台自动选择技术。",
+   "cat": "other"
+  },
+  {
+   "en": "Balance between the colors in the highlights and shadows.",
+   "zh": "高亮与阴影颜色之间的平衡。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls global screen scaling for the distortion effect. Use this to hide screen borders when using high \"Intensity.\"",
+   "zh": "控制失真效果的全局屏幕缩放。使用较高\"强度\"时可用它隐藏屏幕边框。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how much the Particle distorts the background. ",
+   "zh": "控制粒子对背景失真的程度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls if light Shadow Bias parameters use pipeline settings.",
+   "zh": "控制光照 Shadow Bias 参数是否使用管线设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls if light shadow resolution uses pipeline settings.",
+   "zh": "控制光照阴影分辨率是否使用管线设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the noisiness response curve based on scene luminance. Higher values mean less noise in light areas.",
+   "zh": "基于场景亮度控制噪声响应曲线。值越高，亮区噪声越少。",
+   "cat": "other"
+  },
+  {
+   "en": "Decals will affect base color, normal, metallic, ambient occlusion, smoothness and emission.",
+   "zh": "贴花将影响基础色、法线、金属度、环境光遮蔽、光滑度与自发光。",
+   "cat": "other"
+  },
+  {
+   "en": "Decals will affect only base color and emission.",
+   "zh": "贴花仅影响基础色与自发光。",
+   "cat": "other"
+  },
+  {
+   "en": "Decals will affect only base color, normal and emission.",
+   "zh": "贴花仅影响基础色、法线与自发光。",
+   "cat": "other"
+  },
+  {
+   "en": "Dirtiness texture to add smudges or dust to the bloom effect.",
+   "zh": "用于向泛光效果添加污迹或灰尘的脏污纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Distortion center point. 0.5,0.5 is center of the screen",
+   "zh": "失真中心点。0.5,0.5 为屏幕中心",
+   "cat": "other"
+  },
+  {
+   "en": "Enable to use the minimum and maximum brightness values detected from the output device. For best accuracy, considering calibrating these values manually.",
+   "zh": "启用以使用从输出设备检测到的最小与最大亮度值。为获得最佳准确性，建议手动校准这些值。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable to use values detected from the output device as paper white. When enabled, output images might differ between SDR and HDR. For best accuracy, set this value manually.",
+   "zh": "启用以使用从输出设备检测到的值作为纸白。启用后 SDR 与 HDR 输出图像可能不同。为获得最佳准确性，请手动设置该值。",
+   "cat": "other"
+  },
+  {
+   "en": "End point of the transition between midtones and highlights.",
+   "zh": "中间调与高亮之间过渡的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "End point of the transition between shadows and midtones.",
+   "zh": "阴影与中间调之间过渡的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "Expands or shrinks the overall range of tonal values.",
+   "zh": "扩大或缩小整体色调值范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Filters out pixels under this level of brightness. Value is in gamma-space.",
+   "zh": "过滤低于此亮度级别的像素。值处于 gamma 空间。",
+   "cat": "other"
+  },
+  {
+   "en": "High quality of normal reconstruction (Uses 9 samples).",
+   "zh": "高质量法线重建（使用 9 个采样）。",
+   "cat": "other"
+  },
+  {
+   "en": "How much of the lookup texture will contribute to the color grading effect.",
+   "zh": "查找纹理对色彩分级效果的贡献程度。",
+   "cat": "other"
+  },
+  {
+   "en": "Intensity multiplier on X axis. Set it to 0 to disable distortion on this axis.",
+   "zh": "X 轴强度乘数。设为 0 可禁用该轴上的失真。",
+   "cat": "other"
+  },
+  {
+   "en": "Intensity multiplier on Y axis. Set it to 0 to disable distortion on this axis.",
+   "zh": "Y 轴强度乘数。设为 0 可禁用该轴上的失真。",
+   "cat": "other"
+  },
+  {
+   "en": "Low quality of normal reconstruction (Uses 1 sample).",
+   "zh": "低质量法线重建（使用 1 个采样）。",
+   "cat": "other"
+  },
+  {
+   "en": "Makes your Material act like a Cutout shader. Use this to create a transparent effect with hard edges between opaque and transparent areas. Avoid using when Alpha is constant for the entire material as enabling in this case could introduce visual artifacts and will add an unnecessary performance cost when used with MSAA (due to AlphaToMask).",
+   "zh": "使材质表现得像 Cutout 着色器。用于创建不透明与透明区域之间硬边的透明效果。当整个材质的 Alpha 恒定时避免使用，因为此时启用可能引入视觉伪影，并在使用 MSAA 时带来不必要的性能开销（由于 AlphaToMask）。",
+   "cat": "other"
+  },
+  {
+   "en": "Medium quality of normal reconstruction (Uses 5 samples).",
+   "zh": "中等质量法线重建（使用 5 个采样）。",
+   "cat": "other"
+  },
+  {
+   "en": "Modify influence of the blue channel in the overall mix.",
+   "zh": "修改蓝色通道在整体混合中的影响。",
+   "cat": "other"
+  },
+  {
+   "en": "Modify influence of the green channel in the overall mix.",
+   "zh": "修改绿色通道在整体混合中的影响。",
+   "cat": "other"
+  },
+  {
+   "en": "Modify influence of the red channel in the overall mix.",
+   "zh": "修改红色通道在整体混合中的影响。",
+   "cat": "other"
+  },
+  {
+   "en": "Panini projection crop to fit.",
+   "zh": "Panini 投影的适配裁剪。",
+   "cat": "other"
+  },
+  {
+   "en": "Panini projection distance.",
+   "zh": "Panini 投影距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Pushes the intensity of all colors.",
+   "zh": "提升所有颜色的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Render Objects simplifies the injection of additional render passes by exposing a selection of commonly used settings.",
+   "zh": "Render Objects 通过提供一组常用设置，简化额外渲染通道的注入。",
+   "cat": "other"
+  },
+  {
+   "en": "Renders decals after opaque objects with normal reconstructed from depth. The decals are simply rendered as mesh on top of opaque ones, as result does not support blending per single surface data (etc. normal blending only).",
+   "zh": "在不透明对象之后渲染贴花，法线由深度重建。贴花仅作为网格渲染在不透明对象之上，因此不支持逐表面数据混合（例如仅法线混合）。",
+   "cat": "other"
+  },
+  {
+   "en": "Renders decals into DBuffer and then applied during opaque rendering. Requires DepthNormal prepass which makes not viable solution for the tile based renderers common on mobile.",
+   "zh": "将贴花渲染到 DBuffer 并在不透明渲染期间应用。需要 DepthNormal 预通道，因此对移动端常见的基于图块的渲染器不可行。",
+   "cat": "other"
+  },
+  {
+   "en": "Select a tonemapping algorithm to use for the color grading process.",
+   "zh": "选择色彩分级过程使用的色调映射算法。",
+   "cat": "other"
+  },
+  {
+   "en": "Set the maximum intensity that Unity uses to calculate Bloom. If pixels in your Scene are more intense than this, URP renders them at their current intensity, but uses this intensity value for the purposes of Bloom calculations.",
+   "zh": "设置 Unity 用于计算 Bloom 的最大强度。若场景中像素强度超过该值，URP 按其当前强度渲染，但使用此强度值进行 Bloom 计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Set the radius of the bloom effect.",
+   "zh": "设置泛光效果的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the base color of the particle.",
+   "zh": "设置粒子的基础色。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the emissive color to make particles glow.",
+   "zh": "设置自发光颜色使粒子发光。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum length, as a fraction of the screen's full resolution, that the velocity resulting from Camera rotation can have. Lower values will improve performance.",
+   "zh": "设置相机旋转产生的速度最大长度（占屏幕全分辨率的比例）。较低值可提升性能。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the specular color of the particle.",
+   "zh": "设置粒子的高光色。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the vignette center point (screen center is [0.5,0.5]).",
+   "zh": "设置暗角中心点（屏幕中心为 [0.5,0.5]）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the white balance to a custom color temperature.",
+   "zh": "将白平衡设为自定义色温。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the white balance to compensate for a green or magenta tint.",
+   "zh": "设置白平衡以补偿绿色或品红色调。",
+   "cat": "other"
+  },
+  {
+   "en": "Shift the hue of all colors.",
+   "zh": "平移所有颜色的色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Shifts the input hue (x-axis) according to the output hue (y-axis).",
+   "zh": "根据输出色相（y 轴）平移输入色相（x 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Should the vignette be perfectly round or be dependent on the current aspect ratio?",
+   "zh": "暗角应为正圆，还是取决于当前宽高比？",
+   "cat": "other"
+  },
+  {
+   "en": "Smoothness of the vignette borders.",
+   "zh": "暗角边缘的平滑度。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the range reduction mode used when HDR output is enabled and Neutral tonemapping is enabled.",
+   "zh": "指定启用 HDR 输出且启用 Neutral 色调映射时使用的范围缩减模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the texture coordinate value (u or v depending on swap UV being enabled) used along the strip.",
+   "zh": "指定沿条带使用的纹理坐标值（u 或 v，取决于是否启用 swap UV）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specify how much hue to preserve. Values closer to 0 are likely to preserve hue. As values get closer to 1, Unity doesn't correct hue shifts.",
+   "zh": "指定保留色相的程度。值越接近 0 越可能保留色相；越接近 1，Unity 越不校正色相偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Start point of the transition between midtones and highlights.",
+   "zh": "中间调与高亮之间过渡的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Start point of the transition between shadows and midtones.",
+   "zh": "阴影与中间调之间过渡的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Strength of the bloom filter.",
+   "zh": "泛光滤波器的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "The Ambient Occlusion effect darkens creases, holes, intersections and surfaces that are close to each other.",
+   "zh": "环境光遮蔽效果使褶皱、孔洞、交叠处及彼此靠近的表面变暗。",
+   "cat": "other"
+  },
+  {
+   "en": "The color to use for highlights.",
+   "zh": "高亮使用的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "The color to use for shadows.",
+   "zh": "阴影使用的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "The curvature of aperture blades. The smaller the value is, the more visible aperture blades are. A value of 1 will make the bokeh perfectly circular.",
+   "zh": "光圈叶片曲率。值越小光圈叶片越明显。值为 1 时散景为正圆。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance at which the blurring will reach its maximum radius.",
+   "zh": "模糊达到最大半径的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance at which the blurring will start.",
+   "zh": "模糊开始的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance between the lens and the film. The larger the value is, the shallower the depth of field is.",
+   "zh": "镜头与胶片之间的距离。值越大景深越浅。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance to the point of focus.",
+   "zh": "到焦点的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "The maximum brightness of the screen (in nits). This value is defined by the preset when using ACES Tonemap.",
+   "zh": "屏幕最大亮度（尼特）。使用 ACES Tonemap 时该值由预设定义。",
+   "cat": "other"
+  },
+  {
+   "en": "The maximum radius of the gaussian blur. Values above 1 may show under-sampling artifacts.",
+   "zh": "高斯模糊的最大半径。大于 1 的值可能出现欠采样伪影。",
+   "cat": "other"
+  },
+  {
+   "en": "The minimum brightness of the screen (in nits). This value is assumed to be 0.005f with ACES Tonemap.",
+   "zh": "屏幕最小亮度（尼特）。使用 ACES Tonemap 时该值假定为 0.005f。",
+   "cat": "other"
+  },
+  {
+   "en": "The motion blur technique to use. If you don't need object motion blur, CameraOnly will result in better performance.",
+   "zh": "要使用的运动模糊技术。若不需要对象运动模糊，CameraOnly 性能更好。",
+   "cat": "other"
+  },
+  {
+   "en": "The number of aperture blades.",
+   "zh": "光圈叶片数量。",
+   "cat": "other"
+  },
+  {
+   "en": "The number of final iterations to skip in the effect processing sequence.",
+   "zh": "效果处理序列中跳过的最终迭代次数。",
+   "cat": "other"
+  },
+  {
+   "en": "The quality of the effect. Lower presets will result in better performance at the expense of visual quality.",
+   "zh": "效果质量。较低预设以牺牲视觉质量换取更好性能。",
+   "cat": "other"
+  },
+  {
+   "en": "The ratio of aperture (known as f-stop or f-number). The smaller the value is, the shallower the depth of field is.",
+   "zh": "光圈比率（即 f-stop 或 f-number）。值越小景深越浅。",
+   "cat": "other"
+  },
+  {
+   "en": "The reference brightness of a paper white surface. This property determines the maximum brightness of UI. The brightness of the scene is scaled relative to this value. The value is in nits.",
+   "zh": "纸白表面的参考亮度。该属性决定 UI 的最大亮度；场景亮度相对此值缩放。值单位为尼特。",
+   "cat": "other"
+  },
+  {
+   "en": "The rotation of aperture blades in degrees.",
+   "zh": "光圈叶片旋转角度（度）。",
+   "cat": "other"
+  },
+  {
+   "en": "The strength of the motion blur filter. Acts as a multiplier for velocities.",
+   "zh": "运动模糊滤波器的强度，作为速度的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "The type of grain to use. You can select a preset or provide your own texture by selecting Custom.",
+   "zh": "要使用的颗粒类型。可选择预设，或选择 Custom 提供自定义纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Tint the render by multiplying a color.",
+   "zh": "通过相乘一种颜色对渲染着色。",
+   "cat": "other"
+  },
+  {
+   "en": "Total distortion amount.",
+   "zh": "总失真量。",
+   "cat": "other"
+  },
+  {
+   "en": "Use \"Gaussian\" for a faster but non physical depth of field; \"Bokeh\" for a more realistic but slower depth of field.",
+   "zh": "使用\"Gaussian\"获得更快但非物理的景深；使用\"Bokeh\"获得更真实但更慢的景深。",
+   "cat": "other"
+  },
+  {
+   "en": "Use 32-bits per pixel for HDR rendering.",
+   "zh": "HDR 渲染使用每像素 32 位。",
+   "cat": "other"
+  },
+  {
+   "en": "Use 64-bits per pixel for HDR rendering.",
+   "zh": "HDR 渲染使用每像素 64 位。",
+   "cat": "other"
+  },
+  {
+   "en": "Use bicubic sampling instead of bilinear sampling for the upsampling passes. This is slightly more expensive but helps getting smoother visuals.",
+   "zh": "上采样通道使用双三次采样替代双线性采样。开销略高但有助于更平滑的视觉。",
+   "cat": "other"
+  },
+  {
+   "en": "Use higher quality sampling to reduce flickering and improve the overall blur smoothness.",
+   "zh": "使用更高质量采样以减少闪烁并提升整体模糊平滑度。",
+   "cat": "other"
+  },
+  {
+   "en": "Use the ACES preset for HDR displays.",
+   "zh": "HDR 显示器使用 ACES 预设。",
+   "cat": "other"
+  },
+  {
+   "en": "Use the slider to set the strength of the Chromatic Aberration effect.",
+   "zh": "用滑块设置色差效果强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Use the slider to set the strength of the Film Grain effect.",
+   "zh": "用滑块设置胶片颗粒效果强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to control and apply a hue to the dark tones. This has a more exaggerated effect on shadows.",
+   "zh": "用于控制并对暗调应用色相。对阴影的影响更夸张。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to control and apply a hue to the highlights.",
+   "zh": "用于控制并对高亮应用色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to control and apply a hue to the mid-range tones with a power function.",
+   "zh": "用于以幂函数控制并对中间调应用色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to control and apply a hue to the midtones.",
+   "zh": "用于控制并对中间调应用色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to control and apply a hue to the shadows.",
+   "zh": "用于控制并对阴影应用色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Use this to increase and apply a hue to the signal and make highlights brighter.",
+   "zh": "用于提升信号色相并使高亮更亮。",
+   "cat": "other"
+  },
+  {
+   "en": "With this Renderer Feature, Unity can project specific Materials (decals) onto other objects in the Scene.",
+   "zh": "借助此渲染器特性，Unity 可将特定材质（贴花）投影到场景中的其他对象上。",
+   "cat": "other"
+  },
+  {
+   "en": "Button action that triggers a back button (button #5) click on the mouse.",
+   "zh": "触发鼠标返回键（按钮 #5）点击的按钮动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Button action that triggers a forward button (button #4) click on the mouse.",
+   "zh": "触发鼠标前进键（按钮 #4）点击的按钮动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Button action that triggers a left-click on the mouse.",
+   "zh": "触发鼠标左键点击的按钮动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Button action that triggers a middle-click on the mouse.",
+   "zh": "触发鼠标中键点击的按钮动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Button action that triggers a right-click on the mouse.",
+   "zh": "触发鼠标右键点击的按钮动作。",
+   "cat": "other"
+  },
+  {
+   "en": "By default it follows the Input Consumption setting to determine if the modifers keys need to be pressed first.",
+   "zh": "默认遵循 Input Consumption 设置，决定是否需要先按下修饰键。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the circular region where the onscreen control may have it's origin placed.",
+   "zh": "定义屏幕控件可放置原点的圆形区域。",
+   "cat": "other"
+  },
+  {
+   "en": "Discrete stepping with which input values will be quantized.",
+   "zh": "输入值量化所使用的离散步进。",
+   "cat": "other"
+  },
+  {
+   "en": "Event that is triggered when the PlayerInput loses a paired device (e.g. its battery runs out).",
+   "zh": "PlayerInput 失去配对设备（如电池耗尽）时触发的事件。",
+   "cat": "other"
+  },
+  {
+   "en": "Explicitly set a fixed number of screens or otherwise allow the screen to be divided automatically to best fit the number of players.",
+   "zh": "显式设置固定屏幕数，或允许屏幕自动划分以最好适配玩家数量。",
+   "cat": "other"
+  },
+  {
+   "en": "If set, only process mouse and navigation events for any game objects which are children of this game object.",
+   "zh": "若设置，则仅处理作为此游戏对象子对象的游戏对象的鼠标与导航事件。",
+   "cat": "other"
+  },
+  {
+   "en": "Input actions associated with the player.",
+   "zh": "与玩家关联的输入动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Maximum distance (in 3D world space) that rays are traced to find a hit.",
+   "zh": "追踪射线以找到命中点的最大距离（3D 世界空间）。",
+   "cat": "other"
+  },
+  {
+   "en": "Obsolete please use modifiers Order. If enabled, this will override the Input Consumption setting, allowing the modifier keys to be pressed after the button and the composite will still trigger.",
+   "zh": "已废弃，请使用 modifiers Order。若启用，将覆盖 Input Consumption 设置，允许在按钮之后按下修饰键且复合动作仍触发。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to apply to 'Scroll Wheel Action' when setting the mouse 'scrollWheel' control.",
+   "zh": "设置鼠标 'scrollWheel' 控制时应用于 'Scroll Wheel Action' 的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply incoming float values by.",
+   "zh": "用于乘入传入 float 值的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply the incoming Vector2's X component by.",
+   "zh": "用于乘入传入 Vector2 X 分量的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply the incoming Vector2's Y component by.",
+   "zh": "用于乘入传入 Vector2 Y 分量的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply the incoming Vector3's X component by.",
+   "zh": "用于乘入传入 Vector3 X 分量的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply the incoming Vector3's Y component by.",
+   "zh": "用于乘入传入 Vector3 Y 分量的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scale factor to multiply the incoming Vector3's Z component by.",
+   "zh": "用于乘入传入 Vector3 Z 分量的缩放因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Scales the Eventsystem.DragThreshold, for tracked devices, to make selection easier.",
+   "zh": "缩放 Eventsystem.DragThreshold（用于追踪设备），使选择更容易。",
+   "cat": "other"
+  },
+  {
+   "en": "Set a limit for the maximum number of players who are able to join.",
+   "zh": "设置可加入玩家数量的上限。",
+   "cat": "other"
+  },
+  {
+   "en": "Speed in pixels per second with which to move the cursor. Scaled by the input from 'Stick Action'.",
+   "zh": "移动光标的速度（像素/秒）。按 'Stick Action' 输入缩放。",
+   "cat": "other"
+  },
+  {
+   "en": "The graphic that represents the software cursor. This is hidden if a hardware cursor (see 'Cursor Mode') is used.",
+   "zh": "表示软件光标的图形。使用硬件光标（见 'Cursor Mode'）时隐藏。",
+   "cat": "other"
+  },
+  {
+   "en": "The maximum delay (in seconds) allowed between each tap. If this time is exceeded, the multi-tap is canceled.",
+   "zh": "每次点按之间允许的最大延迟（秒）。超过则多点按被取消。",
+   "cat": "other"
+  },
+  {
+   "en": "The maximum time (in seconds) allowed to elapse between pressing and releasing a control for it to register as a tap.",
+   "zh": "按下与释放控制之间允许经过的最大时间（秒），以注册为点按。",
+   "cat": "other"
+  },
+  {
+   "en": "UI InputModule that should have it's input actions synchronized to this PlayerInput's actions.",
+   "zh": "应将其输入动作同步到此 PlayerInput 动作的 UI InputModule。",
+   "cat": "other"
+  },
+  {
+   "en": "UnityEvents triggered by the PlayerInput component",
+   "zh": "由 PlayerInput 组件触发的 UnityEvent",
+   "cat": "other"
+  },
+  {
+   "en": "Value to return when the negative side is fully actuated.",
+   "zh": "负侧完全触发时返回的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Value to return when the positive side is fully actuated.",
+   "zh": "正侧完全触发时返回的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Vector2 action that feeds into the mouse 'scrollWheel' action (scaled by 'Scroll Speed').",
+   "zh": "馈入鼠标 'scrollWheel' 动作的 Vector2 动作（按 'Scroll Speed' 缩放）。",
+   "cat": "other"
+  },
+  {
+   "en": "Vector2 action that moves the cursor left/right (X) and up/down (Y) on screen.",
+   "zh": "在屏幕上左右（X）与上下（Y）移动光标的 Vector2 动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Add a new Locale.",
+   "zh": "添加新 Locale。",
+   "cat": "other"
+  },
+  {
+   "en": "Adds the table to the collection that shares the same Shared Table Data",
+   "zh": "将表添加到共享相同 Shared Table Data 的集合",
+   "cat": "other"
+  },
+  {
+   "en": "Create a new table collection for every Locale in the project",
+   "zh": "为项目中每个 Locale 创建新的表集合",
+   "cat": "other"
+  },
+  {
+   "en": "Deselect all visible locales",
+   "zh": "取消选择所有可见 Locale",
+   "cat": "other"
+  },
+  {
+   "en": "Determines if a Fallback should be used when no value could be found for the Locale",
+   "zh": "决定当找不到 Locale 对应值时是否使用 Fallback",
+   "cat": "other"
+  },
+  {
+   "en": "Determines whether placeholders are case-sensitive or not.",
+   "zh": "决定占位符是否区分大小写。",
+   "cat": "other"
+  },
+  {
+   "en": "If AlternativeEscaping is true, then this character is used to escape curly braces.",
+   "zh": "若 AlternativeEscaping 为 true，则使用此字符转义花括号。",
+   "cat": "other"
+  },
+  {
+   "en": "If false, double-curly braces are escaped. If true, the AlternativeEscapeChar is used for escaping braces.",
+   "zh": "若为 false，转义双花括号；若为 true，使用 AlternativeEscapeChar 转义花括号。",
+   "cat": "other"
+  },
+  {
+   "en": "Load the credentials from a json file",
+   "zh": "从 json 文件加载凭据",
+   "cat": "other"
+  },
+  {
+   "en": "Opens the sheet in an external browser",
+   "zh": "在外部浏览器中打开表",
+   "cat": "other"
+  },
+  {
+   "en": "References the entry by its ID. This is the default and most robust method.",
+   "zh": "通过 ID 引用条目。这是默认且最稳健的方法。",
+   "cat": "other"
+  },
+  {
+   "en": "References the entry by its name. Only use this method if the entry name won't change.",
+   "zh": "通过名称引用条目。仅当条目名不会变更时使用此方法。",
+   "cat": "other"
+  },
+  {
+   "en": "References the table by its Guid. This is the default and most robust method.",
+   "zh": "通过 Guid 引用表。这是默认且最稳健的方法。",
+   "cat": "other"
+  },
+  {
+   "en": "References the table by its name. Only use this method if the table name won't change.",
+   "zh": "通过名称引用表。仅当表名不会变更时使用此方法。",
+   "cat": "other"
+  },
+  {
+   "en": "Remove the table from the collection",
+   "zh": "将表从集合中移除",
+   "cat": "other"
+  },
+  {
+   "en": "Removed the entries from the table",
+   "zh": "移除表中的条目",
+   "cat": "other"
+  },
+  {
+   "en": "Removes the table from the collection so that is is not used in the project",
+   "zh": "将表从集合中移除，使其不在项目中使用",
+   "cat": "other"
+  },
+  {
+   "en": "Select all visible locales",
+   "zh": "选择所有可见 Locale",
+   "cat": "other"
+  },
+  {
+   "en": "Should the Comment metadata be included as a Column?",
+   "zh": "Comment 元数据是否作为列包含？",
+   "cat": "other"
+  },
+  {
+   "en": "Should the Id be included as an additional column? It is recommended to enable this if you expect Key names to have changed when re-importing the CSV file.",
+   "zh": "Id 是否作为附加列包含？若期望重新导入 CSV 时 Key 名发生变更，建议启用。",
+   "cat": "other"
+  },
+  {
+   "en": "Smart Formatting enabled",
+   "zh": "智能格式化已启用",
+   "cat": "other"
+  },
+  {
+   "en": "The Default Argument will be the argument passed in at index 0 and will be used when no index placeholder is used",
+   "zh": "Default Argument 为索引 0 传入的参数，将在未使用索引占位符时使用",
+   "cat": "other"
+  },
+  {
+   "en": "The Language code to use when applying any culture specific string formatting, such as date, time, currency. By default, the Locale Code will be used however this field can be used to override this such as when you are using a custom Locale which has no known formatter.",
+   "zh": "应用特定文化字符串格式（如日期、时间、货币）时使用的语言代码。默认使用 Locale Code，但可用此字段覆盖，例如使用无已知格式器的自定义 Locale 时。",
+   "cat": "other"
+  },
+  {
+   "en": "The name of the Comment Column that should be used as the header when exporting and mapped against when importing.",
+   "zh": "导出时作为表头、导入时映射的 Comment 列名称。",
+   "cat": "other"
+  },
+  {
+   "en": "The name of the Id Column that should be used as the header when exporting and mapped against when importing.",
+   "zh": "导出时作为表头、导入时映射的 Id 列名称。",
+   "cat": "other"
+  },
+  {
+   "en": "The name of the Key Column that should be used as the header when exporting and mapped against when importing.",
+   "zh": "导出时作为表头、导入时映射的 Key 列名称。",
+   "cat": "other"
+  },
+  {
+   "en": "The name of the value Column that should be used as the header when exporting and mapped against when importing.",
+   "zh": "导出时作为表头、导入时映射的 value 列名称。",
+   "cat": "other"
+  },
+  {
+   "en": "The name or key of the selected table entry",
+   "zh": "所选表条目的名称或键",
+   "cat": "other"
+  },
+  {
+   "en": "The Sheet Id from your Google Spreadsheet. In the Spreadsheet’s Google URL, this is at the end of the URL: https://docs.google.com/spreadsheets/d/SpreadhsheetId/edit#gid=sheetId",
+   "zh": "Google 电子表格的 Sheet Id。在电子表格的 Google URL 中位于末尾：https://docs.google.com/spreadsheets/d/SpreadhsheetId/edit#gid=sheetId",
+   "cat": "other"
+  },
+  {
+   "en": "The Spreadsheet Id from your Google Spreadsheet. In the Spreadsheet’s Google URL, this is in the middle of the URL: https://docs.google.com/spreadsheets/d/SpreadhsheetId/edit#gid=sheetId",
+   "zh": "Google 电子表格的 Spreadsheet Id。在电子表格的 Google URL 中位于中间：https://docs.google.com/spreadsheets/d/SpreadhsheetId/edit#gid=sheetId",
+   "cat": "other"
+  },
+  {
+   "en": "A value which determines which Volume is being used when Volumes have an equal amount of influence on the Scene. Volumes with a higher priority will override lower ones.",
+   "zh": "当多个 Volume 对场景影响相等时决定使用哪个 Volume 的值。优先级更高的 Volume 覆盖较低者。",
+   "cat": "other"
+  },
+  {
+   "en": "All shader variants are logged",
+   "zh": "记录所有着色器变体",
+   "cat": "other"
+  },
+  {
+   "en": "Bounce Left",
+   "zh": "左反弹光",
+   "cat": "other"
+  },
+  {
+   "en": "Bounce Right",
+   "zh": "右反弹光",
+   "cat": "other"
+  },
+  {
+   "en": "Fill Left",
+   "zh": "左辅光",
+   "cat": "other"
+  },
+  {
+   "en": "Fill Right",
+   "zh": "右辅光",
+   "cat": "other"
+  },
+  {
+   "en": "Hair",
+   "zh": "发丝光",
+   "cat": "other"
+  },
+  {
+   "en": "Kick Left",
+   "zh": "左踢光",
+   "cat": "other"
+  },
+  {
+   "en": "Kick Right",
+   "zh": "右踢光",
+   "cat": "other"
+  },
+  {
+   "en": "No shader variants are logged",
+   "zh": "不记录着色器变体",
+   "cat": "other"
+  },
+  {
+   "en": "Only shaders that are compatible with SRPs (e.g., URP, HDRP) are logged",
+   "zh": "仅记录与 SRP（如 URP、HDRP）兼容的着色器",
+   "cat": "other"
+  },
+  {
+   "en": "Rim Left",
+   "zh": "左轮廓光",
+   "cat": "other"
+  },
+  {
+   "en": "Rim Right",
+   "zh": "右轮廓光",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the outer distance to start blending from. A value of 0 means no blending and Unity applies the Volume overrides immediately upon entry.",
+   "zh": "设置开始混合的外部距离。值为 0 表示不混合，Unity 进入时立即应用 Volume 覆盖。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the Volume is applied to the entire Scene.",
+   "zh": "启用时，Volume 应用于整个场景。",
+   "cat": "other"
+  },
+  {
+   "en": "When set to Global this Probe Volume considers all renderers with Contribute Global Illumination enabled. Local only considers renderers in the scene.\nThis list updates every time the Scene is saved or the lighting is baked.",
+   "zh": "设为 Global 时此 Probe Volume 考虑所有启用 Contribute Global Illumination 的渲染器；Local 仅考虑场景中的渲染器。\n此列表在每次保存场景或烘焙光照时更新。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether spaces with no renderers need to be filled with bricks at lowest subdivision level.",
+   "zh": "无渲染器的空间是否需要在最低细分层级用砖块填充。",
+   "cat": "other"
+  },
+  {
+   "en": "A mode used to scale the canvas area if the aspect ratio of the current resolution doesn't fit the reference resolution.",
+   "zh": "当当前分辨率宽高比不匹配参考分辨率时用于缩放画布区域的模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Can the Selectable be interacted with?",
+   "zh": "Selectable 是否可交互？",
+   "cat": "other"
+  },
+  {
+   "en": "Determines how UI elements in the Canvas are scaled.",
+   "zh": "决定画布中 UI 元素如何缩放。",
+   "cat": "other"
+  },
+  {
+   "en": "Determines if the scaling is using the width or height as reference, or a mix in between.",
+   "zh": "决定缩放以宽度还是高度为参考，或二者混合。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables navigation to wrap around from last to first or first to last element. Does not work for automatic grid navigation",
+   "zh": "启用导航从最后一个回绕到第一个或从第一个回绕到最后一个。不适用于自动网格导航",
+   "cat": "other"
+  },
+  {
+   "en": "If a sprite has this 'Pixels Per Unit' setting, then one pixel in the sprite will cover one unit in the UI.",
+   "zh": "若精灵具有此 'Pixels Per Unit' 设置，则精灵中的一个像素覆盖 UI 中的一个单位。",
+   "cat": "other"
+  },
+  {
+   "en": "Is the toggle currently on or off?",
+   "zh": "开关当前是开还是关？",
+   "cat": "other"
+  },
+  {
+   "en": "Scales all UI elements in the Canvas by this factor.",
+   "zh": "按此因子缩放画布中所有 UI 元素。",
+   "cat": "other"
+  },
+  {
+   "en": "The amount of pixels per unit to use for dynamically created bitmaps in the UI, such as Text.",
+   "zh": "UI 中动态创建位图（如 Text）使用的每单位像素量。",
+   "cat": "other"
+  },
+  {
+   "en": "The DPI to assume if the screen DPI is not known.",
+   "zh": "屏幕 DPI 未知时假定的 DPI。",
+   "cat": "other"
+  },
+  {
+   "en": "The physical unit to specify positions and sizes in.",
+   "zh": "指定位置与大小所使用的物理单位。",
+   "cat": "other"
+  },
+  {
+   "en": "The pixels per inch to use for sprites that have a 'Pixels Per Unit' setting that matches the 'Reference Pixels Per Unit' setting.",
+   "zh": "对 'Pixels Per Unit' 设置与 'Reference Pixels Per Unit' 匹配的精灵使用的每英寸像素数。",
+   "cat": "other"
+  },
+  {
+   "en": "The resolution the UI layout is designed for. If the screen resolution is larger, the UI will be scaled up, and if it's smaller, the UI will be scaled down. This is done in accordance with the Screen Match Mode.",
+   "zh": "UI 布局设计所针对的分辨率。屏幕分辨率更大时 UI 放大，更小时缩小。按 Screen Match Mode 执行。",
+   "cat": "other"
+  },
+  {
+   "en": "After the initial projection into 2D space, UVs will be translated to the anchor position. Next, the offset and rotation are applied, followed by the various other settings.",
+   "zh": "初次投影到 2D 空间后，UV 将平移到锚点位置。接着应用偏移与旋转，然后应用其他各项设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Allow ProBuilder to automatically hide and show this object when entering or exiting play mode.",
+   "zh": "允许 ProBuilder 在进入或退出播放模式时自动隐藏与显示此对象。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls whether the geometry will be marked as Static for lightmapping purposes. When enabled, this mesh will be present in lightmap calculations.",
+   "zh": "控制几何体是否标记为 Static 以用于光照贴图。启用后，此网格将参与光照贴图计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable this",
+   "zh": "启用此项",
+   "cat": "other"
+  },
+  {
+   "en": "Faces in a texture group will be UV mapped as a group, just as though you had selected these faces and used the \"Planar Project\" action",
+   "zh": "纹理组中的面将作为一组进行 UV 映射，如同选择这些面并使用\"Planar Project\"动作。",
+   "cat": "other"
+  },
+  {
+   "en": "Flips the U and V components. UV becomes VU.",
+   "zh": "翻转 U 与 V 分量。UV 变为 VU。",
+   "cat": "other"
+  },
+  {
+   "en": "Hide or show the in-scene",
+   "zh": "隐藏或显示场景内对象",
+   "cat": "other"
+  },
+  {
+   "en": "Hide or show vertex nomals",
+   "zh": "隐藏或显示顶点法线",
+   "cat": "other"
+  },
+  {
+   "en": "How the projected UVs are tiled or stretched.",
+   "zh": "投影 UV 如何平铺或拉伸。",
+   "cat": "other"
+  },
+  {
+   "en": "Merge all selected UVs to a single point.",
+   "zh": "将所有选中的 UV 合并到单个点。",
+   "cat": "other"
+  },
+  {
+   "en": "Mirror UV coordinates horizontally.",
+   "zh": "水平镜像 UV 坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Mirror UV coordinates vertically.",
+   "zh": "垂直镜像 UV 坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Mirror UVs on the horizontal axis.",
+   "zh": "沿水平轴镜像 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Mirror UVs on the vertical axis.",
+   "zh": "沿垂直轴镜像 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Project UVs from a cardinal angle most closely matching the average selection normal.",
+   "zh": "从与平均选择法线最接近的基本方位角投影 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Project UVs from the angle most closely matching the average selection normal.",
+   "zh": "从与平均选择法线最接近的角度投影 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Reset UV projection parameters.",
+   "zh": "重置 UV 投影参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Resize the selected UVs to fit within normalized UV coordinates (0 - 1).",
+   "zh": "将选中的 UV 缩放至适配归一化 UV 坐标（0 - 1）。",
+   "cat": "other"
+  },
+  {
+   "en": "Rotation around the center of face UV bounds.",
+   "zh": "绕面 UV 边界中心的旋转。",
+   "cat": "other"
+  },
+  {
+   "en": "Scaling applied to UVs after projection into 2D space",
+   "zh": "投影到 2D 空间后应用于 UV 的缩放",
+   "cat": "other"
+  },
+  {
+   "en": "Select all UVs connected to the current selection.",
+   "zh": "选择与当前选择相连的所有 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Select all UVs in the face of the current selection.",
+   "zh": "选择当前选择面中的所有 UV。",
+   "cat": "other"
+  },
+  {
+   "en": "Selects all faces contained in this texture group.",
+   "zh": "选择此纹理组中包含的所有面。",
+   "cat": "other"
+  },
+  {
+   "en": "Separate all selected UVs to individual points.",
+   "zh": "将所有选中的 UV 分离到各自独立的点。",
+   "cat": "other"
+  },
+  {
+   "en": "The opacity",
+   "zh": "不透明度",
+   "cat": "other"
+  },
+  {
+   "en": "The size of the bevel in meters.",
+   "zh": "倒角尺寸（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "This resets all the selected face Texture Groups.",
+   "zh": "这将重置所有选中的面纹理组。",
+   "cat": "other"
+  },
+  {
+   "en": "This sets all selected faces to share a texture group.  What that means is that the UVs on these faces will all be projected as though they are a single plane.  Ideal candidates for texture groups are floors with multiple faces, walls with edge loops, flat surfaces, etc.",
+   "zh": "这使所有选中的面共享一个纹理组。即这些面上的 UV 将如同单个平面那样投影。纹理组的理想对象是带多个面的地板、带边界环的墙、平坦表面等。",
+   "cat": "other"
+  },
+  {
+   "en": "Translation applied to UVs after projection into 2D space.",
+   "zh": "投影到 2D 空间后应用于 UV 的平移。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled UVs are projected using their world space coordinates.",
+   "zh": "启用后，UV 使用其世界空间坐标投影。",
+   "cat": "other"
+  },
+  {
+   "en": "Character Rig settings.",
+   "zh": "Character Rig 设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Displays generated Prefab's pivot. The option will only be enabled if a Prefab is already generated and the import options will generate a Prefab.",
+   "zh": "显示生成的 Prefab 的枢轴。仅当已生成 Prefab 时此选项才启用，且导入选项将生成 Prefab。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable to support 2D Animation character rigging.",
+   "zh": "启用以支持 2D Animation 角色绑定。",
+   "cat": "other"
+  },
+  {
+   "en": "GameObjects are grouped according to source file layer grouping.",
+   "zh": "GameObject 按源文件图层分组分组。",
+   "cat": "other"
+  },
+  {
+   "en": "General settings.",
+   "zh": "通用设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Group GameObjects according to source file's layer grouping",
+   "zh": "按源文件的图层分组对 GameObject 分组",
+   "cat": "other"
+  },
+  {
+   "en": "Import individual Photoshop layers as Sprites.",
+   "zh": "将单个 Photoshop 图层导入为 Sprite。",
+   "cat": "other"
+  },
+  {
+   "en": "Importer Settings.",
+   "zh": "导入器设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Internal padding within each SpriteRect generated from the Photoshop file.",
+   "zh": "从 Photoshop 文件生成的每个 SpriteRect 内部的内部边距。",
+   "cat": "other"
+  },
+  {
+   "en": "Keep Sprite name same as Layer Name even if there are duplicated Layer Name.",
+   "zh": "即使存在重复的图层名，也保持 Sprite 名与图层名相同。",
+   "cat": "other"
+  },
+  {
+   "en": "Layer Import settings.",
+   "zh": "图层导入设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Layer merge settings.",
+   "zh": "图层合并设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Layers will be imported as individual Sprites.",
+   "zh": "图层将作为单个 Sprite 导入。",
+   "cat": "other"
+  },
+  {
+   "en": "Main Skeleton to use for Rigging.",
+   "zh": "用于绑定的主 Skeleton。",
+   "cat": "other"
+  },
+  {
+   "en": "Only layers will generate GameObjects.",
+   "zh": "仅图层将生成 GameObject。",
+   "cat": "other"
+  },
+  {
+   "en": "Options for indicating how layer to Sprite mapping.",
+   "zh": "指示图层到 Sprite 映射方式的选项。",
+   "cat": "other"
+  },
+  {
+   "en": "Padding between each SpriteRect in pixel unit.",
+   "zh": "每个 SpriteRect 之间的边距（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Recreate Sprite rects from file.",
+   "zh": "从文件重建 Sprite 矩形。",
+   "cat": "other"
+  },
+  {
+   "en": "Settings to determine when hidden layers should be imported.",
+   "zh": "决定何时导入隐藏图层的设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Special mode to generate a Prefab for Paper Doll use case.",
+   "zh": "为 Paper Doll 用例生成 Prefab 的特殊模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Texture settings.",
+   "zh": "纹理设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Use layer's ID to identify layer and Sprite mapping.",
+   "zh": "使用图层 ID 标识图层与 Sprite 映射。",
+   "cat": "other"
+  },
+  {
+   "en": "Use layer's name to identify layer and Sprite mapping.",
+   "zh": "使用图层名称标识图层与 Sprite 映射。",
+   "cat": "other"
+  },
+  {
+   "en": "Avoidance information display is limited to a fixed number of agents",
+   "zh": "避让信息显示限于固定数量的 agent",
+   "cat": "other"
+  },
+  {
+   "en": "Avoidance information will be computed on the next game update",
+   "zh": "避让信息将在下一次游戏更新时计算",
+   "cat": "other"
+  },
+  {
+   "en": "Check this to hide surfaces which are not part of the selection hierarchy",
+   "zh": "勾选以隐藏不属于选择层级的表面",
+   "cat": "other"
+  },
+  {
+   "en": "Color used to display height mesh information in the scene view",
+   "zh": "用于在场景视图显示高度网格信息的颜色",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the mesh transparency for surfaces inside the selection hierarchy",
+   "zh": "控制选择层级内表面的网格透明度",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the mesh transparency for surfaces outside the selection hierarchy",
+   "zh": "控制选择层级外表面的网格透明度",
+   "cat": "other"
+  },
+  {
+   "en": "Display height mesh used for accurate vertical placement",
+   "zh": "显示用于精确垂直放置的高度网格",
+   "cat": "other"
+  },
+  {
+   "en": "Display navigation mesh using the associated area's color",
+   "zh": "使用关联区域的颜色显示导航网格",
+   "cat": "other"
+  },
+  {
+   "en": "Display terrain height maps used for accurate vertical placement",
+   "zh": "显示用于精确垂直放置的地形高度图",
+   "cat": "other"
+  },
+  {
+   "en": "Revert visualization settings to their original values. Customized values will be lost",
+   "zh": "将可视化设置恢复为原始值。自定义值将丢失",
+   "cat": "other"
+  },
+  {
+   "en": "Show the agent neighbours considered during simulation.",
+   "zh": "显示模拟期间考虑的 agent 邻居。",
+   "cat": "other"
+  },
+  {
+   "en": "Shows the hull used to carve the obstacle from navmesh.",
+   "zh": "显示用于从 navmesh 中挖除障碍物的 hull。",
+   "cat": "other"
+  },
+  {
+   "en": "Shows the nodes expanded during last path query.",
+   "zh": "显示上次路径查询期间展开的节点。",
+   "cat": "other"
+  },
+  {
+   "en": "Shows the polygons leading to goal.",
+   "zh": "显示通向目标的 polygon。",
+   "cat": "other"
+  },
+  {
+   "en": "Shows the processed avoidance geometry from simulation.",
+   "zh": "显示模拟处理后的避让几何体。",
+   "cat": "other"
+  },
+  {
+   "en": "Shows the wall segments handled during simulation.",
+   "zh": "显示模拟期间处理的墙段。",
+   "cat": "other"
+  },
+  {
+   "en": "Add Shadow Casters on all GameObjects with SpriteRenderer. Note: The Universal Rendering Pipeline package has to be installed.",
+   "zh": "为所有带 SpriteRenderer 的 GameObject 添加 Shadow Casters。注意：必须安装 Universal Render Pipeline 包。",
+   "cat": "other"
+  },
+  {
+   "en": "Add a Sorting Group component to the root of the generated model prefab if it has more than one Sprite Renderer.",
+   "zh": "若生成的模型 prefab 含多个 Sprite Renderer，则向其根添加 Sorting Group 组件。",
+   "cat": "other"
+  },
+  {
+   "en": "Choose between generating one Sprite per layer, or merge all layers in a frame into a single Sprite.",
+   "zh": "选择每层生成一个 Sprite，或将一帧中所有图层合并为单个 Sprite。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable asset import when the Unity Editor is in the background.",
+   "zh": "在 Unity 编辑器处于后台时启用资产导入。",
+   "cat": "other"
+  },
+  {
+   "en": "External padding between each SpriteRect, in pixels.",
+   "zh": "每个 SpriteRect 之间的外部边距（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Generate Animation Clips based on the frame and tag data from the Aseprite file.",
+   "zh": "基于 Aseprite 文件的帧与标签数据生成 Animation Clip。",
+   "cat": "other"
+  },
+  {
+   "en": "Generate a Model Prefab laid out the same way as inside Aseprite.",
+   "zh": "生成布局与 Aseprite 内部相同的 Model Prefab。",
+   "cat": "other"
+  },
+  {
+   "en": "Generated assets settings.",
+   "zh": "生成资产设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Input the normalized position of the Sprite pivots. The position will be calculated based on the Pivot Space.",
+   "zh": "输入 Sprite 枢轴的归一化位置。位置将基于 Pivot Space 计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Internal padding within each SpriteRect, in pixels.",
+   "zh": "每个 SpriteRect 内部的内部边距（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Select where the pivot should be located based on the Pivot Space.",
+   "zh": "基于 Pivot Space 选择枢轴应放置的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Select which space the pivot should be calculated in.",
+   "zh": "选择应在哪个空间计算枢轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Compressed textures may have artifacts that will affect the automatic slicing result. It is recommended to use manual slicing for better result.",
+   "zh": "压缩纹理可能产生影响自动切片结果的伪影。建议使用手动切片以获得更好结果。",
+   "cat": "other"
+  },
+  {
+   "en": " Sets the distance at which the tessellation factor start to lower.",
+   "zh": " 设置镶嵌因子开始降低的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "'Baked' uses the 'Auto Baking' mode from the Lighting window. \n",
+   "zh": "“Baked”使用 Lighting 窗口的“Auto Baking”模式。 \n",
+   "cat": "other"
+  },
+  {
+   "en": "A bias alongside the view vector to be applied to the world position when sampling the Probe Volumes data structure. Unit is meters.",
+   "zh": "采样 Probe Volumes 数据结构时沿视图向量施加到世界位置的偏置。单位为米。",
+   "cat": "other"
+  },
+  {
+   "en": "A custom 3D texture lookup table to apply.",
+   "zh": "要应用的自定义 3D 纹理查找表。",
+   "cat": "other"
+  },
+  {
+   "en": "A value which determines the execution order when there are several Custom Pass Volumes with the same injection point overlaps. Custom Pass Volume with a higher value is rendered first.",
+   "zh": "当多个相同注入点的 Custom Pass Volume 重叠时决定执行顺序的值。值较高的 Custom Pass Volume 先渲染。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjust near blur CoC based on depth distance when manual, non-physical mode is used.",
+   "zh": "使用手动非物理模式时，基于深度距离调整近处模糊 CoC。",
+   "cat": "other"
+  },
+  {
+   "en": "Adjusts the brightness of the image just before color grading, in EV.",
+   "zh": "以 EV 调整色彩分级前图像的亮度。",
+   "cat": "other"
+  },
+  {
+   "en": "All pixels above this threshold (in EV100 units) will be assigned a weight of 0 in the metering mask.",
+   "zh": "高于此阈值（EV100 单位）的所有像素在测光掩码中被赋权重 0。",
+   "cat": "other"
+  },
+  {
+   "en": "All pixels below this threshold (in EV100 units) will be assigned a weight of 0 in the metering mask.",
+   "zh": "低于此阈值（EV100 单位）的所有像素在测光掩码中被赋权重 0。",
+   "cat": "other"
+  },
+  {
+   "en": "Allow NVIDIA Deep Learning Super Sampling (DLSS) on this camera",
+   "zh": "允许此相机使用 NVIDIA Deep Learning Super Sampling (DLSS)",
+   "cat": "other"
+  },
+  {
+   "en": "Allow backplate to receive shadow from Area light.",
+   "zh": "允许背板接收 Area 光的阴影。",
+   "cat": "other"
+  },
+  {
+   "en": "Allow backplate to receive shadow from directional light.",
+   "zh": "允许背板接收平行光的阴影。",
+   "cat": "other"
+  },
+  {
+   "en": "Allow backplate to receive shadow from point light.",
+   "zh": "允许背板接收点光的阴影。",
+   "cat": "other"
+  },
+  {
+   "en": "Allows dynamic resolution on buffers linked to this camera.",
+   "zh": "允许与此相机链接的缓冲使用动态分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Allows you to override the default settings for this camera.",
+   "zh": "允许覆盖此相机的默认设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Altitude of the bottom of the cloud layer in meters.",
+   "zh": "云层底部的高度（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate Shadow Tint projected on the plane.",
+   "zh": "投影到平面上的背板 Shadow Tint。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate blend parameter to blend the edge of the backplate with the background.",
+   "zh": "将背板边缘与背景混合的背板混合参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate projection offset on the plane.",
+   "zh": "背板在平面上的投影偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate rotation parameter for the geometry.",
+   "zh": "几何体的背板旋转参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate rotation parameter for the projected texture.",
+   "zh": "投影纹理的背板旋转参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate type.",
+   "zh": "背板类型。",
+   "cat": "other"
+  },
+  {
+   "en": "Backplate's projection distance to varying the cubemap projection on the plate.",
+   "zh": "背板的投影距离，用于改变板上立方体贴图投影。",
+   "cat": "other"
+  },
+  {
+   "en": "Bakes Probe's texture, overwriting the existing texture asset (if any).",
+   "zh": "烘焙 Probe 的纹理，覆盖现有纹理资产（若有）。",
+   "cat": "other"
+  },
+  {
+   "en": "Check this box if the cloud layer covers only the upper part of the sky.",
+   "zh": "若云层仅覆盖天空上部，勾选此框。",
+   "cat": "other"
+  },
+  {
+   "en": "Check this box if the flowmap covers only the upper part of the sky.",
+   "zh": "若 flowmap 仅覆盖天空上部，勾选此框。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls global screen scaling for the distortion effect. Use this to hide the screen borders when using a high \"Intensity\".",
+   "zh": "控制失真效果的全局屏幕缩放。使用较高“Intensity”时可用它隐藏屏幕边框。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how HDRP blends between the Horizon Tint and Zenith Tint. Does not affect the precomputation.",
+   "zh": "控制 HDRP 如何在 Horizon Tint 与 Zenith Tint 之间混合。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how Unity shares resources between Screen (x-axis and y-axis) and Depth (z-axis) resolutions.",
+   "zh": "控制 Unity 如何在 Screen（x 轴与 y 轴）与 Depth（z 轴）分辨率之间共享资源。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how much Erosion Factor is taken into account when computing ambient occlusion. The Erosion Factor parameter is editable in the custom preset, Advanced and Manual Modes.",
+   "zh": "控制计算环境光遮蔽时考虑 Erosion Factor 的程度。Erosion Factor 参数在自定义预设、Advanced 与 Manual 模式下可编辑。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how much cropping HDRP applies to the screen with the panini projection effect. A value of 1 crops the distortion to the edge of the screen.",
+   "zh": "控制 HDRP 以 panini 投影效果对屏幕裁剪的程度。值为 1 时将失真裁剪到屏幕边缘。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how much of the dynamic range is in the toe. Higher values result in longer toes and therefore contain more of the dynamic range.",
+   "zh": "控制趾部包含的动态范围份额。值越高趾部越长，包含的动态范围越多。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how much overshoot to add to the shoulder.",
+   "zh": "控制向肩部添加的过冲量。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how round the vignette is, lower values result in a more square vignette.",
+   "zh": "控制暗角的圆润程度，值越低暗角越方。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how the maximum distance for the ray tracing culling is defined.",
+   "zh": "控制光线追踪剔除最大距离的定义方式。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls how the ray tracing acceleration structure is build.",
+   "zh": "控制光线追踪加速结构的构建方式。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the Ray Bias value used when the distance between the pixel and the camera is close to the far plane. Between the near and far plane the Ray Bias and Distant Ray Bias are interpolated linearly. This does not affect Path Tracing or Recursive Rendering. This value can be increased to mitigate Ray Tracing z-fighting issues at a distance.",
+   "zh": "控制像素与相机距离接近平面时使用的 Ray Bias 值。近平面与远平面之间 Ray Bias 与 Distant Ray Bias 线性插值。不影响 Path Tracing 或 Recursive Rendering。可增大此值以减轻远处的光线追踪 z-fighting 问题。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the altitude of the bottom of the volumetric clouds volume in meters.",
+   "zh": "控制体积云体积底部的高度（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the ambient occlusion (Y axis) of the volumetric clouds as a function of the height (X Axis) inside the cloud volume.",
+   "zh": "控制云体积内体积云环境光遮蔽（Y 轴）随高度（X 轴）的变化。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the amount of local scattering in the clouds. A higher value may produce a more powdery or diffused aspect.",
+   "zh": "控制云中局部散射的量。较高的值可能产生更粉状或更弥散的外观。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the amount of multi-scattering inside the cloud.",
+   "zh": "控制云内多次散射的量。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the balance between the colors in the highlights and shadows.",
+   "zh": "控制高亮与阴影颜色之间的平衡。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the bias for all real-time ray tracing effects.",
+   "zh": "控制所有实时光线追踪效果的偏置。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the blue color channel opacity of air at the point in the sky directly above the observer (zenith).",
+   "zh": "控制观察者正上方天空点（天顶）空气的蓝色通道不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the casting technique used to evaluate the effect.",
+   "zh": "控制用于评估此效果的投射技术。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the casting technique used to evaluate the effect. Ray marching uses a ray-marched screen-space solution, Ray tracing uses a hardware accelerated world-space solution. Mixed uses first Ray marching, then Ray tracing if it fails to intersect on-screen geometry.",
+   "zh": "控制用于评估此效果的投射技术。Ray marching 使用光线行进的屏幕空间解，Ray tracing 使用硬件加速的世界空间解。Mixed 先 Ray marching，若未与屏幕内几何相交则 Ray tracing。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the clamp of intensity.",
+   "zh": "控制强度的钳制。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the color temperature HDRP uses for white balancing.",
+   "zh": "控制 HDRP 白平衡使用的色温。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the curvature of the cloud volume which defines the distance at which the clouds intersect with the horizon.",
+   "zh": "控制云体积的曲率，定义云与地平线相交的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the density (Y axis) of the volumetric clouds as a function of the height (X Axis) inside the cloud volume.",
+   "zh": "控制云体积内体积云密度（Y 轴）随高度（X 轴）的变化。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the dimmer applied to the ambient and legacy light probes.",
+   "zh": "控制施加到环境光与 legacy 光照探针的调暗器。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the direction of anisotropy. Set this to a positive value for forward scattering, a negative value for backward scattering, or 0 for isotropic scattering.",
+   "zh": "控制各向异性方向。正值表示前向散射，负值表示后向散射，0 表示各向同性散射。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the distance that it takes for the clouds to reach their complete density.",
+   "zh": "控制云达到完整密度所需的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the distortion intensity on the x-axis. Acts as a multiplier.",
+   "zh": "控制 x 轴上的失真强度。作为乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the distribution of slices along the Camera's focal axis. 0 is exponential distribution and 1 is linear distribution.",
+   "zh": "控制沿相机焦轴的切片分布。0 为指数分布，1 为线性分布。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the erosion (Y axis) of the volumetric clouds as a function of the height (X Axis) inside the cloud volume.",
+   "zh": "控制云体积内体积云侵蚀（Y 轴）随高度（X 轴）的变化。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the fallback directional shadow value that is used when the point to shade is outside of the cascade.",
+   "zh": "控制着色点位于级联之外时使用的回退平行光阴影值。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the falloff of height fog attenuation, larger values result in sharper attenuation.",
+   "zh": "控制高度雾衰减的衰减率，值越大衰减越锐利。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the global density of the cloud volume.",
+   "zh": "控制云体积的全局密度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the global opacity of the cloud layer.",
+   "zh": "控制云层的全局不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the green color channel opacity of air at the point in the sky directly above the observer (zenith).",
+   "zh": "控制观察者正上方天空点（天顶）空气的绿色通道不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the hue of all colors in the render.",
+   "zh": "控制渲染中所有颜色的色相。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the influence of the ambient light probe on the water surfaces.",
+   "zh": "控制环境光探针对水面的影响。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the influence of the ambient probe on the cloud layer volume. A lower value will suppress the ambient light and produce darker clouds overall.",
+   "zh": "控制环境探针对云层体积的影响。较低值会抑制环境光，使云整体更暗。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the influence of the light probes on the cloud volume. A lower value will suppress the ambient light and produce darker clouds overall.",
+   "zh": "控制光照探针对云体积的影响。较低值会抑制环境光，使云整体更暗。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the influence of the sun light on the cloud volume. A lower value will suppress the sun light and produce darker clouds overall.",
+   "zh": "控制太阳光对云体积的影响。较低值会抑制太阳光，使云整体更暗。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the intensity of all colors in the render.",
+   "zh": "控制渲染中所有颜色的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the intensity of the wind-based altitude distortion of the clouds.",
+   "zh": "控制云基于风的高度失真的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the larger noise passing through the cloud coverage. A higher value will yield less cloud coverage and smaller clouds.",
+   "zh": "控制穿过云覆盖率的较大噪声。较高的值产生更少的云覆盖与更小的云。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the maximal ray length for ray traced directional shadows.",
+   "zh": "控制光线追踪平行光阴影的最大光线长度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the maximum mip map HDRP uses for mip fog (0 is the lowest mip and 1 is the highest mip).",
+   "zh": "控制 HDRP 用于 mip 雾的最大 mip 级别（0 为最低 mip，1 为最高 mip）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the maximum number of samples HDRP uses to render the effect. A lower sample number results in better performance.",
+   "zh": "控制 HDRP 渲染此效果使用的最大采样数。较低采样数带来更好性能。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the maximum velocity, in pixels, that HDRP allows for all sources of motion blur except Camera rotation.",
+   "zh": "控制除相机旋转外 HDRP 允许的所有运动模糊来源的最大速度（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the minimal distance at which clouds start appearing.",
+   "zh": "控制云开始出现的最小距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the minimum velocity, in pixels, that a GameObject must have to contribute to the motion blur effect.",
+   "zh": "控制 GameObject 参与运动模糊效果所需的最小速度（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the mode in which the clouds fade in when close to the camera's near plane.",
+   "zh": "控制云接近相机近平面时淡入的模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the multiplier to the speed of the cloud map.",
+   "zh": "控制云图速度的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the multiplier to the speed of the erosion cloud shapes.",
+   "zh": "控制侵蚀云形状速度的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the multiplier to the speed of the larger cloud shapes.",
+   "zh": "控制较大云形状速度的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the noisiness response curve. The higher you set this value, the less noise there is in brighter areas.",
+   "zh": "控制噪声响应曲线。此值越高，明亮区域噪声越少。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of LOD patches that are rendered.",
+   "zh": "控制渲染的 LOD 补丁数量。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of cascades HDRP uses for cascaded shadow maps.",
+   "zh": "控制 HDRP 用于级联阴影贴图级联的数量。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of slices to use the volumetric buffer (3D texture) along the camera's focal axis.",
+   "zh": "控制沿相机焦轴使用体积缓冲（3D 纹理）的切片数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of steps HDRP uses for mixed tracing.",
+   "zh": "控制 HDRP 用于混合追踪的步数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of steps used for ray marching.",
+   "zh": "控制光线行进使用的步数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of steps when evaluating the clouds' lighting. A higher value will lead to smoother lighting and improved self-shadowing, but at a higher cost.",
+   "zh": "控制评估云光照时的步数。较高的值带来更平滑的光照与更好的自阴影，但开销更高。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the number of steps when evaluating the clouds' transmittance. A higher value may lead to a lower noise level and longer view distance, but at a higher cost.",
+   "zh": "控制评估云透射率时的步数。较高的值可能带来更低噪声与更远视距，但开销更高。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the opacity of aerosols at the point in the sky directly above the observer (zenith).",
+   "zh": "控制观察者正上方天空点（天顶）气溶胶的不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the opacity of the cloud shadows.",
+   "zh": "控制云阴影的不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the opacity of the micro shadows.",
+   "zh": "控制微阴影的不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the opacity of the volumetric clouds shadow.",
+   "zh": "控制体积云阴影的不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the orientation of the wind relative to the X world vector.\nThis value can be relative to the Global Wind Orientation defined in the Visual Environment.",
+   "zh": "控制风相对于 X 世界向量的方向。\n此值可相对于 Visual Environment 中定义的 Global Wind Orientation。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the overall density of the fog. Acts as a global multiplier.",
+   "zh": "控制雾的整体密度。作为全局乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the overall range of the tonal values.",
+   "zh": "控制色调值的整体范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the overall strength of the distortion effect.",
+   "zh": "控制失真效果的整体强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the panini projection distance. This controls the strength of the distorion.",
+   "zh": "控制 panini 投影距离。此项控制失真的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the performance to quality ratio of the volumetric fog. A value of 0 being the least resource-intensive and a value of 1 being the highest quality.",
+   "zh": "控制体积雾的性能与质量比。0 为资源占用最低，1 为质量最高。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the radius of the ray traced reflection denoiser.",
+   "zh": "控制光线追踪反射降噪器的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the range of the cluster around the camera in meters.",
+   "zh": "控制相机周围簇的范围（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the red color channel opacity of air at the point in the sky directly above the observer (zenith).",
+   "zh": "控制观察者正上方天空点（天顶）空气的红色通道不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the resolution of the volumetric buffer (3D texture) along the x-axis and y-axis relative to the resolution of the screen.",
+   "zh": "控制体积缓冲（3D 纹理）沿 x 轴与 y 轴的分辨率相对屏幕分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the saturation of the sky color. Does not affect the precomputation.",
+   "zh": "控制天空颜色的饱和度。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the saturation of the sky opacity. Does not affect the precomputation.",
+   "zh": "控制天空不透明度的饱和度。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the shadow opacity when outside the area covered by the volumetric clouds shadow.",
+   "zh": "控制体积云阴影覆盖区域之外的阴影不透明度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the simulation foam amount. Higher values generate larger foam patches. Foam presence is highly dependent on the wind speed and chopiness values.",
+   "zh": "控制模拟泡沫量。较高的值生成更大的泡沫斑。泡沫的存在高度依赖风速与 chopiness 值。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the size of the larger noise passing through the cloud coverage.",
+   "zh": "控制穿过云覆盖率的较大噪声的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the size of the smaller noise passing through the cloud coverage.",
+   "zh": "控制穿过云覆盖率的较小噪声的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the size of the volumetric clouds volume in meters.",
+   "zh": "控制体积云体积的尺寸（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the smaller noise on the edge of the clouds. A higher value will erode clouds more significantly.",
+   "zh": "控制云边缘的较小噪声。较高的值会显著侵蚀云。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the smoothness of the vignette borders.",
+   "zh": "控制暗角边缘的平滑度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the strength of the bloom filter.",
+   "zh": "控制泛光滤波器的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the strength of the lens dirt.",
+   "zh": "控制镜头污渍的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the strength of the vignette effect.",
+   "zh": "控制暗角效果的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the surface foam smoothness.",
+   "zh": "控制表面泡沫的平滑度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the thickness of the depth buffer used for ray marching.",
+   "zh": "控制光线行进所用深度缓冲的厚度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the tint of the cloud shadows.",
+   "zh": "控制云阴影的色调。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the transition between the midsection and the shoulder of the curve. A value of 0 results in no transition and a value of 1 results in a very hard transition.",
+   "zh": "控制曲线中段与肩部之间的过渡。值为 0 时无过渡，值为 1 时过渡非常硬。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the transition between the toe and the mid section of the curve. A value of 0 results in no transition and a value of 1 results in a very hard transition.",
+   "zh": "控制曲线趾部与中段之间的过渡。值为 0 时无过渡，值为 1 时过渡非常硬。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the type of noise used to generate the smaller noise passing through the cloud coverage.",
+   "zh": "控制用于生成穿过云覆盖率的较小噪声的噪声类型。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the vertical offset applied to compute the volumetric clouds shadow in meters. To have accurate results, enter the average height at which the volumetric clouds shadow is received.",
+   "zh": "控制计算体积云阴影时施加的垂直偏移（米）。为获得准确结果，请输入接收体积云阴影的平均高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the vertical wind speed of the erosion cloud shapes.",
+   "zh": "控制侵蚀云形状的垂直风速。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the vertical wind speed of the larger cloud shapes.",
+   "zh": "控制较大云形状的垂直风速。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the white balance color to compensate for a green or magenta tint.",
+   "zh": "控制用于补偿绿色或品红色调的白平衡颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls the world space offset applied when evaluating the larger noise passing through the cloud coverage.",
+   "zh": "控制评估穿过云覆盖率的较大噪声时施加的世界空间偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls which band is used for the caustics evaluation.",
+   "zh": "控制焦散评估使用的频带。",
+   "cat": "other"
+  },
+  {
+   "en": "Controls which sources are used to fallback on when the traced ray misses.",
+   "zh": "控制追踪射线未命中时用作回退的源。",
+   "cat": "other"
+  },
+  {
+   "en": "Define the ground level of the Backplate.",
+   "zh": "定义背板的地面层级。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines if and when sky importance sampling is enabled. It should be turned on for sky models with high contrast and bright spots, and turned off for smooth, uniform skies.",
+   "zh": "定义是否及何时启用天空重要性采样。高对比度与亮斑的天空模型应开启，平滑均匀的天空应关闭。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the layers that GI should include.",
+   "zh": "定义 GI 应包含的层。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the layers that path tracing should include.",
+   "zh": "定义路径追踪应包含的层。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the maximum number of bounces for each path, in [minimumDepth, 32].",
+   "zh": "定义每条路径的最大反弹次数，范围 [minimumDepth, 32]。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the maximum number of paths cast within each pixel, over time (one per frame).",
+   "zh": "定义随时间每个像素内投射的最大路径数（每帧一条）。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the maximum, post-exposed luminance computed for indirect path segments. Lower values help prevent noise and fireflies (very bright pixels), but introduce bias by darkening the overall result. Increase this value if your image looks too dark.",
+   "zh": "定义间接路径段计算的最大曝光后亮度。较低值有助于防止噪声与火点（极亮像素），但会通过压暗整体结果引入偏差。若图像过暗请增大此值。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the minimum number of bounces for each path, in [1, 32].",
+   "zh": "定义每条路径的最小反弹次数，范围 [1, 32]。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the mode used to calculate the noise index used per path tracing sample.",
+   "zh": "定义用于计算每个路径追踪采样所用噪声索引的模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Defines the number of tiles (X: width, Y: height) and the indices of the current tile (Z: i in [0, width[, W: j in [0, height[) for interleaved tiled rendering.",
+   "zh": "定义交错分块渲染的块数（X：宽，Y：高）与当前块索引（Z：i 于 [0, width[，W：j 于 [0, height[）。",
+   "cat": "other"
+  },
+  {
+   "en": "Denoise the ray-traced GI.",
+   "zh": "对光线追踪 GI 降噪。",
+   "cat": "other"
+  },
+  {
+   "en": "Denoise the ray-traced reflection.",
+   "zh": "对光线追踪反射降噪。",
+   "cat": "other"
+  },
+  {
+   "en": "Denoiser affects smooth surfaces.",
+   "zh": "降噪器影响光滑表面。",
+   "cat": "other"
+  },
+  {
+   "en": "Density of the cloud layer.",
+   "zh": "云层的密度。",
+   "cat": "other"
+  },
+  {
+   "en": "Determines on which camera this custom pass volume will be applied. If this property is null and the mode is set to camera, the volume is ignored.",
+   "zh": "决定此自定义 pass volume 应用于哪个相机。若此属性为空且模式设为 camera，则忽略该 volume。",
+   "cat": "other"
+  },
+  {
+   "en": "Display the chrome gizmo.",
+   "zh": "显示 chrome gizmo。",
+   "cat": "other"
+  },
+  {
+   "en": "Distortion center point. 0.5,0.5 is center of the screen.",
+   "zh": "失真中心点。0.5,0.5 为屏幕中心。",
+   "cat": "other"
+  },
+  {
+   "en": "Distortion mode to simulate sky movement.\nIn Scene View, requires Always Refresh to be enabled.",
+   "zh": "模拟天空移动的失真模式。\n在 Scene View 中需启用 Always Refresh。",
+   "cat": "other"
+  },
+  {
+   "en": "Distortion mode used to simulate cloud movement.\nIn Scene View, requires Always Refresh to be enabled.",
+   "zh": "用于模拟云移动的失真模式。\n在 Scene View 中需启用 Always Refresh。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable Transparent Screen Space Reflections.",
+   "zh": "启用 Transparent Screen Space Reflections。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable or disable the backplate.",
+   "zh": "启用或禁用背板。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable ray traced sub-surface scattering.",
+   "zh": "启用光线追踪次表面散射。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable screen space global illumination.",
+   "zh": "启用屏幕空间全局光照。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable time slicing to distribute realtime updates over 7 frames (one for each cubemap face then one to process the result) instead of fully updating in a single frame.",
+   "zh": "启用时间切片，将实时更新分布到 7 帧（每个立方体贴图面一帧，再加一帧处理结果），而非在单帧内完全更新。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable. Enables recursive rendering.",
+   "zh": "启用。启用递归渲染。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable/Disable the volumetric clouds effect.",
+   "zh": "启用/禁用体积云效果。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable/Disable the volumetric clouds ghosting reduction. When enabled, reduces significantly the ghosting of the volumetric clouds, but may introduce some flickering at lower temporal accumulation factors.",
+   "zh": "启用/禁用体积云鬼影削减。启用后显著减少体积云鬼影，但在较低时间累积因子下可能引入闪烁。",
+   "cat": "other"
+  },
+  {
+   "en": "Enable/Disable the volumetric clouds shadow. This will override the cookie of your directional light and the cloud layer shadow (if active).",
+   "zh": "启用/禁用体积云阴影。这将覆盖平行光的 cookie 与云层阴影（若活动）。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables denoising for the converged path tracer frame",
+   "zh": "启用收敛路径追踪帧的降噪",
+   "cat": "other"
+  },
+  {
+   "en": "Enables micro shadows for directional lights.",
+   "zh": "启用平行光的微阴影。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables path tracing (thus disabling most other passes).",
+   "zh": "启用路径追踪（从而禁用大多数其他 pass）。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables temporally-stable denoising when recording animation sequences (only affects recording / multi-frame accumulation)",
+   "zh": "启用录制动画序列时的时间稳定降噪（仅影响录制/多帧累积）",
+   "cat": "other"
+  },
+  {
+   "en": "Enables the debug view of dynamic resolution.",
+   "zh": "启用动态分辨率的调试视图。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables the fog.",
+   "zh": "启用雾。",
+   "cat": "other"
+  },
+  {
+   "en": "Enables the override of the camera culling. This increases the validity area of animated skinned mesh that are outside of the frustum.",
+   "zh": "启用相机剔除覆盖。这会增大视锥外动画蒙皮网格的有效区域。",
+   "cat": "other"
+  },
+  {
+   "en": "Extent of the Backplate (if circle only the X value is considered).",
+   "zh": "背板的范围（若为圆形仅考虑 X 值）。",
+   "cat": "other"
+  },
+  {
+   "en": "Global Volumes affect the Camera wherever the Camera is in the Scene and Local Volumes affect the Camera if they encapsulate the Camera within the bounds of their Collider. A camera volume is applied only for the target camera.",
+   "zh": "Global Volumes 在相机位于场景中任何位置时影响相机；Local Volumes 仅在其 Collider 边界包裹相机时影响相机。camera volume 仅应用于目标相机。",
+   "cat": "other"
+  },
+  {
+   "en": "How much hue we want to preserve. Values closer to 0 try to preserve hue, while as values get closer to 1 hue shifts are reintroduced.",
+   "zh": "希望保留多少色相。值越接近 0 越尝试保留色相；越接近 1 越重新引入色相偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "If set to true, AMD FidelityFX Super Resolution (FSR) will utilize the sharpness setting set on this camera instead of the one specified in the quality asset.",
+   "zh": "若设为 true，AMD FidelityFX Super Resolution (FSR) 将使用此相机上设置的 sharpness，而非质量资产中指定的值。",
+   "cat": "other"
+  },
+  {
+   "en": "If set to true, NVIDIA Deep Learning Super Sampling (DLSS) will utilize the Quality setting set on this camera instead of the one specified in the quality asset.",
+   "zh": "若设为 true，NVIDIA Deep Learning Super Sampling (DLSS) 将使用此相机上设置的 Quality，而非质量资产中指定的值。",
+   "cat": "other"
+  },
+  {
+   "en": "If set to true, NVIDIA Deep Learning Super Sampling (DLSS) will utilize the attributes (Optimal Settings and Sharpness) specified on this camera, instead of the ones specified in the quality asset of this project.",
+   "zh": "若设为 true，NVIDIA Deep Learning Super Sampling (DLSS) 将使用此相机上指定的属性（Optimal Settings 与 Sharpness），而非本项目质量资产中指定的值。",
+   "cat": "other"
+  },
+  {
+   "en": "If toggled off, the motion caused by the camera is not considered when doing motion blur.",
+   "zh": "若关闭，做运动模糊时不考虑相机引起的运动。",
+   "cat": "other"
+  },
+  {
+   "en": "Improves the detail of the denoised image with its albedo and normal AOVs",
+   "zh": "以其 albedo 与 normal AOV 改善降噪图像的细节",
+   "cat": "other"
+  },
+  {
+   "en": "Informative helper that displays Show the color of Shadow.",
+   "zh": "显示阴影颜色的信息辅助器。",
+   "cat": "other"
+  },
+  {
+   "en": "Informative helper that displays the relative intensity (in Lux) for the current HDR texture set in HDRI Sky.",
+   "zh": "显示 HDRI Sky 中当前 HDR 纹理相对强度（Lux）的信息辅助器。",
+   "cat": "other"
+  },
+  {
+   "en": "It controls how bright a paper white surface should be, it also determines the maximum brightness of UI. The scene is also scaled relative to this value. Value in nits.",
+   "zh": "控制纸白表面应有多亮，也决定 UI 的最大亮度。场景也相对此值缩放。值单位为尼特。",
+   "cat": "other"
+  },
+  {
+   "en": "Layer Mask. Layer mask used to include the objects for recursive rendering.",
+   "zh": "Layer Mask。用于包含递归渲染对象的层掩码。",
+   "cat": "other"
+  },
+  {
+   "en": "LayerMask HDRP uses for Volume interpolation for this Camera.",
+   "zh": "HDRP 对此相机进行 Volume 插值使用的 LayerMask。",
+   "cat": "other"
+  },
+  {
+   "en": "List of diffusion profiles used inside the volume.",
+   "zh": "体积内使用的扩散 profile 列表。",
+   "cat": "other"
+  },
+  {
+   "en": "Max Depth. Defines the maximal recursion for rays.",
+   "zh": "Max Depth。定义光线的最大递归。",
+   "cat": "other"
+  },
+  {
+   "en": "Minmal Smoothness for Reflection. If the surface has a smoothness value below this threshold, a reflection ray will not be case and it will fallback on other techniques.",
+   "zh": "反射的最低 Smoothness。若表面 smoothness 值低于此阈值，将不投射反射射线而回退到其他技术。",
+   "cat": "other"
+  },
+  {
+   "en": "Multiplier for thick transmission.",
+   "zh": "厚透射的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Number of bounces for GI.",
+   "zh": "GI 的反弹次数。",
+   "cat": "other"
+  },
+  {
+   "en": "Number of raymarching steps.",
+   "zh": "光线行进步数。",
+   "cat": "other"
+  },
+  {
+   "en": "Number of samples for GI.",
+   "zh": "GI 的采样数。",
+   "cat": "other"
+  },
+  {
+   "en": "Number of samples for sub-surface scattering.",
+   "zh": "次表面散射的采样数。",
+   "cat": "other"
+  },
+  {
+   "en": "Opacity multiplier for the alpha channel.",
+   "zh": "alpha 通道不透明度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Opacity multiplier for the blue channel.",
+   "zh": "蓝色通道不透明度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Opacity multiplier for the green channel.",
+   "zh": "绿色通道不透明度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Opacity multiplier for the red channel.",
+   "zh": "红色通道不透明度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Overrides the coverage of the anvil shaped clouds specified in the cumulonimbus map in the advanced mode.",
+   "zh": "覆盖高级模式中 cumulonimbus 图指定的砧状云覆盖率。",
+   "cat": "other"
+  },
+  {
+   "en": "Overrides the coverage of the higher cloud layer specified in the alto stratus map in the advanced mode.",
+   "zh": "覆盖高级模式中 alto stratus 图指定的较高云层覆盖率。",
+   "cat": "other"
+  },
+  {
+   "en": "Overrides the coverage of the lower cloud layer specified in the cumulus map in the advanced mode.",
+   "zh": "覆盖高级模式中 cumulus 图指定的较低云层覆盖率。",
+   "cat": "other"
+  },
+  {
+   "en": "Per how many frames we evaluate GPU performance against the target frame rate, using the averaged GPU frame time over frames.",
+   "zh": "每隔多少帧基于跨帧平均 GPU 帧时间评估 GPU 性能与目标帧率的对比。",
+   "cat": "other"
+  },
+  {
+   "en": "Projects a portion of the clouds around the sun light to simulate cloud shadows. This will override the cookie of your directional light.",
+   "zh": "将太阳周围的一部分云投影以模拟云阴影。这将覆盖平行光的 cookie。",
+   "cat": "other"
+  },
+  {
+   "en": "Radius from where your effect will be rendered, the _FadeValue in shaders will be updated using this radius",
+   "zh": "效果将从此半径开始渲染，shader 中的 _FadeValue 将使用此半径更新",
+   "cat": "other"
+  },
+  {
+   "en": "Selects a performance quality setting for NVIDIA Deep Learning Super Sampling (DLSS) for this camera of this project.",
+   "zh": "为本项目此相机选择 NVIDIA Deep Learning Super Sampling (DLSS) 的性能质量设置。",
+   "cat": "other"
+  },
+  {
+   "en": "Set the level of brightness to filter out pixels under this level. This value is expressed in gamma-space. A value above 0 will disregard energy conservation rules.",
+   "zh": "设置亮度级别以过滤低于此级别的像素。此值以 gamma 空间表示。大于 0 的值将忽略能量守恒规则。",
+   "cat": "other"
+  },
+  {
+   "en": "Set the radius of the bloom effect",
+   "zh": "设置泛光效果的半径",
+   "cat": "other"
+  },
+  {
+   "en": "Set the texture used to attenuate or suppress the simulation foam.",
+   "zh": "设置用于衰减或抑制模拟泡沫的纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a box collider that will be used to define the volume where the under water effect is applied for non infinite surfaces.",
+   "zh": "设置一个 box collider，用于定义非无限表面应用水下效果的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a gamma correction value that HDRP applies to the whole curve.",
+   "zh": "设置 HDRP 应用于整条曲线的 gamma 校正值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a priority value that is used to define which surface should be considered for under water rendering in the case of multiple overlapping surfaces.",
+   "zh": "设置一个优先级值，用于在多个重叠表面情况下定义哪个表面应考虑用于水下渲染。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a static exposure value for Cameras in this Volume.",
+   "zh": "为此 Volume 中的相机设置静态曝光值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a vertical distance to the water surface at which the blending between above and under water starts.",
+   "zh": "设置到水面的垂直距离，水上与水下之间的混合从此距离开始。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets how many F-stops (EV) to add to the dynamic range of the curve.",
+   "zh": "设置为曲线动态范围添加的 F-stop（EV）数量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets maximum depth at which the under water effect is evaluated for infinite surfaces.",
+   "zh": "设置无限表面评估水下效果的最大深度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Sharpening value for NVIDIA Deep Learning Super Sampling (DLSS) for this camera.",
+   "zh": "设置此相机 NVIDIA Deep Learning Super Sampling (DLSS) 的 Sharpening 值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Volume priority in the stack. A higher value means higher priority. You can use negative values.",
+   "zh": "设置 Volume 在栈中的优先级。值越高优先级越高。可使用负值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the absolute intensity (in Lux) of the current HDR texture set in HDRI Sky. Functions as a Lux intensity multiplier for the sky.",
+   "zh": "设置 HDRI Sky 中当前 HDR 纹理的绝对强度（Lux）。作为天空的 Lux 强度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the border size at the end of the last cascade split.",
+   "zh": "设置最后一个级联分割末端的边框大小。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the border size between the first and second cascade split.",
+   "zh": "设置第一与第二级联分割之间的边框大小。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the border size between the second and third cascade split.",
+   "zh": "设置第二与第三级联分割之间的边框大小。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the border size between the third and last cascade split.",
+   "zh": "设置第三与最后级联分割之间的边框大小。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the center point for the vignette.",
+   "zh": "设置暗角中心点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the color that is used to simulate the under-water scattering.",
+   "zh": "设置用于模拟水下散射的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the compensation that the Camera applies to the calculated exposure value.",
+   "zh": "设置相机施加到计算曝光值的补偿。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the depth, in meters, of the atmospheric layer, from sea level, composed of aerosol particles. Controls the rate of height-based density falloff.",
+   "zh": "设置从海平面起由气溶胶粒子构成的大气层深度（米）。控制基于高度的密度衰减率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the depth, in meters, of the atmospheric layer, from sea level, composed of air particles. Controls the rate of height-based density falloff.",
+   "zh": "设置从海平面起由空气粒子构成的大气层深度（米）。控制基于高度的密度衰减率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the desired target frame rate in FPS. If Application.targetFrameRate is already set, Application.targetFrameRate overrides this parameter.",
+   "zh": "设置期望的目标帧率（FPS）。若已设置 Application.targetFrameRate，则其覆盖此参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance (in meters) from the Camera's Near Clipping Plane to the back of the Camera's volumetric lighting buffer.",
+   "zh": "设置从相机近平面到相机体积光照缓冲背面的距离（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance at which HDRP uses the maximum mip image of the blurred sky texture as the fog color.",
+   "zh": "设置 HDRP 使用模糊天空纹理最大 mip 图像作为雾颜色的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance at which HDRP uses the minimum mip image of the blurred sky texture as the fog color.",
+   "zh": "设置 HDRP 使用模糊天空纹理最小 mip 图像作为雾颜色的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which HDRP stop rendering the decal. If this is larger than the Draw Distance setting in the HDRP asset the HDRP asset setting is applied",
+   "zh": "设置 HDRP 停止渲染贴花的相机距离。若大于 HDRP 资产中 Draw Distance 设置，则应用 HDRP 资产设置",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which the far field blur reaches its maximum blur radius.",
+   "zh": "设置远场模糊达到最大模糊半径的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which the far field starts blurring.",
+   "zh": "设置远场开始模糊的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which the fog reaches its maximum thickness.",
+   "zh": "设置雾达到最大厚度的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which the near field blur begins to decrease in intensity.",
+   "zh": "设置近场模糊开始降低强度的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the Camera at which the near field does not blur anymore.",
+   "zh": "设置近场不再模糊的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the elevation at which the max grid size is reached.",
+   "zh": "设置达到最大网格尺寸的高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the end point of the transition between midtones and highlights.",
+   "zh": "设置中间调与高亮之间过渡的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the end point of the transition between shadows and midtones.",
+   "zh": "设置阴影与中间调之间过渡的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the exposure compensation of the clouds in EV.",
+   "zh": "设置云的曝光补偿（EV）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the exposure of the sky in EV.",
+   "zh": "设置天空的曝光（EV）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the extent of the foam mask in meters.",
+   "zh": "设置泡沫掩码的范围（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the extent of the water mask in meters.",
+   "zh": "设置水掩码的范围（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the height, in world space, at which HDRP begins to decrease the fog density from 1.0.",
+   "zh": "设置 HDRP 开始将雾密度从 1.0 降低的世界空间高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the intensity multiplier for the sky.",
+   "zh": "设置天空的强度乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the intensity of the motion blur effect. Acts as a multiplier for velocities.",
+   "zh": "设置运动模糊效果的强度。作为速度的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the intensity of the under-water caustics.",
+   "zh": "设置水下焦散的强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum distance HDRP renders shadows for all Light types.",
+   "zh": "设置 HDRP 为所有 Light 类型渲染阴影的最大距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum fog distance HDRP uses when it shades the skybox or the Far Clipping Plane of the Camera.",
+   "zh": "设置 HDRP 着色天空盒或相机远裁剪面时使用的最大雾距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum length, as a fraction of the screen's full resolution, that the motion vectors resulting from Camera can have.",
+   "zh": "设置相机产生的运动向量最大长度（占屏幕全分辨率的比例）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum length, as a fraction of the screen's full resolution, that the motion vectors resulting from Camera movement can have.",
+   "zh": "设置相机移动产生的运动向量最大长度（占屏幕全分辨率的比例）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum length, as a fraction of the screen's full resolution, that the motion vectors resulting from Camera rotation can have.",
+   "zh": "设置相机旋转产生的运动向量最大长度（占屏幕全分辨率的比例）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum length, as a fraction of the screen's full resolution, that the motion vectors resulting from Camera translation can have.",
+   "zh": "设置相机平移产生的运动向量最大长度（占屏幕全分辨率的比例）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum number of Cube Reflection Probes HDRP can handle on screen at once. This value is capped to ",
+   "zh": "设置 HDRP 一次能在屏幕上处理的 Cube Reflection Probes 最大数量。此值上限为 ",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum number of sample points that HDRP uses to compute motion blur.",
+   "zh": "设置 HDRP 计算运动模糊使用的采样点最大数量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum radius the far blur can reach.",
+   "zh": "设置远模糊可达的最大半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum radius the near blur can reach.",
+   "zh": "设置近模糊可达的最大半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum tessellation factor for the water surface.",
+   "zh": "设置水面的最大镶嵌因子。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum value that the Scene exposure can be set to.",
+   "zh": "设置 Scene exposure 可设的最大值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the minimum value that the Scene exposure can be set to.",
+   "zh": "设置 Scene exposure 可设的最小值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the multiplier for the  Absorption Distance when the camera is under water. A value of 2.0 means you will see twice as far underwater.",
+   "zh": "设置相机在水下时 Absorption Distance 的乘数。值 2.0 表示水下可视距离翻倍。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the multiplier that HDRP applies to the Ground Emission Texture.",
+   "zh": "设置 HDRP 应用于 Ground Emission Texture 的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the multiplier that HDRP applies to the Space Emission Texture. Does not affect the precomputation.",
+   "zh": "设置 HDRP 应用于 Space Emission Texture 的乘数。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the multiplier that HDRP applies to the opacity of the sky. Does not affect the precomputation.",
+   "zh": "设置 HDRP 应用于天空不透明度的乘数。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of consecutive times where the GPU performance is above the target to increase dynamic resolution by one step.",
+   "zh": "设置 GPU 性能连续高于目标多少次后提升一级动态分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of consecutive times where the GPU performance is below the target to decrease dynamic resolution by one step.",
+   "zh": "设置 GPU 性能连续低于目标多少次后降低一级动态分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of samples to use for the far field.",
+   "zh": "设置远场使用的采样数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of samples to use for the near field.",
+   "zh": "设置近场使用的采样数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of steps to downscale from maximum screen percentage to minimum screen percentage set in the current HDRP Asset.",
+   "zh": "设置从当前 HDRP Asset 设置的最大屏幕百分比下采到最小屏幕百分比的步数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of steps to upscale from minimum screen percentage to maximum screen percentage set in the current HDRP Asset.",
+   "zh": "设置从当前 HDRP Asset 设置的最小屏幕百分比上采到最大屏幕百分比的步数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the offset of the foam mask in meters.",
+   "zh": "设置泡沫掩码的偏移（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the offset of the water mask in meters.",
+   "zh": "设置水掩码的偏移（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the orientation of space. Does not affect the precomputation.",
+   "zh": "设置空间的方向。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the orientation of the planet. Does not affect the precomputation.",
+   "zh": "设置行星的方向。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the output range of the lightmaps.",
+   "zh": "设置光照贴图的输出范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the period, in seconds, at which HDRP updates the environment ligting (0 means HDRP updates it every frame).",
+   "zh": "设置 HDRP 更新环境光照的周期（秒）（0 表示每帧更新）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position of the first cascade split as a percentage of Max Distance if the parameter is normalized or as the distance from the camera if it's not normalized.",
+   "zh": "设置第一级联分割位置：参数归一化时为 Max Distance 的百分比，否则为到相机的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position of the second cascade split as a percentage of Max Distance if the parameter is normalized or as the distance from the camera if it's not normalized.",
+   "zh": "设置第二级联分割位置：参数归一化时为 Max Distance 的百分比，否则为到相机的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position of the third cascade split as a percentage of Max Distance if the parameter is normalized or as the distance from the camera if it's not normalized.",
+   "zh": "设置第三级联分割位置：参数归一化时为 Max Distance 的百分比，否则为到相机的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the planet in meters. This is distance from the center of the planet to the sea level.",
+   "zh": "设置行星半径（米）。即从行星中心到海平面的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the range at which the tessellation factor reaches zero.",
+   "zh": "设置镶嵌因子降为零的范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the range of values (in terms of percentages) of the histogram that are accepted while finding a stable average exposure. Anything outside the value is discarded.",
+   "zh": "设置寻找稳定平均曝光时直方图被接受的值范围（百分比）。范围外的值被丢弃。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the rotation of the clouds (in degrees).",
+   "zh": "设置云的旋转（度）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the rotation of the sky.",
+   "zh": "设置天空的旋转。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sharpness and scale automatically for NVIDIA Deep Learning Super Sampling (DLSS) for this camera, depending on the values of quality settings.",
+   "zh": "根据质量设置值，自动设置此相机 NVIDIA Deep Learning Super Sampling (DLSS) 的锐度与缩放。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the size of the area covered by shadow around the camera.",
+   "zh": "设置相机周围阴影覆盖区域的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the size of the horizon (Middle color).",
+   "zh": "设置地平线（Middle 颜色）的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the size of the maximum water grids in meters.",
+   "zh": "设置最大水网格的尺寸（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the size of the minimum water grids in meters.",
+   "zh": "设置最小水网格的尺寸（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the source range of the lightmaps used for remapping.",
+   "zh": "设置用于重映射的光照贴图源范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the speed at which the exposure changes when the Camera moves from a bright area to a dark area.",
+   "zh": "设置相机从亮区移入暗区时曝光变化的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the speed at which the exposure changes when the Camera moves from a dark area to a bright area.",
+   "zh": "设置相机从暗区移入亮区时曝光变化的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start point of the transition between midtones and highlights.",
+   "zh": "设置中间调与高亮之间过渡的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start point of the transition between shadows and midtones.",
+   "zh": "设置阴影与中间调之间过渡的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the texture mask to be used to weight the pixels in the buffer for the sake of computing exposure.",
+   "zh": "设置为计算曝光而对缓冲中像素加权的纹理掩码。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the vertical blending distance for the water caustics.",
+   "zh": "设置水焦散的垂直混合距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the wind speed in kilometers per hour.\nThis value can be relative to the Global Wind Speed defined in the Visual Environment.",
+   "zh": "设置风速（千米/小时）。\n此值可相对于 Visual Environment 中定义的 Global Wind Speed。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the world-space position of the planet's center in meters.",
+   "zh": "设置行星中心的世界空间位置（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the world-space y coordinate of the planet's sea level in meters.",
+   "zh": "设置行星海平面的世界空间 y 坐标（米）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets this camera's sharpness value for AMD FidelityFX Super Resolution 1.0 (FSR).",
+   "zh": "设置此相机 AMD FidelityFX Super Resolution 1.0 (FSR) 的锐度值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets whether histogram exposure mode will remap the computed exposure with a curve remapping (akin to Curve Remapping mode).",
+   "zh": "设置直方图曝光模式是否用曲线重映射（类似 Curve Remapping 模式）重映射计算曝光。",
+   "cat": "other"
+  },
+  {
+   "en": "Simulates cloud self-shadowing using raymarching.",
+   "zh": "使用光线行进模拟云自阴影。",
+   "cat": "other"
+  },
+  {
+   "en": "Skips rendering settings to directly render in fullscreen (Useful for video).",
+   "zh": "跳过渲染设置直接全屏渲染（对视频有用）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a Texture that represents the emissive areas of space. Does not affect the precomputation.",
+   "zh": "指定表示空间自发光区域的纹理。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a Texture that represents the emissive areas of the planet's surface. Does not affect the precomputation.",
+   "zh": "指定表示行星表面自发光区域的纹理。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a Texture that represents the planet's surface. Does not affect the precomputation.",
+   "zh": "指定表示行星表面的纹理。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a Texture to add smudges or dust to the bloom effect.",
+   "zh": "指定用于向泛光效果添加污迹或灰尘的纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a Texture which HDRP uses to shift the hue of chromatic aberrations.",
+   "zh": "指定 HDRP 用于平移色差色相的纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a black and white mask Texture to use as a vignette.",
+   "zh": "指定用作暗角的黑白掩码纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a color that HDRP uses to tint the Ground Color Texture.",
+   "zh": "指定 HDRP 用于给 Ground Color Texture 着色的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a color that HDRP uses to tint the point in the sky directly above the observer (the zenith). Does not affect the precomputation.",
+   "zh": "指定 HDRP 用于给观察者正上方天空点（天顶）着色的颜色。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a color that HDRP uses to tint the sky at the horizon. Does not affect the precomputation.",
+   "zh": "指定 HDRP 用于给地平线处天空着色的颜色。不影响预计算。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a curve that determines for each current exposure value (x-value) what maximum value is allowed to auto-adaptation (y-axis).",
+   "zh": "指定一条曲线，决定每个当前曝光值（x 值）允许自动适应的最大值（y 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a curve that determines for each current exposure value (x-value) what minimum value is allowed to auto-adaptation (y-axis).",
+   "zh": "指定一条曲线，决定每个当前曝光值（x 值）允许自动适应的最小值（y 轴）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a curve that remaps the Scene exposure on the x-axis to the exposure you want on the y-axis.",
+   "zh": "指定一条曲线，将 x 轴上的 Scene exposure 重映射到 y 轴上期望的曝光。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies a tileable Texture to use for the grain. The neutral value for this Texture is 0.5 which means that HDRP does not apply grain at this value.",
+   "zh": "指定用于颗粒的可平铺纹理。此纹理的中性值为 0.5，表示 HDRP 在此值不应用颗粒。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the ACES preset to be used for HDR displays.",
+   "zh": "指定 HDR 显示器使用的 ACES 预设。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the anvil shaped clouds distribution in the advanced mode.",
+   "zh": "指定高级模式中砧状云的分布。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the cloud control Mode: Simple, Advanced or Manual.",
+   "zh": "指定云控制模式：Simple、Advanced 或 Manual。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the cloud map - Coverage (R), Rain (G), Type (B).",
+   "zh": "指定云图 - Coverage (R)、Rain (G)、Type (B)。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color HDRP uses to tint the clouds.",
+   "zh": "指定 HDRP 用于给云着色的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color at the horizon.",
+   "zh": "指定地平线处的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color of the lower hemisphere of the sky. This is below the horizon.",
+   "zh": "指定天空下半球的颜色。即地平线以下。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color of the upper hemisphere of the sky.",
+   "zh": "指定天空上半球的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color of the vignette.",
+   "zh": "指定暗角的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color that HDRP tints aerosols to. This controls the single scattering albedo of aerosol molecules (per color channel). A value of 0 results in absorbing molecules, and a value of 1 results in scattering ones.",
+   "zh": "指定 HDRP 给气溶胶着色的颜色。此项控制气溶胶分子（每颜色通道）的单次散射反照率。值为 0 产生吸收型分子，值为 1 产生散射型分子。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color that HDRP tints the air to. This controls the single scattering albedo of air molecules (per color channel). A value of 0 results in absorbing molecules, and a value of 1 results in scattering ones.",
+   "zh": "指定 HDRP 给空气着色的颜色。此项控制空气分子（每颜色通道）的单次散射反照率。值为 0 产生吸收型分子，值为 1 产生散射型分子。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color that HDRP tints the render to.",
+   "zh": "指定 HDRP 给渲染着色的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color to use for highlights.",
+   "zh": "指定高亮使用的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the color to use for shadows.",
+   "zh": "指定阴影使用的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the constant color of the fog.",
+   "zh": "指定雾的恒定颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the decal layers that affect the water surface.",
+   "zh": "指定影响水面的贴花层。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the denoising technique to use for the volumetric effect.",
+   "zh": "指定体积效果使用的降噪技术。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the fallback tonemapping algorithm to use when outputting to an HDR device, when the main mode is not supported.",
+   "zh": "指定输出到 HDR 设备且主模式不受支持时使用的回退色调映射算法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the higher cloud layer distribution in the advanced mode.",
+   "zh": "指定高级模式中较高云层的分布。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the intensity mode HDRP uses for the sky.",
+   "zh": "指定 HDRP 用于天空的强度模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the internal texture resolution used for the cloud map in the advanced mode. A lower value will lead to higher performance, but less precise cloud type transitions.",
+   "zh": "指定高级模式中云图使用的内部纹理分辨率。较低值带来更高性能，但云类型过渡不够精确。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the light layers that affect the water surface.",
+   "zh": "指定影响水面的光照层。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the lookup table for the clouds - Profile Coverage (R), Erosion (G), Ambient Occlusion (B).",
+   "zh": "指定云的查找表 - Profile Coverage (R)、Erosion (G)、Ambient Occlusion (B)。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the lower cloud layer distribution in the advanced mode.",
+   "zh": "指定高级模式中较低云层的分布。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the luminance source that HDRP uses to calculate the current Scene exposure.",
+   "zh": "指定 HDRP 用于计算当前 Scene exposure 的亮度源。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the mesh used to render the particle.",
+   "zh": "指定用于渲染粒子的网格。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the metering method that HDRP uses the filter the luminance source.",
+   "zh": "指定 HDRP 用于过滤亮度源的测光方法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the method that HDRP uses to change the exposure when the Camera moves from dark to light and vice versa.",
+   "zh": "指定 HDRP 在相机从暗移亮及反向时改变曝光的方法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the method that HDRP uses to process exposure.",
+   "zh": "指定 HDRP 处理曝光的方法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the mode HDRP uses to display the vignette effect.",
+   "zh": "指定 HDRP 显示暗角效果的模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the mode that HDRP uses to set the focus for the depth of field effect.",
+   "zh": "指定 HDRP 设置景深效果焦点的模式。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the quality level to be used for performance relevant parameters.",
+   "zh": "指定性能相关参数使用的质量级别。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the radius of the sphere used to cull objects out of the ray tracing acceleration structure when the culling mode is set to Sphere.",
+   "zh": "指定剔除模式设为 Sphere 时用于将物体从光线追踪加速结构剔除的球体半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the rain distribution in the advanced mode.",
+   "zh": "指定高级模式中雨的分布。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution at which HDRP processes the depth of field effect.",
+   "zh": "指定 HDRP 处理景深效果的分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution at which HDRP processes the effect. Quarter resolution is less resource intensive but can result in aliasing artifacts.",
+   "zh": "指定 HDRP 处理效果的分辨率。四分之一分辨率资源占用更低，但可能产生锯齿伪影。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution at which the water caustics are rendered (simulation only).",
+   "zh": "指定渲染水焦散的分辨率（仅模拟）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution of the texture HDRP uses to represent the cloud shadows.",
+   "zh": "指定 HDRP 用于表示云阴影的纹理分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution of the texture HDRP uses to represent the clouds.",
+   "zh": "指定 HDRP 用于表示云的纹理分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the resolution of the volumetric clouds shadow map.",
+   "zh": "指定体积云阴影贴图的分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the size of the projected shadows.",
+   "zh": "指定投影阴影的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the strength of the perceptual blending for the volumetric clouds. This value should be treated as flag and only be set to 0.0 or 1.0.",
+   "zh": "指定体积云感知混合的强度。此值应视为标志，仅设为 0.0 或 1.0。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the tint of the cloud scattering color.",
+   "zh": "指定云散射颜色的色调。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the tint of the fog.",
+   "zh": "指定雾的色调。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the tonemapping algorithm to use for the color grading process.",
+   "zh": "指定色彩分级过程使用的色调映射算法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the type of grain to use. Select a preset or select \"Custom\" to provide your own Texture.",
+   "zh": "指定使用的颗粒类型。选择预设，或选择\"Custom\"提供自定义纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies when HDRP updates the environment lighting. When set to OnDemand, use HDRenderPipeline.RequestSkyEnvironmentUpdate() to request an update.",
+   "zh": "指定 HDRP 何时更新环境光照。设为 OnDemand 时，使用 HDRenderPipeline.RequestSkyEnvironmentUpdate() 请求更新。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies where to read the focus distance from..",
+   "zh": "指定从何处读取对焦距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies which method to use to control the performance and quality of the volumetric fog.",
+   "zh": "指定控制体积雾性能与质量所用的方法。",
+   "cat": "other"
+  },
+  {
+   "en": "Specify the cubemap HDRP uses to render the sky.",
+   "zh": "指定 HDRP 用于渲染天空的立方体贴图。",
+   "cat": "other"
+  },
+  {
+   "en": "Specify the flowmap HDRP uses for cloud distortion (in LatLong layout).",
+   "zh": "指定 HDRP 用于云失真的 flowmap（LatLong 布局）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specify the flowmap HDRP uses for sky distortion (in LatLong layout).",
+   "zh": "指定 HDRP 用于天空失真的 flowmap（LatLong 布局）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specify the texture HDRP uses to render the clouds (in LatLong layout).",
+   "zh": "指定 HDRP 用于渲染云的纹理（LatLong 布局）。",
+   "cat": "other"
+  },
+  {
+   "en": "Temporal accumulation increases the visual quality of clouds by decreasing the noise. A higher value will give you better quality but can create ghosting.",
+   "zh": "时间累积通过降低噪声提升云的视觉质量。较高的值带来更好质量，但可能产生鬼影。",
+   "cat": "other"
+  },
+  {
+   "en": "The LOD Bias HDRP applies to textures in the global illumination. A higher value increases performance and makes denoising easier, but it might reduce visual fidelity.",
+   "zh": "HDRP 应用于全局光照纹理的 LOD 偏置。较高的值提升性能并使降噪更容易，但可能降低视觉保真度。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance to the focus plane from the Camera.",
+   "zh": "相机到对焦平面的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "The maximum brightness (in nits) of the screen. Note that this is assumed to be defined by the preset when ACES Tonemap is used.",
+   "zh": "屏幕最大亮度（尼特）。注意使用 ACES Tonemap 时假定此值由预设定义。",
+   "cat": "other"
+  },
+  {
+   "en": "The minimum brightness (in nits) of the screen. Note that this is assumed to be 0.005 with ACES Tonemap.",
+   "zh": "屏幕最小亮度（尼特）。注意使用 ACES Tonemap 时假定此值为 0.005。",
+   "cat": "other"
+  },
+  {
+   "en": "The minimum percentage threshold allowed to clamp low resolution Screen Space Global Illumination. When the resolution percentage falls below this threshold, HDRP will clamp the low resolution to this percentage.",
+   "zh": "允许钳制低分辨率屏幕空间全局光照的最小百分比阈值。当分辨率百分比低于此阈值时，HDRP 将低分辨率钳制到此百分比。",
+   "cat": "other"
+  },
+  {
+   "en": "The minimum percentage threshold allowed to clamp tracing resolution for Volumetric Clouds. When the resolution percentage falls below this threshold, HDRP will trace the Volumetric Clouds in half res.",
+   "zh": "允许钳制体积云追踪分辨率的最小百分比阈值。当分辨率百分比低于此阈值时，HDRP 将以半分辨率追踪体积云。",
+   "cat": "other"
+  },
+  {
+   "en": "The overridden normal bias to be applied to the world position when sampling the Probe Volumes data structure. Unit is meters.",
+   "zh": "采样 Probe Volumes 数据结构时施加到世界位置的覆盖法线偏置。单位为米。",
+   "cat": "other"
+  },
+  {
+   "en": "The stage in the render pipeline to execute this pass.",
+   "zh": "渲染管线中执行此 pass 的阶段。",
+   "cat": "other"
+  },
+  {
+   "en": "Value used for the depth based weighting of samples. Tweak if unwanted leak of background onto foreground or viceversa is detected.",
+   "zh": "用于基于深度的采样加权的值。若检测到背景向前景的不期望泄漏（或反向），请调整。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP allocates shader variants and memory for Data Driven Lens Flare effect.",
+   "zh": "启用时，HDRP 为 Data Driven Lens Flare 效果分配着色器变体与内存。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP only includes directional Lights when it evaluates volumetric fog.",
+   "zh": "启用时，HDRP 评估体积雾时仅包含平行光。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP uses a more accurate but slower physically based algorithm to compute the depth of field effect.",
+   "zh": "启用时，HDRP 使用更精确但更慢的物理算法计算景深效果。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP uses bicubic instead of bilinear filtering for the depth of field effect. Also conceals tiling artifacts in the physically-based mode.",
+   "zh": "启用时，HDRP 对景深效果使用双三次而非双线性过滤。同时在物理模式下隐藏平铺伪影。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP uses the Sun Disk in baked lighting.",
+   "zh": "启用时，HDRP 在烘焙光照中使用 Sun Disk。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, HDRP will apply a fog and color shift to the final image when the camera is under the surface. This feature has a cost even when the camera is above the water surface.",
+   "zh": "启用时，相机在水面下时 HDRP 将对最终图像应用雾与色移。即使相机在水面上方，此特性也有开销。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, bloom stretches horizontally depending on the current physical Camera's Anamorphism property value.",
+   "zh": "启用时，泛光依当前物理相机 Anamorphism 属性值水平拉伸。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, bloom uses bicubic sampling instead of bilinear sampling for the upsampling passes.",
+   "zh": "启用时，泛光在上采样 pass 使用双三次而非双线性采样。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, bloom uses multiple bilinear samples for the prefiltering pass.",
+   "zh": "启用时，泛光在预过滤 pass 使用多个双线性采样。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, clouds are part of the scene and you can interact with them. This means you can move around and inside the clouds, they can appear between the Camera and other GameObjects, and the Camera's clipping planes affect the clouds. When disabled, the clouds are part of the skybox. This means the clouds and their shadows appear relative to the Camera and always appear behind geometry.",
+   "zh": "启用时，云是场景的一部分且可与之交互。即可在云间与云内移动，云可出现在相机与其他 GameObject 之间，相机的裁剪面影响云。禁用时，云是天空盒的一部分。即云及其阴影相对相机出现且始终在几何体之后。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, global illumination generated by moving objects will not be accumulated, generating less ghosting but introducing additional noise.",
+   "zh": "启用时，移动物体生成的全局光照不累积，产生更少鬼影但引入额外噪声。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the culling region for punctual and area lights shadow maps is increased from frustum culling to extended culling. For Directional lights, cascades are not extended, but additional objects may appear in the cascades.",
+   "zh": "启用时，点光与面光阴影贴图的剔除区域从视锥剔除扩展为扩展剔除。对平行光，级联不扩展，但级联中可能出现额外物体。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the vignette is perfectly round. When disabled, the vignette matches shape with the current aspect ratio.",
+   "zh": "启用时，暗角为正圆。禁用时，暗角形状与当前宽高比匹配。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the water surfaces are rendered.",
+   "zh": "启用时，渲染水面。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, you can define the planet in terms of a world-space position and radius. Otherwise, the planet is always below the Camera in the world-space x-z plane.",
+   "zh": "启用时，可以世界空间位置与半径定义行星。否则行星始终位于世界空间 x-z 平面下、相机下方。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether to scale the bias for Probe Volumes by the minimum distance between probes.",
+   "zh": "是否按探针间最小距离缩放 Probe Volumes 的偏置。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether to use full ACES tonemap instead of an approximation. When outputting to an HDR display, full ACES is always used regardless of this checkbox.",
+   "zh": "是否使用完整 ACES 色调映射而非近似。输出到 HDR 显示器时，无论此复选框如何，始终使用完整 ACES。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether to use the minimum and maximum brightness values detected from the output device. It might be worth considering calibrating this values manually if the results are not the desired ones.",
+   "zh": "是否使用从输出设备检测到的最小与最大亮度值。若结果非期望，值得考虑手动校准这些值。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether to use values detected from the output device as paperwhite. This value will often not lead to equivalent images between SDR and HDR. It is suggested to manually set this value.",
+   "zh": "是否使用从输出设备检测到的值作为纸白。此值往往导致 SDR 与 HDR 图像不等价。建议手动设置此值。",
+   "cat": "other"
+  },
+  {
+   "en": "3D AttributeMap texture to read attributes from",
+   "zh": "用于读取属性的 3D AttributeMap 纹理",
+   "cat": "other"
+  },
+  {
+   "en": "Absolute index to sample",
+   "zh": "采样的绝对索引",
+   "cat": "other"
+  },
+  {
+   "en": "Alpha blending factor",
+   "zh": "Alpha 混合因子",
+   "cat": "other"
+  },
+  {
+   "en": "An optional additional hash.",
+   "zh": "可选的附加哈希。",
+   "cat": "other"
+  },
+  {
+   "en": "Angle in Radians",
+   "zh": "角度（弧度）",
+   "cat": "other"
+  },
+  {
+   "en": "AttributeMap texture to read attributes from",
+   "zh": "用于读取属性的 AttributeMap 纹理",
+   "cat": "other"
+  },
+  {
+   "en": "Barycentric coordinate (z is computed from x & y).",
+   "zh": "重心坐标（z 由 x 与 y 计算）。",
+   "cat": "other"
+  },
+  {
+   "en": "Bias Applied to the read Vector2 value",
+   "zh": "应用于所读 Vector2 值的偏置",
+   "cat": "other"
+  },
+  {
+   "en": "Bias Applied to the read Vector3 value",
+   "zh": "应用于所读 Vector3 值的偏置",
+   "cat": "other"
+  },
+  {
+   "en": "Bias Applied to the read Vector4 value",
+   "zh": "应用于所读 Vector4 值的偏置",
+   "cat": "other"
+  },
+  {
+   "en": "Bias Applied to the read float value",
+   "zh": "应用于所读 float 值的偏置",
+   "cat": "other"
+  },
+  {
+   "en": "Blend fraction with previous value",
+   "zh": "与先前值的混合比例",
+   "cat": "other"
+  },
+  {
+   "en": "Center of the circle",
+   "zh": "圆心",
+   "cat": "other"
+  },
+  {
+   "en": "Color blending factor",
+   "zh": "颜色混合因子",
+   "cat": "other"
+  },
+  {
+   "en": "Computes intersection in world space and sets it to the position EventAttribute",
+   "zh": "在世界空间计算交点并将其设为 position EventAttribute",
+   "cat": "other"
+  },
+  {
+   "en": "Determines which is the X (right-left) axis of the particle.",
+   "zh": "决定粒子的 X（左右）轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Determines which is the Y (up-down) axis of the particle.",
+   "zh": "决定粒子的 Y（上下）轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Determines which is the Z (forward-back) axis of the particle.",
+   "zh": "决定粒子的 Z（前后）轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Duration of in-between delay (after each loop), evaluated every loop",
+   "zh": "中间延迟（每轮循环后）的持续时间，每轮循环评估",
+   "cat": "other"
+  },
+  {
+   "en": "Duration of one loop, evaluated every loop",
+   "zh": "单轮循环的持续时间，每轮循环评估",
+   "cat": "other"
+  },
+  {
+   "en": "Element X count used to loop over the sequence",
+   "zh": "用于遍历序列的 X 元素计数",
+   "cat": "other"
+  },
+  {
+   "en": "Element Y count used to loop over the sequence",
+   "zh": "用于遍历序列的 Y 元素计数",
+   "cat": "other"
+  },
+  {
+   "en": "Element Z count used to loop over the sequence",
+   "zh": "用于遍历序列的 Z 元素计数",
+   "cat": "other"
+  },
+  {
+   "en": "Element count used to loop over the sequence",
+   "zh": "用于遍历序列的元素计数",
+   "cat": "other"
+  },
+  {
+   "en": "Element index used to loop over the sequence",
+   "zh": "用于遍历序列的元素索引",
+   "cat": "other"
+  },
+  {
+   "en": "End Position",
+   "zh": "结束位置",
+   "cat": "other"
+  },
+  {
+   "en": "How the new computed alpha is composed with its previous value",
+   "zh": "新计算的 alpha 如何与其先前值组合",
+   "cat": "other"
+  },
+  {
+   "en": "How the new computed color is composed with its previous value",
+   "zh": "新计算的颜色如何与其先前值组合",
+   "cat": "other"
+  },
+  {
+   "en": "Indicates how long the particle can stay alive. If the particle’s age exceeds its lifetime, the particle is destroyed.",
+   "zh": "指示粒子可存活多久。若粒子年龄超过其生命周期，粒子将被销毁。",
+   "cat": "other"
+  },
+  {
+   "en": "Indicates whether a particle is alive or should be destroyed. Can also be used within an output to toggle the rendering of that particle, without destroying it.",
+   "zh": "指示粒子是存活还是应被销毁。也可在 output 内用于切换该粒子的渲染而不销毁它。",
+   "cat": "other"
+  },
+  {
+   "en": "Linear parameter produced by interpolation between x and y.",
+   "zh": "x 与 y 之间插值产生的线性参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Local values require a target GameObject to display",
+   "zh": "局部值需要目标 GameObject 才能显示",
+   "cat": "other"
+  },
+  {
+   "en": "Maximum Strip Count (Used to cycle indices)",
+   "zh": "最大 Strip 计数（用于循环索引）",
+   "cat": "other"
+  },
+  {
+   "en": "No special function at the moment, can be used as a custom Vector3 to store additional per-particle data.",
+   "zh": "目前没有特殊功能，可用作自定义 Vector3 以存储附加的每粒子数据。",
+   "cat": "other"
+  },
+  {
+   "en": "Number of Loops (< 0 for infinite), evaluated when Context Start is hit",
+   "zh": "循环次数（< 0 为无限），在命中 Context Start 时评估",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs a GPU event which can connect to another system via a GPUEvent context. Attributes from the current system can be inherited in the new system.",
+   "zh": "输出一个 GPU 事件，可通过 GPUEvent 上下文连接到另一系统。当前系统的属性可被新系统继承。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs a random number between the min and max range.",
+   "zh": "输出 min 与 max 范围内的随机数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs a unique, constant, per-particle random value.",
+   "zh": "输出唯一、常量、每粒子的随机值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs false if both operands are true. Otherwise, outputs true.",
+   "zh": "若两个操作数均为 true 则输出 false；否则输出 true。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the Hue, Saturation, and Value parameters derived from the input color.",
+   "zh": "输出由输入颜色推导的 Hue、Saturation 与 Value 参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the ID of the particle. Each particle gets assigned an incremental unique ID value when it is created.",
+   "zh": "输出粒子的 ID。每个粒子创建时被赋予递增的唯一 ID 值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the accumulated time in seconds since the last Play event.",
+   "zh": "输出自上次 Play 事件以来累积的时间（秒）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the area of the circle.",
+   "zh": "输出圆的面积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the calculated noise value.",
+   "zh": "输出计算的噪声值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the calculated noise vector.",
+   "zh": "输出计算的噪声向量。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the closest point on the line to the supplied position.",
+   "zh": "输出线上距所提供位置最近的点。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the closest point on the plane to the supplied position.",
+   "zh": "输出平面上距所提供位置最近的点。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the closest point on the sphere to the supplied position.",
+   "zh": "输出球面上距所提供位置最近的点。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the color of the particle derived from the color buffer of the selected Camera.",
+   "zh": "输出由所选 Camera 颜色缓冲推导的粒子颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the color values derived from the Hue, Saturation, and Value parameters.",
+   "zh": "输出由 Hue、Saturation 与 Value 参数推导的颜色值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the current delta time. This value can be modified by a custom spawner.",
+   "zh": "输出当前 delta time。此值可被自定义 spawner 修改。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the current index of the loop. This number is incremented for each new loop.",
+   "zh": "输出当前循环索引。此数随每轮新循环递增。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the current loop state. This can be ‘0’ when not looping, ‘1’ when delaying before a loop, ‘2’ when looping, or ‘3’ when delaying after a loop.",
+   "zh": "输出当前循环状态。非循环时为‘0’，循环前延迟时为‘1’，循环中为‘2’，循环后延迟时为‘3’。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the current time within the specified time period.",
+   "zh": "输出指定时间段内的当前时间。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the delay time the VFXSpawner waits for after it finishes a loop. This value is specified in the spawn context.",
+   "zh": "输出 VFXSpawner 完成一轮循环后等待的延迟时间。此值在 spawn 上下文中指定。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the delay time the VFXSpawner waits for before starting a new loop. This value is specified in the spawn context.",
+   "zh": "输出 VFXSpawner 开始新循环前等待的延迟时间。此值在 spawn 上下文中指定。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the delta time with a random per-particle offset. This is useful for preventing particles in fast simulations from receiving similar attributes when they share the same delta time.",
+   "zh": "输出带每粒子随机偏移的 delta time。有助于防止快速模拟中共享相同 delta time 的粒子收到相似属性。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the direction pointing to the closest point on the surface, from the specified position.",
+   "zh": "输出从指定位置指向表面最近点的方向。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the index of the current strip. Each strip gets assigned an incremental value when it is created. This attribute is available in systems using the 'Particle Strip' data type.",
+   "zh": "输出当前 strip 的索引。每个 strip 创建时被赋予递增值。此属性在采用 'Particle Strip' 数据类型的系统中可用。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the index of the particle within all the particles spawned in the current frame.",
+   "zh": "输出粒子在当前帧所有已生成粒子中的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the index of the particle within its particle strip. Each particle gets assigned an incremental index value for the strip within which it is created. This attribute is available in systems using the 'Particle Strip' data type.",
+   "zh": "输出粒子在其粒子 strip 内的索引。每个粒子在其创建所在的 strip 中被赋予递增索引值。此属性在采用 'Particle Strip' 数据类型的系统中可用。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the inverted Matrix4x4.",
+   "zh": "输出逆 Matrix4x4。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the loop count specified in the spawn context.",
+   "zh": "输出 spawn 上下文中指定的循环次数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the loop duration specified in the spawn context.",
+   "zh": "输出 spawn 上下文中指定的循环持续时间。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the luminance (perceived brightness) of the color.",
+   "zh": "输出颜色的亮度（感知亮度）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the number of particles spawned in the current frame.",
+   "zh": "输出当前帧生成的粒子数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the number of particles spawned in the same frame.",
+   "zh": "输出同一帧生成的粒子数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the number of particles spawned. This value is relative in the Spawn Context.",
+   "zh": "输出生成的粒子数。此值在 Spawn Context 中为相对值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the number of vertices in the Mesh.",
+   "zh": "输出 Mesh 中的顶点数。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the opposite of the operand.",
+   "zh": "输出操作数的相反值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the polar coordinates (r,θ) in rectangular (x,y) coordinates.",
+   "zh": "输出极坐标 (r,θ) 的直角坐标 (x,y) 形式。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the position in viewport space, normalized and relative to the camera. The bottom-left of the camera is (0,0); the top-right is (1,1). The z position is in world units from the camera.",
+   "zh": "输出视口空间中的位置，归一化且相对相机。相机左下为 (0,0)，右上为 (1,1)。z 位置为距相机的世界单位。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the position projected on the depth buffer of the selected Camera in world space.",
+   "zh": "输出投影到所选 Camera 深度缓冲上的世界空间位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the radial coordinate (Radius r).",
+   "zh": "输出径向坐标（半径 r）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the radial coordinates (Radius).",
+   "zh": "输出径向坐标（半径）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the rate of change of the noise.",
+   "zh": "输出噪声的变化率。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical << operation between the two operands. For example, 2 (0010 in binary) left shifted by 1 returns 4 (0100 in binary).",
+   "zh": "输出两个操作数之间逻辑 << 运算的结果。例如 2（二进制 0010）左移 1 返回 4（二进制 0100）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical >> operation between the two operands. For example, 9 (1001 in binary) right shifted by 1 returns 4 (0100 in binary).",
+   "zh": "输出两个操作数之间逻辑 >> 运算的结果。例如 9（二进制 1001）右移 1 返回 4（二进制 0100）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical AND operation between the two operands. For example, 5 (0101 in binary) with 3 (0011 in binary) returns 1 (0001 in binary).",
+   "zh": "输出两个操作数之间逻辑 AND 运算的结果。例如 5（二进制 0101）与 3（二进制 0011）返回 1（二进制 0001）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical NOT operation for the specified operand. For example, 7 (0111 in binary) will return 8 (1000 in binary).",
+   "zh": "输出指定操作数逻辑 NOT 运算的结果。例如 7（二进制 0111）将返回 8（二进制 1000）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical OR operation between the two operands. For example, 5 (0101 in binary) with 3 (0011 in binary) returns 7 (0111 in binary).",
+   "zh": "输出两个操作数之间逻辑 OR 运算的结果。例如 5（二进制 0101）与 3（二进制 0011）返回 7（二进制 0111）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the result of the logical XOR operation between the two operands. For example, 2 (0010 in binary) with 10 (1010 in binary) returns 8 (1000 in binary).",
+   "zh": "输出两个操作数之间逻辑 XOR 运算的结果。例如 2（二进制 0010）与 10（二进制 1010）返回 8（二进制 1000）。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled index.",
+   "zh": "输出采样的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the SDF at the specified position.",
+   "zh": "输出指定位置处从 SDF 采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the camera buffer at the specified UV coordinate.",
+   "zh": "输出指定 UV 坐标处从相机缓冲采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the camera buffer at the specified coordinate.",
+   "zh": "输出指定坐标处从相机缓冲采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the curve at the specified time.",
+   "zh": "输出指定时间处从曲线采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the gradient at the specified time.",
+   "zh": "输出指定时间处从渐变采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the texture at the specified UV coordinate.",
+   "zh": "输出指定 UV 坐标处从纹理采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the texture at the specified coordinate.",
+   "zh": "输出指定坐标处从纹理采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the sampled value from the texture's specified slice at the specified UV coordinate.",
+   "zh": "输出指定 UV 坐标处从纹理指定切片采样的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the signed distance from the plane.",
+   "zh": "输出距平面的有符号距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the signed distance from the sphere. Negative values represent points that are inside the sphere.",
+   "zh": "输出距球体的有符号距离。负值表示球体内部的点。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the spawn index of the particle within its strip. This attribute is available in systems using the 'Particle Strip' data type.",
+   "zh": "输出粒子在其 strip 内的生成索引。此属性在采用 'Particle Strip' 数据类型的系统中可用。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the spherical coordinates (r,θ,ϕ) in rectangular (x,y,z) coordinates.",
+   "zh": "输出球坐标 (r,θ,ϕ) 的直角坐标 (x,y,z) 形式。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the time since the Spawn context was triggered. To use, add a 'Set Spawn Time' block to the desired Spawn Context.",
+   "zh": "输出 Spawn 上下文被触发以来的时间。用法：向期望的 Spawn Context 添加 'Set Spawn Time' 块。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the total particle count within the current strip. This attribute is available in systems using the 'Particle Strip' data type.",
+   "zh": "输出当前 strip 内的粒子总数。此属性在采用 'Particle Strip' 数据类型的系统中可用。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed Matrix4x4.",
+   "zh": "输出变换后的 Matrix4x4。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed Vector4.",
+   "zh": "输出变换后的 Vector4。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed normalized vector.",
+   "zh": "输出变换后的归一化向量。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed position in world space.",
+   "zh": "输出变换后的世界空间位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed position.",
+   "zh": "输出变换后的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transformed vector.",
+   "zh": "输出变换后的向量。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the transposed Matrix4x4.",
+   "zh": "输出转置的 Matrix4x4。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the unsigned distance from the line.",
+   "zh": "输出距线的无符号距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the volume of the box.",
+   "zh": "输出盒的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the volume of the cone.",
+   "zh": "输出锥的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the volume of the cylinder.",
+   "zh": "输出圆柱的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the volume of the sphere.",
+   "zh": "输出球的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs the volume of the torus.",
+   "zh": "输出环体的体积。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs true if at least one operand is true. Otherwise, outputs false.",
+   "zh": "若至少一个操作数为 true 则输出 true；否则输出 false。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs true if both operands are false. Otherwise, outputs false.",
+   "zh": "若两个操作数均为 false 则输出 true；否则输出 false。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs true if both operands are true. Otherwise, outputs false.",
+   "zh": "若两个操作数均为 true 则输出 true；否则输出 false。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs whether the particle should be alive or culled by the Cull Mode settings.",
+   "zh": "输出粒子应存活还是被 Cull Mode 设置剔除。",
+   "cat": "other"
+  },
+  {
+   "en": "Outputs ‘true’ if a new loop has just started. Otherwise, outputs ‘false’.",
+   "zh": "若新循环刚开始则输出‘true’；否则输出‘false’。",
+   "cat": "other"
+  },
+  {
+   "en": "Position in range [0..1] to sample",
+   "zh": "采样的位置，范围 [0..1]",
+   "cat": "other"
+  },
+  {
+   "en": "Position to Rotate",
+   "zh": "待旋转的位置",
+   "cat": "other"
+  },
+  {
+   "en": "Radius of the circle",
+   "zh": "圆的半径",
+   "cat": "other"
+  },
+  {
+   "en": "Random Value",
+   "zh": "随机值",
+   "cat": "other"
+  },
+  {
+   "en": "Rotated Position",
+   "zh": "旋转后的位置",
+   "cat": "other"
+  },
+  {
+   "en": "Rotation Axis",
+   "zh": "旋转轴",
+   "cat": "other"
+  },
+  {
+   "en": "Rotation Center",
+   "zh": "旋转中心",
+   "cat": "other"
+  },
+  {
+   "en": "Scale Applied to the read Vector2 value",
+   "zh": "应用于所读 Vector2 值的缩放",
+   "cat": "other"
+  },
+  {
+   "en": "Scale Applied to the read Vector3 value",
+   "zh": "应用于所读 Vector3 值的缩放",
+   "cat": "other"
+  },
+  {
+   "en": "Scale Applied to the read Vector4 value",
+   "zh": "应用于所读 Vector4 值的缩放",
+   "cat": "other"
+  },
+  {
+   "en": "Scale Applied to the read float value",
+   "zh": "应用于所读 float 值的缩放",
+   "cat": "other"
+  },
+  {
+   "en": "Seed to compute the constant random",
+   "zh": "计算常量随机的种子",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a scale multiplier to the depth value. Values above 1 push particles further back, values lower than 1 pull them closer to the camera.",
+   "zh": "设置深度值的缩放乘数。大于 1 的值把粒子推得更远，小于 1 的值把它们拉得更靠近相机。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets a scale multiplier to the depth value. Values above 1 will push particles further back, values lower than 1 will pull them closer to the screen.",
+   "zh": "设置深度值的缩放乘数。大于 1 的值把粒子推得更远，小于 1 的值把它们拉得更靠近屏幕。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets an offset from the particle position for the line to connect to.",
+   "zh": "设置线连接点相对粒子位置的偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets an offset to the initial index used to compute the position.",
+   "zh": "设置用于计算位置的初始索引偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets an offset to the initial index used to compute the target position.",
+   "zh": "设置用于计算目标位置的初始索引偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Circle shape input.",
+   "zh": "设置 Circle 形状输入。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Forward axis of the sequential circle.",
+   "zh": "设置顺序圆的 Forward 轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Graphics Buffer to retrieve count.",
+   "zh": "设置用于检索计数的 Graphics Buffer。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Graphics Buffer to sample from.",
+   "zh": "设置采样的 Graphics Buffer。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Hue, Saturation, and Value parameters to be converted to color values.",
+   "zh": "设置要转换为颜色值的 Hue、Saturation 与 Value 参数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Matrix4x4 to be inverted (should not be singular).",
+   "zh": "设置要求逆的 Matrix4x4（不应为奇异矩阵）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Matrix4x4 to be transformed.",
+   "zh": "设置要求变换的 Matrix4x4。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Matrix4x4 to be transposed.",
+   "zh": "设置要求转置的 Matrix4x4。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Signed Distance Field texture to sample from.",
+   "zh": "设置采样的有符号距离场纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Signed Distance Field to sample from.",
+   "zh": "设置采样的有符号距离场。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Up axis of the sequential circle.",
+   "zh": "设置顺序圆的 Up 轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Vector4 to be transformed.",
+   "zh": "设置要求变换的 Vector4。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the X axis of the sequence.",
+   "zh": "设置序列的 X 轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Y axis of the sequence.",
+   "zh": "设置序列的 Y 轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the Z axis of the sequence.",
+   "zh": "设置序列的 Z 轴。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the angular coordinate (Polar angle θ) in radians.",
+   "zh": "设置角坐标（极角 θ），以弧度表示。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the angular coordinate (Polar angle).",
+   "zh": "设置角坐标（极角）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the attribute map to sample from.",
+   "zh": "设置采样的属性图。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the axis from which the velocity is calculated. Particles move away from this axis.",
+   "zh": "设置计算速度所依据的轴。粒子从此轴向外移动。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the boolean whose state determines the branch output.",
+   "zh": "设置状态决定分支输出的布尔值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the bounding box with which particles can collide.",
+   "zh": "设置粒子可与之碰撞的包围盒。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the bounds of the Terrain.",
+   "zh": "设置 Terrain 的边界。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the box used for positioning the particles.",
+   "zh": "设置用于定位粒子的盒。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the box used for the volume calculation.",
+   "zh": "设置用于体积计算的盒。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the camera buffer to load from.",
+   "zh": "设置加载的相机缓冲。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the camera buffer to sample from.",
+   "zh": "设置采样的相机缓冲。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the camera pixel dimensions.",
+   "zh": "设置相机的像素尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the center and radius of the sphere used to determine the kill volume.",
+   "zh": "设置用于确定 kill volume 的球心与半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the center and size of the axis-aligned box used to determine the kill volume.",
+   "zh": "设置用于确定 kill volume 的轴对齐盒的中心与尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the center of the sequential circle.",
+   "zh": "设置顺序圆的中心。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the center of the spherical direction. Particles will move outwards from this position.",
+   "zh": "设置球形方向的中心。粒子将从此位置向外移动。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the circle used for positioning the particles.",
+   "zh": "设置用于定位粒子的圆。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the circle used for the area calculation.",
+   "zh": "设置用于面积计算的圆。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the color to be converted to Hue, Saturation, and Value parameters.",
+   "zh": "设置要转换为 Hue、Saturation 与 Value 参数的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the color used for the luminance calculation.",
+   "zh": "设置用于亮度计算的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cone used for positioning the particles.",
+   "zh": "设置用于定位粒子的锥。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cone used for the volume calculation.",
+   "zh": "设置用于体积计算的锥。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cone with which particles can collide.",
+   "zh": "设置粒子可与之碰撞的锥。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cone.",
+   "zh": "设置锥。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the coordinate in the noise field to take the sample from.",
+   "zh": "设置噪声场中取样的坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the count on the X axis used to loop over the entire sequence.",
+   "zh": "设置遍历整个序列所用 X 轴计数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the count on the Y axis used to loop over the entire sequence.",
+   "zh": "设置遍历整个序列所用 Y 轴计数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the count on the Z axis used to loop over the entire sequence.",
+   "zh": "设置遍历整个序列所用 Z 轴计数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the count used to loop over the entire sequence.",
+   "zh": "设置遍历整个序列所用计数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the curve to sample from.",
+   "zh": "设置采样的曲线。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cylinder used for the volume calculation.",
+   "zh": "设置用于体积计算的圆柱。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the cylinder with which particles can collide.",
+   "zh": "设置粒子可与之碰撞的圆柱。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the direction in which particles should move.",
+   "zh": "设置粒子应移动的方向。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the direction the particle faces towards.",
+   "zh": "设置粒子朝向的方向。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance at which particles attempt to stick to the signed distance field.",
+   "zh": "设置粒子尝试附着到有符号距离场的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance at which particles attempt to stick to the sphere.",
+   "zh": "设置粒子尝试附着到球的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the camera at which the particle is fully faded out.",
+   "zh": "设置粒子完全淡出的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the distance from the camera at which the particle is fully visible and not affected by the camera fade.",
+   "zh": "设置粒子完全可见且不受相机淡出影响的相机距离。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the drag coefficient. Higher drag forces particles to slow down more.",
+   "zh": "设置阻力系数。阻力越高，粒子减速越快。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the end of the new remapped range.",
+   "zh": "设置新重映射范围的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the end of the old input range.",
+   "zh": "设置旧输入范围的终点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the end position of the sequential line.",
+   "zh": "设置顺序线的结束位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the first operand.",
+   "zh": "设置第一个操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the force vector applied to particles (in units per squared second).",
+   "zh": "设置施加到粒子的力向量（单位/秒平方）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the frame rate of the flipbook from a curve sampled over its lifetime.",
+   "zh": "设置 flipbook 帧率，由在其生命周期上采样的曲线决定。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the frame rate of the flipbook in frames per second.",
+   "zh": "设置 flipbook 帧率（帧/秒）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the gradient to sample from.",
+   "zh": "设置采样的渐变。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the gravity acting upon the particles.",
+   "zh": "设置作用于粒子的重力。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the height map of the Terrain.",
+   "zh": "设置 Terrain 的高度图。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the height of the Terrain.",
+   "zh": "设置 Terrain 的高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the height of the cone.",
+   "zh": "设置锥的高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the height of the cylinder.",
+   "zh": "设置圆柱的高度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the index of element to sample.",
+   "zh": "设置要采样元素的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the index of the point to sample.",
+   "zh": "设置要采样点的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the index to read from.",
+   "zh": "设置要读取的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the index used to sample the sequential distribution.",
+   "zh": "设置用于采样顺序分布的索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the integer value that determines which entry is output.",
+   "zh": "设置决定输出哪个条目的整数值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the intensity of the field. Higher values increase the particle velocity.",
+   "zh": "设置场的强度。较高的值提升粒子速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the line used for positioning the particles.",
+   "zh": "设置用于定位粒子的线。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the line used for the distance calculation.",
+   "zh": "设置用于距离计算的线。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the magnitude of the noise. Higher amplitudes result in a greater range of the noise value.",
+   "zh": "设置噪声的幅度。较高的振幅产生更大的噪声值范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the mass attribute of a particle, based on its volume. This is measured in kg/dm^3.",
+   "zh": "基于体积设置粒子的质量属性。以 kg/dm^3 计量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum particle capacity of this system. Particles spawned after the capacity has been reached are discarded.",
+   "zh": "设置此系统的最大粒子容量。达到容量后生成的粒子将被丢弃。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum range of the random value.",
+   "zh": "设置随机值的最大范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the maximum speed by which the particles will move in the new direction.",
+   "zh": "设置粒子在新方向上移动的最大速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the minimum and maximum number of particles to be spawned per second.",
+   "zh": "设置每秒生成的粒子数的最小与最大值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the minimum and maximum time period before a new spawn rate is randomly selected.",
+   "zh": "设置随机选择新生成率之前的最小与最大时间段。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the minimum range of the random value.",
+   "zh": "设置随机值的最小范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the minimum speed by which the particles will move in the new direction.",
+   "zh": "设置粒子在新方向上移动的最小速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the mip level to load from.",
+   "zh": "设置要加载的 mip 级别。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the normalized vector to be transformed.",
+   "zh": "设置要求变换的归一化向量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of elements in the attribute map.",
+   "zh": "设置属性图中的元素数量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the number of particles spawned via a GPU event when this block is triggered.",
+   "zh": "设置此块被触发时通过 GPU 事件生成的粒子数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the operand",
+   "zh": "设置操作数",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the operand.",
+   "zh": "设置操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the oriented box containing the SDF.",
+   "zh": "设置包含 SDF 的定向盒。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the origin position of the sequence.",
+   "zh": "设置序列的起始位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the output value range interpolated over the period of time.",
+   "zh": "设置在段时间内插值的输出值范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the period in which the noise is sampled. Higher frequencies result in more frequent noise change.",
+   "zh": "设置采样噪声的周期。较高的频率产生更频繁的噪声变化。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the period of time to be looped over (in seconds).",
+   "zh": "设置要循环的时间段（秒）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the pitch coordinate (Azimuth angle ϕ) in radians.",
+   "zh": "设置俯仰坐标（方位角 ϕ），以弧度表示。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the plane used for the distance calculation.",
+   "zh": "设置用于距离计算的平面。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the plane with which particles can collide.",
+   "zh": "设置粒子可与之碰撞的平面。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position from which to sample.",
+   "zh": "设置采样的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position the particle aims to connect to. This corresponds to the top end of the particle.",
+   "zh": "设置粒子 aim 连接的位置。对应粒子的顶端。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position the particle faces towards.",
+   "zh": "设置粒子朝向的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position to be transformed.",
+   "zh": "设置要求变换的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the position used for the distance calculation.",
+   "zh": "设置用于距离计算的位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radial coordinate (Radius r).",
+   "zh": "设置径向坐标（半径 r）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radial coordinate (Radius).",
+   "zh": "设置径向坐标（半径）。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the circle.",
+   "zh": "设置圆的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the cylinder.",
+   "zh": "设置圆柱的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the particle used for collision detection.",
+   "zh": "设置用于碰撞检测的粒子半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the sequential circle.",
+   "zh": "设置顺序圆的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the sphere.",
+   "zh": "设置球的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the radius of the torus ring.",
+   "zh": "设置环体环的半径。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the range within which the noise is calculated.",
+   "zh": "设置计算噪声的范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the rate of spawning particles via a GPU event based on the selected mode.",
+   "zh": "设置基于所选模式通过 GPU 事件生成粒子的速率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the ratio of the particle in relation to the selected size mode. A value of 1 means that the particle resizes to match the specified screen dimension.",
+   "zh": "设置粒子相对所选尺寸模式的比例。值为 1 表示粒子缩放到匹配指定的屏幕尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the rectangular (x,y) coordinates to convert to polar coordinates (r,θ).",
+   "zh": "设置要转换为极坐标 (r,θ) 的直角坐标 (x,y)。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the rectangular (x,y,z) coordinates to convert to spherical coordinates (r,θ,ϕ).",
+   "zh": "设置要转换为球坐标 (r,θ,ϕ) 的直角坐标 (x,y,z)。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the relative velocity affecting the particles.",
+   "zh": "设置影响粒子的相对速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the scale of the transform along each axis.",
+   "zh": "设置 transform 沿各轴的缩放。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the screen resolution the particle’s pixel size is relative to.",
+   "zh": "设置粒子像素尺寸所相对的屏幕分辨率。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the second operand.",
+   "zh": "设置第二个操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the size of the box along each axis.",
+   "zh": "设置盒沿各轴的尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the space between sequentially-placed particles. Lower numbers lead to a denser placement.",
+   "zh": "设置顺序放置粒子之间的间距。数值越小放置越密。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the space between sequentially-placed particles. Lower numbers produce a denser placement.",
+   "zh": "设置顺序放置粒子之间的间距。数值越小产生越密的放置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the spaceable attribute whose space should be changed. This is useful for converting a world space position or direction to local, or vice-versa. ",
+   "zh": "设置要改变空间的 spaceable 属性。有助于将世界空间位置或方向转换为局部空间，或反向转换。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the speed by which the particles will move in the new direction.",
+   "zh": "设置粒子在新方向上移动的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the speed with which particles are attracted towards the signed distance field.",
+   "zh": "设置粒子被吸引到有符号距离场的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the speed with which particles are attracted towards the surface of the sphere.",
+   "zh": "设置粒子被吸引到球表面的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere to which particles can conform.",
+   "zh": "设置粒子可贴合的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere used for positioning the particles.",
+   "zh": "设置用于定位粒子的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere used for the distance calculation.",
+   "zh": "设置用于距离计算的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere used for the volume calculation.",
+   "zh": "设置用于体积计算的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere used to determine the kill volume.",
+   "zh": "设置用于确定 kill volume 的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the sphere with which particles can collide.",
+   "zh": "设置粒子可与之碰撞的球。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start index of the edge. The Block uses this index and the next index to render the line.",
+   "zh": "设置边的起始索引。Block 使用此索引与下一索引渲染线。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start of the new remapped range.",
+   "zh": "设置新重映射范围的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start of the old input range.",
+   "zh": "设置旧输入范围的起点。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the start position of the sequential line.",
+   "zh": "设置顺序线的起始位置。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the strength of the force keeping particles on the signed distance field.",
+   "zh": "设置使粒子保持在有符号距离场上的力强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the strength of the force keeping particles on the sphere.",
+   "zh": "设置使粒子保持在球上的力强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the strength of the force pulling particles towards the signed distance field.",
+   "zh": "设置将粒子拉向有符号距离场的力强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the strength of the force pulling particles towards the sphere.",
+   "zh": "设置将粒子拉向球的力强度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the texture coordinate used for the sampling.",
+   "zh": "设置采样使用的纹理坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the texture to load from.",
+   "zh": "设置要加载的纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the texture to sample from.",
+   "zh": "设置采样的纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the thickness of the torus ring.",
+   "zh": "设置环体环的厚度。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the time along the curve to take a sample from.",
+   "zh": "设置沿曲线取样的时间。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the torus used for positioning the particles.",
+   "zh": "设置用于定位粒子的环体。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the torus used for the volume calculation.",
+   "zh": "设置用于体积计算的环体。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform of the circle.",
+   "zh": "设置圆的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform of the cone.",
+   "zh": "设置锥的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform of the sampled Mesh. If used with a Skinned Mesh, it is applied after the transform of the root bone.",
+   "zh": "设置所采样 Mesh 的 transform。若与 Skinned Mesh 一起使用，则应用于根骨骼 transform 之后。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform of the sphere.",
+   "zh": "设置球的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform of the torus.",
+   "zh": "设置环体的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform to be used in the transformation.",
+   "zh": "设置变换中使用的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the transform with which to position, scale, or rotate the field.",
+   "zh": "设置用于定位、缩放或旋转场的 transform。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value for particle sorting in this output. Particles with lower values are rendered first and appear behind those with higher values.",
+   "zh": "设置此输出中粒子排序的值。值较低的粒子先渲染并出现在值较高粒子的后面。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value to be remapped into the [-1..1] range. If the input value is not clamped, the remapped value can go beyond that range.",
+   "zh": "设置要重映射到 [-1..1] 范围的值。若输入值未钳制，重映射值可超出该范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value to be remapped into the [0..1] range. If the input value is not clamped, the remapped value can go beyond that range.",
+   "zh": "设置要重映射到 [0..1] 范围的值。若输入值未钳制，重映射值可超出该范围。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value to be remapped into the new range.",
+   "zh": "设置要重映射到新范围的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value used when determining the random number. Using the same seed results in the same random number every time.",
+   "zh": "设置确定随机数时使用的值。使用相同种子每次都产生相同随机数。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value which will be returned if the predicate is false.",
+   "zh": "设置谓词为 false 时返回的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the value which will be returned if the predicate is true.",
+   "zh": "设置谓词为 true 时返回的值。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the vector field used to apply force to the particles.",
+   "zh": "设置用于对粒子施加力的向量场。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the vector to be transformed.",
+   "zh": "设置要求变换的向量。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the vertex index to read from.",
+   "zh": "设置要读取的顶点索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the volume which will contain the tiled/warped particles. Particles which exit the volume from one side will reappear on the opposite side.",
+   "zh": "设置包含平铺/扭曲粒子的体积。从一侧离开体积的粒子将从相反一侧重新出现。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the x coordinate for the texel to load.",
+   "zh": "设置要加载 texel 的 x 坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the y coordinate for the texel to load.",
+   "zh": "设置要加载 texel 的 y 坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Sets the z coordinate for the texel to load.",
+   "zh": "设置要加载 texel 的 z 坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "Smoothstep returns a value between 0 and 1, and s is clamped between x and y.",
+   "zh": "Smoothstep 返回 0 与 1 之间的值，且 s 被钳制在 x 与 y 之间。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies how the sequence should behave at the end. It can either wrap back to the beginning, clamp, or continue in a mirrored direction.",
+   "zh": "指定序列在结束时的行为。可回绕到开头、钳制，或以镜像方向继续。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies how the system recomputes its bounds and simulates when off-screen.",
+   "zh": "指定系统在屏幕外时如何重算边界并模拟。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the Mesh to sample from.",
+   "zh": "指定采样的 Mesh。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the Skinned Mesh Renderer component to retrieve the transform from. The Skinned Mesh Renderer has to be an exposed entry.",
+   "zh": "指定检索 transform 的 Skinned Mesh Renderer 组件。该组件必须是 exposed entry。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the Skinned Mesh Renderer component to sample from. The Skinned Mesh Renderer has to be an exposed entry.",
+   "zh": "指定采样的 Skinned Mesh Renderer 组件。该组件必须是 exposed entry。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the mode by which particles are killed off. ‘Solid’ affects only particles within the specified volume, while ‘Inverted’ affects only particles outside of the volume.",
+   "zh": "指定粒子被清除的模式。‘Solid’ 仅影响指定体积内的粒子，‘Inverted’ 仅影响体积外的粒子。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the signed distance field texture to which particles can conform.",
+   "zh": "指定粒子可贴合的有符号距离场纹理。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the size of the particle in pixels.",
+   "zh": "指定粒子尺寸（像素）。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies the type of shape to use for the position sequence.",
+   "zh": "指定位置序列使用的形状类型。",
+   "cat": "other"
+  },
+  {
+   "en": "Specifies whether to use the Particle ID or a custom index when fetching the progression in the sequence.",
+   "zh": "指定获取序列进度时使用 Particle ID 还是自定义索引。",
+   "cat": "other"
+  },
+  {
+   "en": "Start Angle (Midnight direction)",
+   "zh": "起始角度（午夜方向）",
+   "cat": "other"
+  },
+  {
+   "en": "Start Position",
+   "zh": "起始位置",
+   "cat": "other"
+  },
+  {
+   "en": "The Graphics Buffer count.",
+   "zh": "Graphics Buffer 计数。",
+   "cat": "other"
+  },
+  {
+   "en": "The age of the particle. If a particle’s age exceeds its lifetime, it gets destroyed.",
+   "zh": "粒子的年龄。若粒子年龄超过其生命周期，则被销毁。",
+   "cat": "other"
+  },
+  {
+   "en": "The amount to interpolate between x and y (0-1).",
+   "zh": "x 与 y 之间插值的量（0-1）。",
+   "cat": "other"
+  },
+  {
+   "en": "The angular rotation of the particle, in degrees per second.",
+   "zh": "粒子的角旋转（度/秒）。",
+   "cat": "other"
+  },
+  {
+   "en": "The calculated noise vector.",
+   "zh": "计算的噪声向量。",
+   "cat": "other"
+  },
+  {
+   "en": "The calculated noise.",
+   "zh": "计算的噪声。",
+   "cat": "other"
+  },
+  {
+   "en": "The camera's Transform in the world.",
+   "zh": "相机在世界中的 Transform。",
+   "cat": "other"
+  },
+  {
+   "en": "The color buffer of the camera, containing the rendered color information.",
+   "zh": "相机的颜色缓冲，包含渲染的颜色信息。",
+   "cat": "other"
+  },
+  {
+   "en": "The color of the particle.",
+   "zh": "粒子的颜色。",
+   "cat": "other"
+  },
+  {
+   "en": "The coordinate in the noise field to take the sample from.",
+   "zh": "噪声场中取样的坐标。",
+   "cat": "other"
+  },
+  {
+   "en": "The culling bounds of this system. The Visual Effect is only visible if the bounding box specified here is visible to the camera.",
+   "zh": "此系统的剔除边界。仅当此处指定的包围盒对相机可见时，Visual Effect 才可见。",
+   "cat": "other"
+  },
+  {
+   "en": "The current index of the flipbook. This attribute is used if ‘UV Mode’ in the output is set to use flipbooks.",
+   "zh": "flipbook 的当前索引。当 output 中‘UV Mode’设为使用 flipbook 时使用此属性。",
+   "cat": "other"
+  },
+  {
+   "en": "The current index of the mesh. This attribute is used with multi mesh outputs.",
+   "zh": "mesh 的当前索引。此属性用于多 mesh 输出。",
+   "cat": "other"
+  },
+  {
+   "en": "The current position of the particle.",
+   "zh": "粒子的当前位置。",
+   "cat": "other"
+  },
+  {
+   "en": "The denominator operand.",
+   "zh": "分母操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "The depth buffer of the camera, containing the rendered depth information.",
+   "zh": "相机的深度缓冲，包含渲染的深度信息。",
+   "cat": "other"
+  },
+  {
+   "en": "The derivative of the bezier (non-normalized) at T progression",
+   "zh": "bezier 在 T 进度处的导数（非归一化）",
+   "cat": "other"
+  },
+  {
+   "en": "The direction the particle is moving in.",
+   "zh": "粒子移动的方向。",
+   "cat": "other"
+  },
+  {
+   "en": "The distance between a and b.",
+   "zh": "a 与 b 之间的距离。",
+   "cat": "other"
+  },
+  {
+   "en": "The dot product between a and b.",
+   "zh": "a 与 b 的点积。",
+   "cat": "other"
+  },
+  {
+   "en": "The end value.",
+   "zh": "结束值。",
+   "cat": "other"
+  },
+  {
+   "en": "The eye position.",
+   "zh": "eye 位置。",
+   "cat": "other"
+  },
+  {
+   "en": "The first column of the matrix to construct.",
+   "zh": "要构造矩阵的第一列。",
+   "cat": "other"
+  },
+  {
+   "en": "The first operand.",
+   "zh": "第一个操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "The fourth column of the matrix to construct.",
+   "zh": "要构造矩阵的第四列。",
+   "cat": "other"
+  },
+  {
+   "en": "The gizmo state is indeterminate because the value relies on an indeterminate evaluation.",
+   "zh": "gizmo 状态不确定，因为该值依赖不确定的求值。",
+   "cat": "other"
+  },
+  {
+   "en": "The gizmo value is indeterminate.",
+   "zh": "gizmo 值不确定。",
+   "cat": "other"
+  },
+  {
+   "en": "The gizmo value needs an explicit Local or World space.",
+   "zh": "gizmo 值需要显式的 Local 或 World 空间。",
+   "cat": "other"
+  },
+  {
+   "en": "The gradient used to sample color",
+   "zh": "用于采样颜色的渐变",
+   "cat": "other"
+  },
+  {
+   "en": "The length of x.",
+   "zh": "x 的长度。",
+   "cat": "other"
+  },
+  {
+   "en": "The lens shift along the x and y directions.",
+   "zh": "沿 x 与 y 方向的镜头偏移。",
+   "cat": "other"
+  },
+  {
+   "en": "The lower bound to clamp the input to.",
+   "zh": "钳制输入的下界。",
+   "cat": "other"
+  },
+  {
+   "en": "The magnitude of the noise.",
+   "zh": "噪声的幅度。",
+   "cat": "other"
+  },
+  {
+   "en": "The mass of the particle, which is used in many physics calculations.",
+   "zh": "粒子的质量，用于许多物理计算。",
+   "cat": "other"
+  },
+  {
+   "en": "The noise will be calculated within the specified range. The amplitude is multiplied into the noise after fitting the noise into this range.",
+   "zh": "噪声将在指定范围内计算。振幅在噪声适配到该范围后乘入噪声。",
+   "cat": "other"
+  },
+  {
+   "en": "The number of indices in this mesh",
+   "zh": "此 mesh 中索引的数量",
+   "cat": "other"
+  },
+  {
+   "en": "The number of triangle in this mesh",
+   "zh": "此 mesh 中三角形的数量",
+   "cat": "other"
+  },
+  {
+   "en": "The numerator operand.",
+   "zh": "分子操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "The over-life Gradient",
+   "zh": "over-life 渐变",
+   "cat": "other"
+  },
+  {
+   "en": "The particle angle per axis. For Camera-facing billboard particles, the Z axis is most likely the desired axis of rotation.",
+   "zh": "粒子每轴的角度。对相机朝向的公告板粒子，Z 轴最可能是期望的旋转轴。",
+   "cat": "other"
+  },
+  {
+   "en": "The per-axis scale of the particle along the Y axis, as a multiplier to its size.",
+   "zh": "粒子沿 Y 轴的每轴缩放，作为其尺寸的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "The per-axis scale of the particle along the Z axis, as a multiplier to its size.",
+   "zh": "粒子沿 Z 轴的每轴缩放，作为其尺寸的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "The point around which the particle rotates, moves, or is scaled. By default, this is the center of the particle.",
+   "zh": "粒子绕其旋转、移动或被缩放的点。默认为粒子中心。",
+   "cat": "other"
+  },
+  {
+   "en": "The position along the bezier at T progression",
+   "zh": "bezier 在 T 进度处的位置",
+   "cat": "other"
+  },
+  {
+   "en": "The position in viewport space, normalized and relative to the camera. The bottom-left of the camera is (0,0); the top-right is (1,1). The z position is in world units from the camera.",
+   "zh": "视口空间中的位置，归一化且相对相机。相机左下为 (0,0)，右上为 (1,1)。z 位置为距相机的世界单位。",
+   "cat": "other"
+  },
+  {
+   "en": "The position of the first control point",
+   "zh": "第一个控制点的位置",
+   "cat": "other"
+  },
+  {
+   "en": "The position of the fourth control point",
+   "zh": "第四个控制点的位置",
+   "cat": "other"
+  },
+  {
+   "en": "The position of the second control point",
+   "zh": "第二个控制点的位置",
+   "cat": "other"
+  },
+  {
+   "en": "The position of the third control point",
+   "zh": "第三个控制点的位置",
+   "cat": "other"
+  },
+  {
+   "en": "The position where the particle is aiming to go. This value is used by the line output, but it can also be used to store any desired value for a custom simulation.",
+   "zh": "粒子 aim 前往的位置。此值由 line 输出使用，也可用于存储自定义模拟的任意期望值。",
+   "cat": "other"
+  },
+  {
+   "en": "The rate of change of the noise.",
+   "zh": "噪声的变化率。",
+   "cat": "other"
+  },
+  {
+   "en": "The result of the comparison.",
+   "zh": "比较的结果。",
+   "cat": "other"
+  },
+  {
+   "en": "The scale of the particle along the X axis, as a multiplier to its size.",
+   "zh": "粒子沿 X 轴的缩放，作为其尺寸的乘数。",
+   "cat": "other"
+  },
+  {
+   "en": "The second column of the matrix to construct.",
+   "zh": "要构造矩阵的第二列。",
+   "cat": "other"
+  },
+  {
+   "en": "The second operand.",
+   "zh": "第二个操作数。",
+   "cat": "other"
+  },
+  {
+   "en": "The start value.",
+   "zh": "起始值。",
+   "cat": "other"
+  },
+  {
+   "en": "The target position.",
+   "zh": "目标位置。",
+   "cat": "other"
+  },
+  {
+   "en": "The third column of the matrix to construct.",
+   "zh": "要构造矩阵的第三列。",
+   "cat": "other"
+  },
+  {
+   "en": "The threshold from which the function will return one",
+   "zh": "函数返回 1 的阈值",
+   "cat": "other"
+  },
+  {
+   "en": "The transparency value of the particle. Transparent particles with a value of 0 or less are invisible.",
+   "zh": "粒子的透明值。值小于或等于 0 的透明粒子不可见。",
+   "cat": "other"
+  },
+  {
+   "en": "The triangle index to read from.",
+   "zh": "要读取的三角形索引。",
+   "cat": "other"
+  },
+  {
+   "en": "The uniform coordinate to sample the triangle at. The Block takes this value and maps it from a square coordinate to triangle space.",
+   "zh": "采样三角形的 uniform 坐标。Block 取此值并将其从方形坐标映射到三角形空间。",
+   "cat": "other"
+  },
+  {
+   "en": "The uniform size of the particle.",
+   "zh": "粒子的 uniform 尺寸。",
+   "cat": "other"
+  },
+  {
+   "en": "The upper bound to clamp the input to.",
+   "zh": "钳制输入的上界。",
+   "cat": "other"
+  },
+  {
+   "en": "The value to be clamped.",
+   "zh": "要钳制的值。",
+   "cat": "other"
+  },
+  {
+   "en": "The value to be discretized.",
+   "zh": "要离散化的值。",
+   "cat": "other"
+  },
+  {
+   "en": "The value to compare",
+   "zh": "要比较的值",
+   "cat": "other"
+  },
+  {
+   "en": "The vector to be used in the length calculation.",
+   "zh": "长度计算中使用的向量。",
+   "cat": "other"
+  },
+  {
+   "en": "The velocity of the particle.",
+   "zh": "粒子的速度。",
+   "cat": "other"
+  },
+  {
+   "en": "There isn't any gizmo available.",
+   "zh": "没有可用的 gizmo。",
+   "cat": "other"
+  },
+  {
+   "en": "Uses Orthographic projection.",
+   "zh": "使用正交投影。",
+   "cat": "other"
+  },
+  {
+   "en": "When clicked, if ‘Reseed on play’ is disabled a new random seed will be generated.",
+   "zh": "点击时，若‘Reseed on play’已禁用，将生成新的随机种子。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the block will write to the particle position attribute.",
+   "zh": "启用时，块将写入粒子位置属性。",
+   "cat": "other"
+  },
+  {
+   "en": "When enabled, the block will write to the particle target position attribute.",
+   "zh": "启用时，块将写入粒子目标位置属性。",
+   "cat": "other"
+  },
+  {
+   "en": "Whether the color is applied to RGB, alpha or both",
+   "zh": "颜色应用于 RGB、alpha 还是两者",
    "cat": "other"
   }
  ],

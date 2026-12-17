@@ -1,6 +1,6 @@
 {
   "name": "com.xiake-1.unity-tooltip-zh",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "displayName": "Unity Tooltip Zh",
   "description": "Translate Unity Editor hover tooltips into Chinese while preserving field labels. Supports custom project dictionaries and category switches.",
   "unity": "2022.3",

@@ -17,6 +17,8 @@
     <Compile Include="..\..\package\Editor\TooltipZhSettings.cs" />
     <Compile Include="..\..\package\Editor\TooltipZhOverrides.cs" />
     <Compile Include="..\..\package\Editor\TooltipZhEventInterceptor.cs" />
+    <Compile Include="..\..\package\Editor\InputPackageTooltipPatch.cs" />
+    <Compile Include="..\..\package\Editor\ExtraPackageTooltipPatch.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
